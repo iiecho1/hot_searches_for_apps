@@ -1,5 +1,51 @@
 ## CCTV新闻 
-### 2026-11-28
+### 2026-11-29
+
++ [巴基斯坦航天员顺利完成天地通话 巴民众期盼英雄凯旋](https://news.cctv.com/2026/11/29/ARTIcA3Iul0wkoEnTkBING4t261128.shtml)
+
++ [阿富汗一中学附近爆炸致10人死亡、逾110人受伤](https://news.cctv.com/2026/11/28/ARTI9ZQhfdeq58VT7Nyd1Ymg261128.shtml)
+
++ [一见·APEC会场之外，外方领导人这样看深圳](https://news.cctv.com/2026/11/28/ARTIiGVeooxDlPjVjOn65kAr261128.shtml)
+
++ [美国西好莱坞一加油站发生车祸引发爆炸及大火](https://news.cctv.com/2026/11/28/ARTIlhBzHFXcIdEXERK8JATW261128.shtml)
+
++ [日本多方呼吁坚持“无核三原则”：绝不能重蹈历史覆辙](https://news.cctv.com/2026/11/28/ARTIAtHKxpL7QAlEKShh90KZ261128.shtml)
+
++ [阿富汗库纳尔省一中学附近房屋发生炸弹爆炸事件 已致7死97伤](https://news.cctv.com/2026/11/28/ARTIEGdCjXLRMtn7FRjHmWZT261128.shtml)
+
++ [2027年预算案在德国联邦议院过关 多数民众反对](https://news.cctv.com/2026/11/28/ARTIe60fznb0QBJ3v2hmLNSu261128.shtml)
+
++ [阿富汗库纳尔省一中学发生爆炸致人员伤亡](https://news.cctv.com/2026/11/28/ARTIef6BkqfLSwoQKAk4nUeJ261128.shtml)
+
++ [沙土巴就“麦加防务联盟”扩员部分原则达成一致](https://news.cctv.com/2026/11/28/ARTIfV9cWZxhcA9KwbTBM51v261128.shtml)
+
++ [不满特朗普称普京“朋友” 泽连斯基敦促美对俄施压](https://news.cctv.com/2026/11/28/ARTIBrgmvHSUnl2xoiZC0Mib261128.shtml)
+
++ [波兰报告新增高致病性禽流感疫情](https://news.cctv.com/2026/11/28/ARTI8AkuyzAGyJBhjvZmiNS8261128.shtml)
+
++ [世卫组织呼吁加快埃博拉疫苗和疗法试验](https://news.cctv.com/2026/11/28/ARTIpv8Qz2vmqleAK5A5zhh3261128.shtml)
+
++ [世卫组织：全球麻疹死亡创新低 免疫缺口需警惕](https://news.cctv.com/2026/11/28/ARTIlOReHbCsXKIfCCNCB6zI261128.shtml)
+
++ [加拿大首份林业战略将美国关税列为关键挑战](https://news.cctv.com/2026/11/28/ARTIAdn7yloO4RWlp5MoEGD9261128.shtml)
+
++ [美军中央司令部否认伊朗军方有关美军的多项说法](https://news.cctv.com/2026/11/28/ARTIdoXh0gnD1VrvQlwKFAzc261128.shtml)
+
++ [阿根廷发生5.0级地震 震源深度170千米](https://news.cctv.com/2026/11/28/ARTIY5RbL7AjfeHnPO1ghJXu261128.shtml)
+
++ [外媒关注中国空间站首次迎来外国航天员：中国航天国际合作迈出新步伐](https://news.cctv.com/2026/11/28/ARTIgI5bEBIO69nhaIvRPkqn261128.shtml)
+
++ [英国就业和养老金部因“网络事件”中断部分线上服务](https://news.cctv.com/2026/11/28/ARTISxCf7xsezFkOP3YB5IK0261128.shtml)
+
++ [老挝发生4.9级地震 震源深度15千米](https://news.cctv.com/2026/11/28/ARTIZMLnXwXezglANJpLX2FP261128.shtml)
+
++ [美方称伊朗海军夺回两艘油轮的说法不实](https://news.cctv.com/2026/11/28/ARTIlqVSWjk9LYK0nKgGFxPp261128.shtml)
+
++ [标普将法国主权信用评级展望下调至“负面”](https://news.cctv.com/2026/11/28/ARTIjNVAdwNRiv5KdhaRWl2w261128.shtml)
+
++ [24小时超百次袭击 胡塞武装与沙特互袭升级 冲突或陷“消耗模式”](https://news.cctv.com/2026/11/28/ARTIjmOQNQWlxaCBNMBaXaIN261128.shtml)
+
++ [普京：俄新型核潜艇“彼尔姆”号将加入太平洋舰队](https://news.cctv.com/2026/11/28/ARTIehlhlG6rbNBWXDqxnSt6261128.shtml)
 
 + [探月通信有保障！我国主导推动ITU通过月球探索新决议](https://news.cctv.com/2026/11/28/ARTIOraEQbWOoKFHNa8wkr1P261127.shtml)
 
@@ -114,88 +160,4 @@
 + [多轮磋商难破僵局 以组阁博弈现三重动向](https://news.cctv.com/2026/11/25/ARTIu1N9ES2OcY5hL3bOUOOU261124.shtml)
 
 + [知情人士：美仍未向乌交付新一批“爱国者”拦截弹](https://military.cctv.com/2026/11/25/ARTIbJtTP8ImPLfRE9qPHPKS261125.shtml)
-
-+ [泽连斯基证实乌方在芬兰湾袭击俄货船](https://news.cctv.com/2026/11/25/ARTIdQDx9Rhhzs4bpgaqrAQt261125.shtml)
-
-+ [老挝正式退出联合国最不发达国家行列](https://news.cctv.com/2026/11/25/ARTIQolIVLnWhaUZFb8mlneG261125.shtml)
-
-+ [穿围裙防作弊！韩国考场AI作弊事件频发 考试公平遭遇挑战](https://news.cctv.com/2026/11/25/ARTI8Nshnk14L43L4M1wnuVj261124.shtml)
-
-+ [“坚定信心、勇毅前行，携手建设亚太共同体”](https://news.cctv.com/2026/11/24/ARTIHCf6eQE4f3gYD4SA7d0k261124.shtml)
-
-+ [“深圳把绿色理念真正融入了现代城市建设”](https://news.cctv.com/2026/11/24/ARTItpDXmsoGm8UOhCgatCTZ261124.shtml)
-
-+ [亚美尼亚公布新宪法草案 总理称将带来持久和平](https://news.cctv.com/2026/11/24/ARTIYqTYUF81SjSp7uMvTnMv261124.shtml)
-
-+ [消息称伊朗法院要求美国向伊支付2900亿美元赔偿金](https://news.cctv.com/2026/11/24/ARTIp44IQtwzG71ltYsCY68J261124.shtml)
-
-+ [哥伦比亚省政府大楼附近爆炸袭击事件受伤人数升至19人](https://news.cctv.com/2026/11/24/ARTIZSCCqW4gYjAouMKchWoy261124.shtml)
-
-+ [韩国加码高考作弊举报悬赏 赏金最高5亿韩元](https://news.cctv.com/2026/11/24/ARTIJqWphgOWKMU2Xm8luBZ8261124.shtml)
-
-+ [越南首都河内一餐馆发生爆炸致至少2死6伤](https://news.cctv.com/2026/11/24/ARTIOtKZ9kyZwXlkpufxWi3Z261124.shtml)
-
-+ [哥伦比亚一省政府大楼附近发生爆炸袭击致12人受伤](https://news.cctv.com/2026/11/24/ARTIzDdiYaLxcizxOYbZehmI261124.shtml)
-
-+ [韩国称俄军机进入韩防空识别区 将召见俄武官](https://news.cctv.com/2026/11/24/ARTIbIz47MrqP0cgA1IJUJAv261124.shtml)
-
-+ [尼泊尔发生4.5级地震 震源深度10千米](https://news.cctv.com/2026/11/24/ARTI7AzKxQ27V5ZN4f7O1XAn261124.shtml)
-
-+ [涉嫌偷铁轨致列车脱轨 法国逮捕4名嫌疑人](https://news.cctv.com/2026/11/24/ARTIhUJgJOwFqkSoQBnAj1qf261124.shtml)
-
-+ [中国驻津巴布韦使馆：两名中国公民遭抢劫致伤案件被侦破](https://news.cctv.com/2026/11/24/ARTIjRJNRyNRRBoi4PPMp6Nl261124.shtml)
-
-+ [德国总理：欧洲已做好准备与俄罗斯谈判](https://news.cctv.com/2026/11/24/ARTIhgn7rZ5H5eJ17vobjxcd261124.shtml)
-
-+ [英伟达突然宣布黄仁勋复职 特朗普发声 美股大幅上涨](https://news.cctv.com/2026/11/24/ARTI9Gh9rE1a14JXn1hEvEPK261124.shtml)
-
-+ [特朗普称美国政府没有证据表明黄仁勋有不合法行为](https://news.cctv.com/2026/11/24/ARTIAdpB8gEwvFQQNWcY31bs261124.shtml)
-
-+ [欧委会第22轮对俄制裁 扩大金融能源体育领域限制](https://news.cctv.com/2026/11/24/ARTILUu1w0FZgIIH6G0e3qU7261124.shtml)
-
-+ [国际足联确认2031年和2035年女足世界杯举办方](https://news.cctv.com/2026/11/24/ARTI680LytptTHnmeIOZQJLJ261124.shtml)
-
-+ [以正直党领导人称无需在组阁前对伊朗动武](https://news.cctv.com/2026/11/24/ARTIvrRJNGUuFn3D7nYGsDSe261124.shtml)
-
-+ [为共创亚太美好未来汇聚信心与力量——习近平主席APEC深圳会议期间系列重要讲话引发全球热烈反响](https://news.cctv.com/2026/11/23/ARTIT2FhcSuMme1c1Zl0DQbs261123.shtml)
-
-+ [国际观察：共启亚太共同体新航程](https://news.cctv.com/2026/11/23/ARTI9QgIJGV8vX8JJG2QNNgn261123.shtml)
-
-+ [老挝发生4.9级地震 震源深度15千米](https://news.cctv.com/2026/11/28/ARTIZMLnXwXezglANJpLX2FP261128.shtml)
-
-+ [美方称伊朗海军夺回两艘油轮的说法不实](https://news.cctv.com/2026/11/28/ARTIlqVSWjk9LYK0nKgGFxPp261128.shtml)
-
-+ [标普将法国主权信用评级展望下调至“负面”](https://news.cctv.com/2026/11/28/ARTIjNVAdwNRiv5KdhaRWl2w261128.shtml)
-
-+ [24小时超百次袭击 胡塞武装与沙特互袭升级 冲突或陷“消耗模式”](https://news.cctv.com/2026/11/28/ARTIjmOQNQWlxaCBNMBaXaIN261128.shtml)
-
-+ [普京：俄新型核潜艇“彼尔姆”号将加入太平洋舰队](https://news.cctv.com/2026/11/28/ARTIehlhlG6rbNBWXDqxnSt6261128.shtml)
-
-+ [日本多方呼吁坚持“无核三原则”：绝不能重蹈历史覆辙](https://news.cctv.com/2026/11/28/ARTIAtHKxpL7QAlEKShh90KZ261128.shtml)
-
-+ [阿富汗库纳尔省一中学附近房屋发生炸弹爆炸事件 已致7死97伤](https://news.cctv.com/2026/11/28/ARTIEGdCjXLRMtn7FRjHmWZT261128.shtml)
-
-+ [2027年预算案在德国联邦议院过关 多数民众反对](https://news.cctv.com/2026/11/28/ARTIe60fznb0QBJ3v2hmLNSu261128.shtml)
-
-+ [阿富汗库纳尔省一中学发生爆炸致人员伤亡](https://news.cctv.com/2026/11/28/ARTIef6BkqfLSwoQKAk4nUeJ261128.shtml)
-
-+ [沙土巴就“麦加防务联盟”扩员部分原则达成一致](https://news.cctv.com/2026/11/28/ARTIfV9cWZxhcA9KwbTBM51v261128.shtml)
-
-+ [不满特朗普称普京“朋友” 泽连斯基敦促美对俄施压](https://news.cctv.com/2026/11/28/ARTIBrgmvHSUnl2xoiZC0Mib261128.shtml)
-
-+ [波兰报告新增高致病性禽流感疫情](https://news.cctv.com/2026/11/28/ARTI8AkuyzAGyJBhjvZmiNS8261128.shtml)
-
-+ [世卫组织呼吁加快埃博拉疫苗和疗法试验](https://news.cctv.com/2026/11/28/ARTIpv8Qz2vmqleAK5A5zhh3261128.shtml)
-
-+ [世卫组织：全球麻疹死亡创新低 免疫缺口需警惕](https://news.cctv.com/2026/11/28/ARTIlOReHbCsXKIfCCNCB6zI261128.shtml)
-
-+ [加拿大首份林业战略将美国关税列为关键挑战](https://news.cctv.com/2026/11/28/ARTIAdn7yloO4RWlp5MoEGD9261128.shtml)
-
-+ [美军中央司令部否认伊朗军方有关美军的多项说法](https://news.cctv.com/2026/11/28/ARTIdoXh0gnD1VrvQlwKFAzc261128.shtml)
-
-+ [阿根廷发生5.0级地震 震源深度170千米](https://news.cctv.com/2026/11/28/ARTIY5RbL7AjfeHnPO1ghJXu261128.shtml)
-
-+ [外媒关注中国空间站首次迎来外国航天员：中国航天国际合作迈出新步伐](https://news.cctv.com/2026/11/28/ARTIgI5bEBIO69nhaIvRPkqn261128.shtml)
-
-+ [英国就业和养老金部因“网络事件”中断部分线上服务](https://news.cctv.com/2026/11/28/ARTISxCf7xsezFkOP3YB5IK0261128.shtml)
 
