@@ -101,3 +101,19 @@
 
 + [08 | Agent Stack 智能体适配：LLM 扩展、本地运行与 Docker 打包](https://blog.csdn.net/u012470019/article/details/171405809)
 
++ [【BAS】规范精讲[5]: 一张通关地图收束五个关键缩写——从空口到服务发现的全链路命名](https://blog.csdn.net/weixin_37800531/article/details/171255554)
+
++ [〖本地大模型部署〗8GB 显存能跑多大的模型？从权重量化、KV Cache 到上下文长度一次算清](https://blog.csdn.net/2403_86779341/article/details/171557241)
+
++ [SOA 服务架构介绍及基于 DDS 实现的 RPC 的实现及使用](https://blog.csdn.net/qq8864/article/details/171611672)
+
++ [国产库 + MyBatis 兼容改造实录（六类静默差异逐条落地）](https://blog.csdn.net/sinat_41617212/article/details/171610381)
+
++ [LangChain（12）：Multimodal 多模态模型调用](https://blog.csdn.net/2401_83830408/article/details/171608129)
+
++ [交换机时间同步配置命令：NTP与clock：构建高精度网络时钟基座](https://blog.csdn.net/qq_41840843/article/details/171548859)
+
++ [工业时序数据库的第二次选型：写给已经选过一次的团队](https://blog.csdn.net/Pocker_Spades_A/article/details/171551685)
+
++ [飞书项目需求文档视图实现：目录还原、全文检索与操作留痕](https://blog.csdn.net/2601_96352604/article/details/171490467)
+

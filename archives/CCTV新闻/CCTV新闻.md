@@ -161,3 +161,17 @@
 
 + [中国驻伊朗大使馆提醒在伊中国公民防范治安事件](https://news.cctv.com/2026/11/25/ARTIFJt7xzP5o5kaxKje3zMj261125.shtml)
 
++ [西班牙人民党宣布赢得议会选举](https://news.cctv.com/2026/11/30/ARTIotHHkHRjvrPNzY6zYFRu261130.shtml)
+
++ [刚果（金）本轮埃博拉疫情死亡病例超6000例](https://news.cctv.com/2026/11/30/ARTIi5XGFBnvnDpDhEYubzDo261129.shtml)
+
++ [内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明](https://news.cctv.com/2026/11/30/ARTIN4jeW80cOkTQwUjcqSaa261129.shtml)
+
++ [“欧佩克+”主要产油国呼吁确保能源供应安全](https://news.cctv.com/2026/11/30/ARTIUBJ6agoGdumodIoCko27261130.shtml)
+
++ [佩斯科夫：就乌克兰问题与欧洲国家开展谈判 俄持开放态度](https://news.cctv.com/2026/11/30/ARTIWRrYWcJ0YTvdSno5qrQ3261130.shtml)
+
++ [利库德集团否认内塔尼亚胡向埃森科特提议轮流执政](https://news.cctv.com/2026/11/30/ARTIorqsEX2A0PQqB17vcfiF261130.shtml)
+
++ [日本拟重新定义“老年人” 或将门槛提升至70岁](https://news.cctv.com/2026/11/30/ARTINjLOn8XQdenlWzO3YoKJ261129.shtml)
+
