@@ -101,3 +101,29 @@
 
 + [Spring Boot 2+ Vue 3公网访问教程：全链路实战分享](https://blog.csdn.net/Mrxiao_bo/article/details/171500581)
 
++ [Orca 工程评测：多代理桌面工作台，先厘清权限与运行位置](https://blog.csdn.net/TunerT_TQ/article/details/171494976)
+
++ [【项目】 智慧监测系统 开发笔记（三）界面切换、阀值保存、TB6612、联网、ESP8266机智云、语音控制、智能公元](https://blog.csdn.net/2602_95649725/article/details/171490838)
+
++ [Gin 中间件执行原理：深入理解 c.Next() 和 c.Abort()](https://blog.csdn.net/2402_88969947/article/details/171500059)
+
++ [Redis 分布式锁源码级全解：从 SET NX 到 Redisson 看门狗、Redlock 争议与电商实战](https://blog.csdn.net/qq_36506963/article/details/171501332)
+
++ [吃透 K8s 自动扩缩容 & 资源管控：HPA、ResourceQuota、LimitRange、健康探针实战](https://blog.csdn.net/Wzh5452830/article/details/171496907)
+
++ [Spring Boot 3 的 @Cacheable 不生效：自调用、事务、TTL 三处实测](https://blog.csdn.net/weixin_71309014/article/details/171554365)
+
++ [GitHub Actions 自动化：5 个真实运维提效案例](https://blog.csdn.net/hx3ztQW2k/article/details/171560484)
+
++ [微信小程序实战：网络请求与MySQL数据库交互](https://blog.csdn.net/2401_87969178/article/details/171500112)
+
++ [一致性哈希：分布式系统中被反复验证三十年的降维方案](https://blog.csdn.net/2604_97288100/article/details/171555893)
+
++ [Web-RAG 检索增强生成的信源召回机制与站点结构化适配实践](https://blog.csdn.net/aixiaodi1/article/details/171491948)
+
++ [python微信机器人制作教程|文档](https://blog.csdn.net/2601_96922865/article/details/171538821)
+
++ [【计算机网络】一个文件，是怎么从这台机器送到那台机器的](https://blog.csdn.net/m0_70811813/article/details/170867298)
+
++ [Docker 镜像底层原理与分层文件系统](https://blog.csdn.net/burncode/article/details/171557397)
+

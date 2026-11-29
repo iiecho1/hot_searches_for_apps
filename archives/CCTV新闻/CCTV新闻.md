@@ -161,3 +161,13 @@
 
 + [知情人士：美仍未向乌交付新一批“爱国者”拦截弹](https://military.cctv.com/2026/11/25/ARTIbJtTP8ImPLfRE9qPHPKS261125.shtml)
 
++ [美方被曝正施压以色列落实加沙停火协议](https://news.cctv.com/2026/11/29/ARTIOMX7DloefuzKsQnnDnun261129.shtml)
+
++ [内塔尼亚胡称其愿与埃森科特轮流执政](https://news.cctv.com/2026/11/29/ARTIUSn5oPmpVhYLkOk5AqP7261129.shtml)
+
++ [美国航空公司两架客机发生擦碰事故](https://news.cctv.com/2026/11/29/ARTIKLjS5Ywl9GOZ7lMDOAT0261128.shtml)
+
++ [大熊猫“冉冉”抵达比利时](https://news.cctv.com/2026/11/29/ARTIzevd8XXKjskNUb0LP5Xi261128.shtml)
+
++ [风暴、断电、涨价……美国人迎来不省心的“黑五”](https://news.cctv.com/2026/11/29/ARTIDPhazOkoWgyMmKZAr2V5261128.shtml)
+

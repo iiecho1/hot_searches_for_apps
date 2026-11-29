@@ -21,3 +21,5 @@
 
 + [用美区 appleID 开了个 gemini pro, 花了 1.99 刀](https://www.v2ex.com/t/1260498)
 
++ [百度网盘 SVIP 的 NAS 权益 被削了](https://www.v2ex.com/t/1260506)
+
