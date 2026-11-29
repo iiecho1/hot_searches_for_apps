@@ -23,3 +23,19 @@
 
 + [百度网盘 SVIP 的 NAS 权益 被削了](https://www.v2ex.com/t/1260506)
 
++ [我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版](https://www.v2ex.com/t/1260659)
+
++ [Claude 现在封号封到杀红眼，但说实话真不怪它......](https://www.v2ex.com/t/1260684)
+
++ [Claude 付完款就弹 kyc～](https://www.v2ex.com/t/1260687)
+
++ [最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？](https://www.v2ex.com/t/1260636)
+
++ [几个月没关注，GPT 已经跟国模坐一桌了吗？](https://www.v2ex.com/t/1260648)
+
++ [折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看](https://www.v2ex.com/t/1260691)
+
++ [iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么](https://www.v2ex.com/t/1260661)
+
++ [我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累](https://www.v2ex.com/t/1260689)
+

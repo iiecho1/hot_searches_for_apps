@@ -171,3 +171,11 @@
 
 + [风暴、断电、涨价……美国人迎来不省心的“黑五”](https://news.cctv.com/2026/11/29/ARTIDPhazOkoWgyMmKZAr2V5261128.shtml)
 
++ [美国大学入学考试组织方遭网攻 部分用户信息恐外泄](https://news.cctv.com/2026/11/29/ARTI9Of0drGdVjIkT0ej0vPQ261129.shtml)
+
++ [印尼中爪哇省发生洪灾 超千人受灾](https://news.cctv.com/2026/11/29/ARTIKIH7XvKOURggVxxkNsAJ261129.shtml)
+
++ [“非战·和平浮雕”和“日中永不再战之碑”在冲绳揭幕 呼吁珍爱和平、反对战争](https://news.cctv.com/2026/11/29/ARTIbtEVs6VvrdlRCMJ5kLPM261129.shtml)
+
++ [日本前首相鸠山由纪夫：日本不应忘记历史、重蹈覆辙](https://news.cctv.com/2026/11/29/ARTIgFF2CMGhoAcg2U5wj0L4261129.shtml)
+
