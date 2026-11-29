@@ -1,5 +1,29 @@
 ## CCTV新闻 
-### 2026-11-29
+### 2026-11-30
+
++ [巴基斯坦宣布向沙特阿拉伯派遣部队](https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml)
+
++ [泽连斯基：乌克兰愿沿当前战线停火并启动谈判](https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml)
+
++ [巴基斯坦楼房坍塌事故死亡人数升至15人](https://news.cctv.com/2026/11/29/ARTI45s7MFiVkOJe2EgVMS0F261129.shtml)
+
++ [美国大学入学考试组织方遭网攻 部分用户信息恐外泄](https://news.cctv.com/2026/11/29/ARTI9Of0drGdVjIkT0ej0vPQ261129.shtml)
+
++ [印尼中爪哇省发生洪灾 超千人受灾](https://news.cctv.com/2026/11/29/ARTIKIH7XvKOURggVxxkNsAJ261129.shtml)
+
++ [“非战·和平浮雕”和“日中永不再战之碑”在冲绳揭幕 呼吁珍爱和平、反对战争](https://news.cctv.com/2026/11/29/ARTIbtEVs6VvrdlRCMJ5kLPM261129.shtml)
+
++ [日本前首相鸠山由纪夫：日本不应忘记历史、重蹈覆辙](https://news.cctv.com/2026/11/29/ARTIgFF2CMGhoAcg2U5wj0L4261129.shtml)
+
++ [美方被曝正施压以色列落实加沙停火协议](https://news.cctv.com/2026/11/29/ARTIOMX7DloefuzKsQnnDnun261129.shtml)
+
++ [内塔尼亚胡称其愿与埃森科特轮流执政](https://news.cctv.com/2026/11/29/ARTIUSn5oPmpVhYLkOk5AqP7261129.shtml)
+
++ [美国航空公司两架客机发生擦碰事故](https://news.cctv.com/2026/11/29/ARTIKLjS5Ywl9GOZ7lMDOAT0261128.shtml)
+
++ [大熊猫“冉冉”抵达比利时](https://news.cctv.com/2026/11/29/ARTIzevd8XXKjskNUb0LP5Xi261128.shtml)
+
++ [风暴、断电、涨价……美国人迎来不省心的“黑五”](https://news.cctv.com/2026/11/29/ARTIDPhazOkoWgyMmKZAr2V5261128.shtml)
 
 + [巴基斯坦航天员顺利完成天地通话 巴民众期盼英雄凯旋](https://news.cctv.com/2026/11/29/ARTIcA3Iul0wkoEnTkBING4t261128.shtml)
 
@@ -136,46 +160,4 @@
 + [朝鲜驱逐瑞士外交办事处代表 限其48小时内离境](https://news.cctv.com/2026/11/25/ARTIdEXewK4HAaDfEzng6ZOr261125.shtml)
 
 + [中国驻伊朗大使馆提醒在伊中国公民防范治安事件](https://news.cctv.com/2026/11/25/ARTIFJt7xzP5o5kaxKje3zMj261125.shtml)
-
-+ [加防长回应五角大楼指责：“我们不向美国汇报”](https://news.cctv.com/2026/11/25/ARTItp07W7fYgVGpehdlUHaj261125.shtml)
-
-+ [英国宣布制裁也门胡塞武装](https://news.cctv.com/2026/11/25/ARTIk3vz49d1Ld7N06AnBtgM261125.shtml)
-
-+ [一艘移民船从塞内加尔出发两周后失联 约175人下落不明](https://news.cctv.com/2026/11/25/ARTI3aN1Ku0QkohZ4SvY0u1I261125.shtml)
-
-+ [印尼一矿井发生事故 致29人被困](https://news.cctv.com/2026/11/25/ARTIhQyypvmfhyboq856jZPm261125.shtml)
-
-+ [非盟谴责船只在利比亚海域遇袭事件 敦促各方保持克制](https://news.cctv.com/2026/11/25/ARTI7fx36B9RtO3BssLiSepZ261125.shtml)
-
-+ [南非总统：南非正采取多方面举措应对美贸易限制](https://news.cctv.com/2026/11/25/ARTIX8TqYXOzNha9WxoZehU6261125.shtml)
-
-+ [普京：必将回应乌对俄燃料能源设施的袭击](https://news.cctv.com/2026/11/25/ARTIN0LUiIXBt44WlzFo01lA261125.shtml)
-
-+ [胡塞武装称过去24小时沙特主导联军发动72次空袭和导弹袭击](https://news.cctv.com/2026/11/25/ARTIGmUidEQPF6ZlUiEKckff261125.shtml)
-
-+ [国际体育仲裁法庭裁定：恢复塞内加尔队非洲杯冠军头衔](https://news.cctv.com/2026/11/25/ARTIGvluNjWbuGWIms5HI7xX261125.shtml)
-
-+ [美国防部寻求部分企业协助生产军用无人机](https://news.cctv.com/2026/11/25/ARTIkpSh92qAXyjOLz2pcp0u261124.shtml)
-
-+ [多轮磋商难破僵局 以组阁博弈现三重动向](https://news.cctv.com/2026/11/25/ARTIu1N9ES2OcY5hL3bOUOOU261124.shtml)
-
-+ [知情人士：美仍未向乌交付新一批“爱国者”拦截弹](https://military.cctv.com/2026/11/25/ARTIbJtTP8ImPLfRE9qPHPKS261125.shtml)
-
-+ [美方被曝正施压以色列落实加沙停火协议](https://news.cctv.com/2026/11/29/ARTIOMX7DloefuzKsQnnDnun261129.shtml)
-
-+ [内塔尼亚胡称其愿与埃森科特轮流执政](https://news.cctv.com/2026/11/29/ARTIUSn5oPmpVhYLkOk5AqP7261129.shtml)
-
-+ [美国航空公司两架客机发生擦碰事故](https://news.cctv.com/2026/11/29/ARTIKLjS5Ywl9GOZ7lMDOAT0261128.shtml)
-
-+ [大熊猫“冉冉”抵达比利时](https://news.cctv.com/2026/11/29/ARTIzevd8XXKjskNUb0LP5Xi261128.shtml)
-
-+ [风暴、断电、涨价……美国人迎来不省心的“黑五”](https://news.cctv.com/2026/11/29/ARTIDPhazOkoWgyMmKZAr2V5261128.shtml)
-
-+ [美国大学入学考试组织方遭网攻 部分用户信息恐外泄](https://news.cctv.com/2026/11/29/ARTI9Of0drGdVjIkT0ej0vPQ261129.shtml)
-
-+ [印尼中爪哇省发生洪灾 超千人受灾](https://news.cctv.com/2026/11/29/ARTIKIH7XvKOURggVxxkNsAJ261129.shtml)
-
-+ [“非战·和平浮雕”和“日中永不再战之碑”在冲绳揭幕 呼吁珍爱和平、反对战争](https://news.cctv.com/2026/11/29/ARTIbtEVs6VvrdlRCMJ5kLPM261129.shtml)
-
-+ [日本前首相鸠山由纪夫：日本不应忘记历史、重蹈覆辙](https://news.cctv.com/2026/11/29/ARTIgFF2CMGhoAcg2U5wj0L4261129.shtml)
 
