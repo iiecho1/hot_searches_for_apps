@@ -1,5 +1,31 @@
 ## CCTV新闻 
-### 2026-11-30
+### 2026-12-01
+
++ [通讯丨科技赋能早期预警 中非深化防灾减灾合作](https://news.cctv.com/2026/11/30/ARTIyRGtAjNWyqUeHYnHsfP8261130.shtml)
+
++ [伊朗称缴获的“星链”设备属合法战利品](https://news.cctv.com/2026/11/30/ARTI2rap3VLQ3YoaQKQSYe6P261130.shtml)
+
++ [巴基斯坦总统祝贺神舟载人飞船安全返回](https://news.cctv.com/2026/11/30/ARTIrANFTqdrqV3I48kwzw9j261130.shtml)
+
++ [俄方预期新一轮俄美乌三方谈判在年底前举行](https://news.cctv.com/2026/11/30/ARTI6UF5IJQnjIi1Jl2KS7r5261130.shtml)
+
++ [缅甸客车坠入山谷事故死亡人数升至24人](https://news.cctv.com/2026/11/30/ARTIibCONxE5DzSX1NXCr71l261130.shtml)
+
++ [拉特群岛发生7.4级地震 震源深度10千米](https://news.cctv.com/2026/11/30/ARTIRZRyG8lOLjT8hJXJFbRg261130.shtml)
+
++ [西班牙人民党宣布赢得议会选举](https://news.cctv.com/2026/11/30/ARTIotHHkHRjvrPNzY6zYFRu261130.shtml)
+
++ [刚果（金）本轮埃博拉疫情死亡病例超6000例](https://news.cctv.com/2026/11/30/ARTIi5XGFBnvnDpDhEYubzDo261129.shtml)
+
++ [内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明](https://news.cctv.com/2026/11/30/ARTIN4jeW80cOkTQwUjcqSaa261129.shtml)
+
++ [“欧佩克+”主要产油国呼吁确保能源供应安全](https://news.cctv.com/2026/11/30/ARTIUBJ6agoGdumodIoCko27261130.shtml)
+
++ [佩斯科夫：就乌克兰问题与欧洲国家开展谈判 俄持开放态度](https://news.cctv.com/2026/11/30/ARTIWRrYWcJ0YTvdSno5qrQ3261130.shtml)
+
++ [利库德集团否认内塔尼亚胡向埃森科特提议轮流执政](https://news.cctv.com/2026/11/30/ARTIorqsEX2A0PQqB17vcfiF261130.shtml)
+
++ [日本拟重新定义“老年人” 或将门槛提升至70岁](https://news.cctv.com/2026/11/30/ARTINjLOn8XQdenlWzO3YoKJ261129.shtml)
 
 + [巴基斯坦宣布向沙特阿拉伯派遣部队](https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml)
 
@@ -134,46 +160,4 @@
 + [西班牙年初高铁脱轨事故初步原因指向焊接缺陷与地基沉降](https://news.cctv.com/2026/11/25/ARTI4OwL7T7hUvy7P4jcIniP261125.shtml)
 
 + [刑事法律援助全球会议举行 国际司法界官员：中国经验值得借鉴](https://news.cctv.com/2026/11/25/ARTIyCmPkStESeQQWhvf15OU261125.shtml)
-
-+ [伊朗副总统称不惧美国封锁 将采取措施稳物价](https://news.cctv.com/2026/11/25/ARTIR65Z5jOFeUURPanB8qt6261125.shtml)
-
-+ [“我乘飞机23小时跨越太平洋，只为拥抱中国新疆扑面而来的温暖”](https://news.cctv.com/2026/11/25/ARTICACU9AZE0hiax8etj5rK261125.shtml)
-
-+ [“用世界的眼光看中国，用中国的眼光看世界”（我和中国的故事）](https://news.cctv.com/2026/11/25/ARTIvstfwmzheFG1WIrY8j6I261125.shtml)
-
-+ [中国绿色产业为全球能源转型降低成本——访澳大利亚著名经济学家、澳大利亚前驻华大使罗斯·加诺特](https://news.cctv.com/2026/11/25/ARTIyNpgrcpl22up4bHg7qdC261125.shtml)
-
-+ [完善全球治理，携手迈向人类命运共同体](https://news.cctv.com/2026/11/25/ARTIjdMOZ2dWGfM6RxlnII8D261125.shtml)
-
-+ [全球媒体聚焦 | “这次任务是载人航天惠及全球更多群体的新一步”](https://news.cctv.com/2026/11/25/ARTIxkFIGJr5OoWf7DWeqpPb261125.shtml)
-
-+ [日媒：日本政府或删除武器出口文件中“无核三原则”相关表述](https://news.cctv.com/2026/11/25/ARTI31lT2UoOhJIaVSIwMK4e261125.shtml)
-
-+ [“在深化区域合作中彼此成就”（环球热点）——访英国国际关系专家、“全球经济指标”分析平台创始人瑞恩·珀金斯](https://news.cctv.com/2026/11/25/ARTIU9FelSTmLOVNcLUozhU0261125.shtml)
-
-+ [为建设亚太共同体贡献媒体力量（APEC中国年：开放 创新 合作）](https://news.cctv.com/2026/11/25/ARTI2gFdm1zjm2b8CdTOULGY261125.shtml)
-
-+ [保加利亚或成首个因赤字超标受罚的欧元区成员国](https://news.cctv.com/2026/11/25/ARTIO6W9Xo2eBhBl4Q4i6762261125.shtml)
-
-+ [印尼亚齐特区多地遭遇洪灾 超1.4万人受灾](https://news.cctv.com/2026/11/25/ARTIcPolyVslHDBTEaOmTYP8261125.shtml)
-
-+ [朝鲜驱逐瑞士外交办事处代表 限其48小时内离境](https://news.cctv.com/2026/11/25/ARTIdEXewK4HAaDfEzng6ZOr261125.shtml)
-
-+ [中国驻伊朗大使馆提醒在伊中国公民防范治安事件](https://news.cctv.com/2026/11/25/ARTIFJt7xzP5o5kaxKje3zMj261125.shtml)
-
-+ [西班牙人民党宣布赢得议会选举](https://news.cctv.com/2026/11/30/ARTIotHHkHRjvrPNzY6zYFRu261130.shtml)
-
-+ [刚果（金）本轮埃博拉疫情死亡病例超6000例](https://news.cctv.com/2026/11/30/ARTIi5XGFBnvnDpDhEYubzDo261129.shtml)
-
-+ [内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明](https://news.cctv.com/2026/11/30/ARTIN4jeW80cOkTQwUjcqSaa261129.shtml)
-
-+ [“欧佩克+”主要产油国呼吁确保能源供应安全](https://news.cctv.com/2026/11/30/ARTIUBJ6agoGdumodIoCko27261130.shtml)
-
-+ [佩斯科夫：就乌克兰问题与欧洲国家开展谈判 俄持开放态度](https://news.cctv.com/2026/11/30/ARTIWRrYWcJ0YTvdSno5qrQ3261130.shtml)
-
-+ [利库德集团否认内塔尼亚胡向埃森科特提议轮流执政](https://news.cctv.com/2026/11/30/ARTIorqsEX2A0PQqB17vcfiF261130.shtml)
-
-+ [日本拟重新定义“老年人” 或将门槛提升至70岁](https://news.cctv.com/2026/11/30/ARTINjLOn8XQdenlWzO3YoKJ261129.shtml)
-
-+ [拉特群岛发生7.4级地震 震源深度10千米](https://news.cctv.com/2026/11/30/ARTIRZRyG8lOLjT8hJXJFbRg261130.shtml)
 
