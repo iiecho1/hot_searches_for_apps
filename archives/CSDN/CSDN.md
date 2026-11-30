@@ -117,3 +117,47 @@
 
 + [飞书项目需求文档视图实现：目录还原、全文检索与操作留痕](https://blog.csdn.net/2601_96352604/article/details/171490467)
 
++ [【Linux网络】HTTP 明明是无状态的，为什么网站还能记住你？从 Cookie、Session 到登录状态保持实战](https://blog.csdn.net/2402_87731470/article/details/171112723)
+
++ [Typora 图床配置教程：PicGo + 腾讯云 COS 实现粘贴自动上传，告别博客图片失效](https://blog.csdn.net/qq_57761637/article/details/171610660)
+
++ [AI Coding 与具身智能日报（2026-11-30）：当能力开始开放，验收标准才开始定价](https://blog.csdn.net/sean9169/article/details/171636148)
+
++ [【高等数学】最小二乘法](https://blog.csdn.net/he_zhidan/article/details/171438137)
+
++ [交换机重启与定时重启配置命令：保障网络稳定运行的关键操作](https://blog.csdn.net/qq_41840843/article/details/171612390)
+
++ [AI Agent 工程化开发实战（十三）：检索与 RAG 积木——从 Document 到 Retriever](https://blog.csdn.net/xiaobing259/article/details/171597021)
+
++ [从模型信任到终端落地：11月29日AI新闻综述](https://blog.csdn.net/LuckyHanMo/article/details/171582615)
+
++ [rust 1.100.1 紧急修复 Iterator 推断回归：macOS 构建失败问题终于解决](https://blog.csdn.net/weixin_48502062/article/details/171610403)
+
++ [从“会聊天“到“会干活“：2026 年 11 月 AI Agent 集体跨过执行线，开发者要看懂的三层变化](https://blog.csdn.net/2401_86040834/article/details/171552582)
+
++ [Thinking Machines 开源 Inkling 2 Mini：26.4B 总参、5.4B 有效激活，20GB 单文件本地可跑](https://blog.csdn.net/qq616491978/article/details/171593128)
+
++ [基于随机森林的加州房价二分类实验任务](https://blog.csdn.net/Michelle8023/article/details/171636134)
+
++ [华为云码道 CodeArts 实战：10 关闯关吃透 SQL 索引，「索问」把 EXPLAIN 执行计划画给你看](https://blog.csdn.net/qq_35366330/article/details/171607144)
+
++ [分布式锁详解：Redis 如何解决分布式环境下的并发问题？](https://blog.csdn.net/2401_88489055/article/details/171556950)
+
++ [开源 WebDCC：一套网页工作台，原装驱动 Codex、Claude Code 和 DeepSeek Harness](https://blog.csdn.net/cook_for_you/article/details/171613126)
+
++ [机器人轨迹突然跳点怎么测？用坐标系契约、时间对齐和物理不变量建立跨端门禁](https://blog.csdn.net/niedongri/article/details/171555779)
+
++ [Spring 核心串讲：把 IoC、AOP、Boot、事务连成体系](https://blog.csdn.net/nice_lcj520/article/details/171159727)
+
++ [仿生生态位网络BNN：基于碳硅共生图景与RAE对抗置信调度的下一代异构智能生态范式](https://blog.csdn.net/zxb_1222/article/details/171613496)
+
++ [微信小程序网络与数据库实战](https://blog.csdn.net/2601_96878943/article/details/171555997)
+
++ [布控球一周用掉几十 G，工地视频监控物联网卡套餐买小就断流](https://blog.csdn.net/jioteehy/article/details/171557469)
+
++ [Octop 部署指南 · 宝塔面板 + Docker（CentOS 7）](https://blog.csdn.net/scriptsboy/article/details/171553670)
+
++ [Ansible 批量运维 K8s 节点：节点扩容、标签与污点管理实战](https://blog.csdn.net/2302_80428966/article/details/171554550)
+
++ [Compose 性能优化，涉及到哪些知识点](https://blog.csdn.net/maoning20080808/article/details/171556995)
+

@@ -175,3 +175,5 @@
 
 + [日本拟重新定义“老年人” 或将门槛提升至70岁](https://news.cctv.com/2026/11/30/ARTINjLOn8XQdenlWzO3YoKJ261129.shtml)
 
++ [拉特群岛发生7.4级地震 震源深度10千米](https://news.cctv.com/2026/11/30/ARTIRZRyG8lOLjT8hJXJFbRg261130.shtml)
+

@@ -25,3 +25,17 @@
 
 + [酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布](https://m.ithome.com/html/1034044.htm)
 
++ [张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的](https://m.ithome.com/html/1034083.htm)
+
++ [iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新](https://m.ithome.com/html/1034042.htm)
+
++ [《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降](https://m.ithome.com/html/1034049.htm)
+
++ [曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台](https://m.ithome.com/html/1034147.htm)
+
++ [爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划](https://m.ithome.com/html/1034076.htm)
+
++ [华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等](https://m.ithome.com/html/1034014.htm)
+
++ [突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验](https://m.ithome.com/html/1034033.htm)
+
