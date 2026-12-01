@@ -161,3 +161,25 @@
 
 + [刑事法律援助全球会议举行 国际司法界官员：中国经验值得借鉴](https://news.cctv.com/2026/11/25/ARTIyCmPkStESeQQWhvf15OU261125.shtml)
 
++ [火山喷发造陆 日本又想“改地图”？](https://news.cctv.com/2026/12/01/ARTIpIrexmha99uXK9KtL0Oe261201.shtml)
+
++ [朝鲜劳动党总书记、国务委员长金正恩抵达北京](https://news.cctv.com/2026/12/01/ARTI1CGMUfAClRnMBOlqR4XC261201.shtml)
+
++ [马克龙警告特朗普不应“干涉”法国总统选举](https://news.cctv.com/2026/12/01/ARTINzsdad7q8hPltKmUvZED261201.shtml)
+
++ [两千人滞留克里特岛，官员称“局势已经失控”，希腊拉响欧洲新一轮移民潮警报](https://news.cctv.com/2026/12/01/ARTISUH6uezzwCA7YZlywrqb261201.shtml)
+
++ [极右翼谋求入阁，“防火墙”千疮百孔，西班牙大选“变天”冲击欧洲](https://news.cctv.com/2026/12/01/ARTIhyyoW4XAMCGo1VfDjHIS261201.shtml)
+
++ [北美观察丨避免政府停摆谈判陷僵局 美国仅剩11天窗口期](https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml)
+
++ [内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议](https://news.cctv.com/2026/12/01/ARTIX4ZnVO5HnK3SzvLoXDuJ261201.shtml)
+
++ [加拿大、乌克兰等九国正式启动防务银行](https://news.cctv.com/2026/12/01/ARTIdCTntpwnqkeepKPiafVz261201.shtml)
+
++ [泽连斯基：与欧盟及北约官员举行会晤 讨论安全保障](https://news.cctv.com/2026/12/01/ARTIoS4tu9lgLxLBRt1hw1hB261201.shtml)
+
++ [厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关](https://news.cctv.com/2026/12/01/ARTIuy6qAFOHw31ln669aPMb261201.shtml)
+
++ [安理会就下任联合国秘书长遴选举行第十轮意向性投票](https://news.cctv.com/2026/12/01/ARTI4O6kZn1hrLJXfdMHOF23261201.shtml)
+

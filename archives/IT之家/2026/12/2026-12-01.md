@@ -25,3 +25,27 @@
 
 + [盘活校园闲置资源：高校将废弃自行车改成共享单车免费骑](https://m.ithome.com/html/1034175.htm)
 
++ [“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统](https://m.ithome.com/html/1034633.htm)
+
++ [网红“梭哈哥”被刑拘：曾售 68 万元课程，警方称正在侦办](https://m.ithome.com/html/1034653.htm)
+
++ [苹果推出 5 款（RED）特别版新品：含 AirPods Max 2、Apple Watch Series 12 等](https://m.ithome.com/html/1034715.htm)
+
++ [消息称小米要自己建 5C 充电桩，工厂实物图同步曝光](https://m.ithome.com/html/1034403.htm)
+
++ [2026 年 11 月汽车销量 / 交付汇总（持续更新）：极氪 32879 辆，同比增长 14%](https://m.ithome.com/html/1034800.htm)
+
++ [小米 18 Fold 手机全版本涨价 1000 元，起售价升至 11999 元](https://m.ithome.com/html/1034795.htm)
+
++ [消息称华为 Pura X View 阔直板手机出货量突破 150 万台](https://m.ithome.com/html/1034431.htm)
+
++ [黄仁勋风波后，消息称英伟达正考虑对其董事会进行“全面改革”](https://m.ithome.com/html/1034761.htm)
+
++ [仅比 7 代闲鱼二手贵千元：苹果 iPad mini 8 教育国补换新 3 重优惠后 3999 元起](https://m.ithome.com/html/1034410.htm)
+
++ [开启“阔”时代：曝华为阔家族累计出货破 500 万台，单 Pura X View 手机已突破 150 万台](https://m.ithome.com/html/1034523.htm)
+
++ [6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售](https://m.ithome.com/html/1034752.htm)
+
++ [华为自研第三代音频 AI 芯片情报公开，已搭载于 HUAWEI FreeBuds 7 耳机](https://m.ithome.com/html/1034470.htm)
+
