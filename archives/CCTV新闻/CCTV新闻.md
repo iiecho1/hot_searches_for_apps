@@ -1,5 +1,57 @@
 ## CCTV新闻 
-### 2026-12-01
+### 2026-12-02
+
++ [泰国前总理他信涉嫌冒犯君主罪案二审维持无罪判决](https://news.cctv.com/2026/12/02/ARTIVU3fmrwMEJZfUHaD6mwf261202.shtml)
+
++ [伊朗议长：伊朗与中国在各领域持续深化合作](https://news.cctv.com/2026/12/02/ARTIrAnmG7tAfWfIslPIFgXs261202.shtml)
+
++ [国际随笔丨中餐申遗，一桌菜里的中国与世界](https://news.cctv.com/2026/12/02/ARTIHluzlGiwzrlfNUW8T3FZ261202.shtml)
+
++ [巴西延长中国公民赴巴短期免签政策至2028年底](https://news.cctv.com/2026/12/02/ARTIYs0qcea02xlh7nYiTEiB261202.shtml)
+
++ [黎多地爆发抗议 反对将涉真主党案移交司法委员会](https://news.cctv.com/2026/12/02/ARTI0N993ZMMzNZQfBkZMTw4261202.shtml)
+
++ [英国一空军基地报告发现“可疑包裹”](https://news.cctv.com/2026/12/02/ARTIjxIClDkbF5EC2T9Lj4dn261202.shtml)
+
++ [中方敦促国际社会为实现巴以和平采取有力行动](https://news.cctv.com/2026/12/02/ARTIvpdI9ZyaqNrls5MLRSs7261202.shtml)
+
++ [特朗普：美国已无意与伊朗达成协议以结束冲突](https://news.cctv.com/2026/12/02/ARTIg0tPpW0zkDYUunTB75Z7261202.shtml)
+
++ [“巴铁”航天员是如何炼成的？考核项目揭秘](https://news.cctv.com/2026/12/02/ARTIJCwqlcbjUyXHSIyHJvdo261202.shtml)
+
++ [古特雷斯称不会留任联合国秘书长](https://news.cctv.com/2026/12/02/ARTITjWjzkwZUQgutl4EHEhu261202.shtml)
+
++ [以防长重申解除哈马斯武装前加沙不会开始重建](https://news.cctv.com/2026/12/01/ARTI4gb8J7eZtn5vzkTdmNyy261201.shtml)
+
++ [西班牙官方公报发布皇家法令 首相桑切斯及其内阁成员正式解职](https://news.cctv.com/2026/12/01/ARTIrK821Yk6crQx2O4K7imv261201.shtml)
+
++ [同心致远，共赴中国—东盟“3.0之约”（和音）](https://news.cctv.com/2026/12/01/ARTIJtdhFvDbqVYFLlyZlwuE261201.shtml)
+
++ [警惕日本数智化“洗白”新套路（国际论坛）](https://news.cctv.com/2026/12/01/ARTIHFu45bCyJj4IQqjdIkV8261201.shtml)
+
++ [国际随笔丨从阴谋论博主到关西腔漫才，日本安保宣传为何越来越“戏精”？](https://news.cctv.com/2026/12/01/ARTIk3ICuLIVvSPYpjj2DbQb261201.shtml)
+
++ [火山喷发造陆 日本又想“改地图”？](https://news.cctv.com/2026/12/01/ARTIpIrexmha99uXK9KtL0Oe261201.shtml)
+
++ [朝鲜劳动党总书记、国务委员长金正恩抵达北京](https://news.cctv.com/2026/12/01/ARTI1CGMUfAClRnMBOlqR4XC261201.shtml)
+
++ [马克龙警告特朗普不应“干涉”法国总统选举](https://news.cctv.com/2026/12/01/ARTINzsdad7q8hPltKmUvZED261201.shtml)
+
++ [两千人滞留克里特岛，官员称“局势已经失控”，希腊拉响欧洲新一轮移民潮警报](https://news.cctv.com/2026/12/01/ARTISUH6uezzwCA7YZlywrqb261201.shtml)
+
++ [极右翼谋求入阁，“防火墙”千疮百孔，西班牙大选“变天”冲击欧洲](https://news.cctv.com/2026/12/01/ARTIhyyoW4XAMCGo1VfDjHIS261201.shtml)
+
++ [北美观察丨避免政府停摆谈判陷僵局 美国仅剩11天窗口期](https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml)
+
++ [内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议](https://news.cctv.com/2026/12/01/ARTIX4ZnVO5HnK3SzvLoXDuJ261201.shtml)
+
++ [加拿大、乌克兰等九国正式启动防务银行](https://news.cctv.com/2026/12/01/ARTIdCTntpwnqkeepKPiafVz261201.shtml)
+
++ [泽连斯基：与欧盟及北约官员举行会晤 讨论安全保障](https://news.cctv.com/2026/12/01/ARTIoS4tu9lgLxLBRt1hw1hB261201.shtml)
+
++ [厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关](https://news.cctv.com/2026/12/01/ARTIuy6qAFOHw31ln669aPMb261201.shtml)
+
++ [安理会就下任联合国秘书长遴选举行第十轮意向性投票](https://news.cctv.com/2026/12/01/ARTI4O6kZn1hrLJXfdMHOF23261201.shtml)
 
 + [通讯丨科技赋能早期预警 中非深化防灾减灾合作](https://news.cctv.com/2026/11/30/ARTIyRGtAjNWyqUeHYnHsfP8261130.shtml)
 
@@ -108,78 +160,4 @@
 + [新西兰看守政府总理：寻求组建稳定的新政府](https://news.cctv.com/2026/11/27/ARTIBrBtNz5qJ1AO5sLn9t7A261127.shtml)
 
 + [韩国高考作弊查处量激增 涉智能设备案件增至去年3.6倍](https://news.cctv.com/2026/11/27/ARTIHN0DBYP6UPxysNCUT8hQ261127.shtml)
-
-+ [美国民众或迎来“汽油最贵的感恩节”](https://news.cctv.com/2026/11/27/ARTIWcIFeZntXzmFxUPwFsxb261127.shtml)
-
-+ [近30万加拿大民众要求驱逐美国大使 实名联署请愿书已提交国会](https://news.cctv.com/2026/11/27/ARTI1OzrMoORULBnWZFNwgkz261127.shtml)
-
-+ [法国巴黎风情园灯会开幕](https://photo.cctv.com/2026/11/27/PHOAvf8el8GztTKDlPwYaTiq261127.shtml)
-
-+ [荷兰官员：反对美国立法加强半导体制造设备出口管制](https://news.cctv.com/2026/11/27/ARTIfQH00AvH01pirSEE7YPe261127.shtml)
-
-+ [乌克兰外长：无意将俄乌冲突扩展至利比亚](https://news.cctv.com/2026/11/27/ARTIDiyH6Nye0INJh4c3M6oo261127.shtml)
-
-+ [墨西哥总统谴责美国缉毒局干涉墨内政](https://news.cctv.com/2026/11/27/ARTItpIwa05eAnxJ364RibNW261127.shtml)
-
-+ [联合国贸发会议报告：2026年全球海运贸易量预计零增长](https://news.cctv.com/2026/11/27/ARTIa7xUUsb4YqRX1F91KS4K261127.shtml)
-
-+ [特朗普：在与普京会谈中敦促其尽快与乌克兰达成协议](https://news.cctv.com/2026/11/27/ARTIU6LdIsKSvMnYbe0skODT261127.shtml)
-
-+ [以色列正直党与民主党就双边组阁协议达成一致](https://news.cctv.com/2026/11/27/ARTIGkhnJmhBHsdEHGQM8ePT261127.shtml)
-
-+ [尼泊尔警方抓获76名涉电诈外籍人员，其中包括41名中国公民，中使馆提醒：切实防范电诈风险](https://news.cctv.com/2026/11/26/ARTIMbaWvMLZbWjgfSHql93E261126.shtml)
-
-+ [记者手记丨智慧口岸建设助力中越经贸往来再提升](https://news.cctv.com/2026/11/26/ARTIrp0WImgo2Z1fNnnZVOOJ261126.shtml)
-
-+ [第七届中俄媒体论坛在莫斯科举行 与会嘉宾期待深化数智时代媒体合作](https://news.cctv.com/2026/11/26/ARTIPBxWzNKAxh6L4IePbPsD261126.shtml)
-
-+ [联合国：中国在和平利用外空等方面发挥重要作用](https://news.cctv.com/2026/11/26/ARTI4cco59lq0rx4koQRDVG7261126.shtml)
-
-+ [中方敦促日本尽快销毁在华遗弃化学武器](https://news.cctv.com/2026/11/26/ARTI2eDpb7ttRjlf1RsQkEMO261126.shtml)
-
-+ [欧佩克秘书长指责欧盟阻碍气候谈判](https://news.cctv.com/2026/11/26/ARTIOuwRDWP28vmcLi1ZJuds261126.shtml)
-
-+ [特朗普与吕特会晤 喊话俄“避免扩大战事”](https://news.cctv.com/2026/11/26/ARTI8hDOBSYjeek0ZCXaPtPQ261126.shtml)
-
-+ [德国明年国防预算创冷战结束以来新高](https://news.cctv.com/2026/11/26/ARTIcwyH46qdaOu0mHARIf4h261126.shtml)
-
-+ [中国驻巴西里约热内卢总领馆提醒领区中国公民注意涉水安全](https://news.cctv.com/2026/11/26/ARTII1b1TrFnIxGenNSPLLyY261126.shtml)
-
-+ [乌官员称乌俄大规模换俘将分阶段实施](https://news.cctv.com/2026/11/26/ARTIEJ232gMmMxxTbibegZzU261126.shtml)
-
-+ [瑞士：对朝鲜关闭瑞士驻平壤外交办事处表示遗憾](https://news.cctv.com/2026/11/26/ARTIPQjbKje8uWBjaw0BoTCa261126.shtml)
-
-+ [以色列议会初步通过限制总理任期的法案](https://news.cctv.com/2026/11/26/ARTIurf6CX3nhzmN19LLkVJK261126.shtml)
-
-+ [美军开始在日本冲绳常态部署新型战斗机](https://news.cctv.com/2026/11/26/ARTIAQr2Syvzngp4pnegVwKl261125.shtml)
-
-+ [中荷外长共识声明](https://news.cctv.com/2026/11/26/ARTIt27rznQquizxMHPl3ntg261126.shtml)
-
-+ [韩国政府公布31个部门和机构搬迁计划](https://news.cctv.com/2026/11/25/ARTIIVTX5wFdDu5O3nXvJFYz261125.shtml)
-
-+ [西班牙年初高铁脱轨事故初步原因指向焊接缺陷与地基沉降](https://news.cctv.com/2026/11/25/ARTI4OwL7T7hUvy7P4jcIniP261125.shtml)
-
-+ [刑事法律援助全球会议举行 国际司法界官员：中国经验值得借鉴](https://news.cctv.com/2026/11/25/ARTIyCmPkStESeQQWhvf15OU261125.shtml)
-
-+ [火山喷发造陆 日本又想“改地图”？](https://news.cctv.com/2026/12/01/ARTIpIrexmha99uXK9KtL0Oe261201.shtml)
-
-+ [朝鲜劳动党总书记、国务委员长金正恩抵达北京](https://news.cctv.com/2026/12/01/ARTI1CGMUfAClRnMBOlqR4XC261201.shtml)
-
-+ [马克龙警告特朗普不应“干涉”法国总统选举](https://news.cctv.com/2026/12/01/ARTINzsdad7q8hPltKmUvZED261201.shtml)
-
-+ [两千人滞留克里特岛，官员称“局势已经失控”，希腊拉响欧洲新一轮移民潮警报](https://news.cctv.com/2026/12/01/ARTISUH6uezzwCA7YZlywrqb261201.shtml)
-
-+ [极右翼谋求入阁，“防火墙”千疮百孔，西班牙大选“变天”冲击欧洲](https://news.cctv.com/2026/12/01/ARTIhyyoW4XAMCGo1VfDjHIS261201.shtml)
-
-+ [北美观察丨避免政府停摆谈判陷僵局 美国仅剩11天窗口期](https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml)
-
-+ [内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议](https://news.cctv.com/2026/12/01/ARTIX4ZnVO5HnK3SzvLoXDuJ261201.shtml)
-
-+ [加拿大、乌克兰等九国正式启动防务银行](https://news.cctv.com/2026/12/01/ARTIdCTntpwnqkeepKPiafVz261201.shtml)
-
-+ [泽连斯基：与欧盟及北约官员举行会晤 讨论安全保障](https://news.cctv.com/2026/12/01/ARTIoS4tu9lgLxLBRt1hw1hB261201.shtml)
-
-+ [厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关](https://news.cctv.com/2026/12/01/ARTIuy6qAFOHw31ln669aPMb261201.shtml)
-
-+ [安理会就下任联合国秘书长遴选举行第十轮意向性投票](https://news.cctv.com/2026/12/01/ARTI4O6kZn1hrLJXfdMHOF23261201.shtml)
 

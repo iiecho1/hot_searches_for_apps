@@ -1,43 +1,23 @@
 ## V2EX 
-### 2026-12-01
+### 2026-12-02
 
-+ [做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码](https://www.v2ex.com/t/1260856)
++ [独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码](https://www.v2ex.com/t/1261381)
 
-+ [工作快十年了，才攒了不到 20 个，是不是拉完了](https://www.v2ex.com/t/1260954)
++ [全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）](https://www.v2ex.com/t/1261432)
 
-+ [gemini 怎么读？](https://www.v2ex.com/t/1260881)
++ [资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？](https://www.v2ex.com/t/1261435)
 
-+ [开智以后绝对不会买的衣服是什么](https://www.v2ex.com/t/1260826)
++ [Codex 明天上午 8 点重置](https://www.v2ex.com/t/1261254)
 
-+ [[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度](https://www.v2ex.com/t/1260821)
++ [想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？](https://www.v2ex.com/t/1261398)
 
-+ [AI 全面接手编程工作后，感觉工作越来越无聊了](https://www.v2ex.com/t/1260812)
++ [假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点](https://www.v2ex.com/t/1261442)
 
-+ [失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评](https://www.v2ex.com/t/1260803)
++ [codex 额度要重置了](https://www.v2ex.com/t/1261433)
 
-+ [今天通知裁员](https://www.v2ex.com/t/1260936)
++ [AI 带来平权还是极权？](https://www.v2ex.com/t/1261465)
 
-+ [[中转站福利] 自建中转站 BunnyClaude 推广福利来啦](https://www.v2ex.com/t/1260880)
++ [不引战，纯询问各家 AI 效果](https://www.v2ex.com/t/1261394)
 
-+ [全民 ai 我们是不是只能回农村](https://www.v2ex.com/t/1260849)
-
-+ [焦虑症又有点严重了](https://www.v2ex.com/t/1261123)
-
-+ [牛市要来了！股票 ETF 免五券商火热开通中！抽键盘迈从 Ace 68 V2](https://www.v2ex.com/t/1261121)
-
-+ [工作了 16 年第一次税前百万](https://www.v2ex.com/t/1261174)
-
-+ [自用省钱・分享赚钱・66API 强势来袭！🚀](https://www.v2ex.com/t/1261027)
-
-+ [闲鱼上的交物业费真是赚麻了，闲鱼还有什么值得买？](https://www.v2ex.com/t/1261243)
-
-+ [闭源软件还有未来吗](https://www.v2ex.com/t/1261179)
-
-+ [谁能想到四年前今天，这条推文开启了 AI 时代](https://www.v2ex.com/t/1261135)
-
-+ [谷歌邮箱注册难度直线上升了](https://www.v2ex.com/t/1261032)
-
-+ [真的服了，只装了个 360 压缩，后台偷偷给我塞了个隐身的 360 卫士](https://www.v2ex.com/t/1261070)
-
-+ [iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码]](https://www.v2ex.com/t/1261138)
++ [国模要不是自己用 我差点就信了 Deepseek 能胜 grok??](https://www.v2ex.com/t/1261485)
 
