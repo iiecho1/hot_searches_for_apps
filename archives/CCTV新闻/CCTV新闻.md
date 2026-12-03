@@ -1,5 +1,83 @@
 ## CCTV新闻 
-### 2026-12-02
+### 2026-12-03
+
++ [时隔16年 韩国重启亲日反民族行为者财产追缴](https://news.cctv.com/2026/12/03/ARTI9aWSb0J6sPNH5I0B4O4l261203.shtml)
+
++ [玻利维亚前陆军司令因主导未遂政变被判15年监禁](https://news.cctv.com/2026/12/03/ARTI41OHtqN4NIwX5rOFwlUt261203.shtml)
+
++ [外交部：日方应当深刻反思纠错，立即停止一切侵权挑衅举动](https://news.cctv.com/2026/12/03/ARTIbUwazqBv59qF0s43KMA1261203.shtml)
+
++ [北美观察丨美国推进重大审批制度改革 基建困局能否破解](https://news.cctv.com/2026/12/03/ARTIzM1HTe5XLzxPc4rSQGv4261203.shtml)
+
++ [盟友威胁撤回支持 艾森科特承诺组建更好政府](https://news.cctv.com/2026/12/03/ARTIbZpkTsr08IkrAmPeXQpT261203.shtml)
+
++ [韩国前总统夫人金建希“卖官鬻爵”案终审宣判 获刑5年](https://news.cctv.com/2026/12/03/ARTIzVoVtF4S0jLD65nINYhq261203.shtml)
+
++ [一名俄罗斯记者在美国遭扣押](https://news.cctv.com/2026/12/03/ARTIzf8kD8QXi2gH2bJ8Ev7Y261203.shtml)
+
++ [尼泊尔宣布泥石流灾害中失踪的3915人全部遇难](https://news.cctv.com/2026/12/03/ARTITvNrJU0jhrFmtJZSLsQj261203.shtml)
+
++ [德国拟斥资67亿欧元加强太空军事能力](https://news.cctv.com/2026/12/03/ARTIOd9cV28VNzJJdrj5YAeX261203.shtml)
+
++ [扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿”](https://news.cctv.com/2026/12/03/ARTIfj9bI8oHGYhBPFTNLcjd261203.shtml)
+
++ [叙利亚驻土耳其大使馆关闭14年后重新开放](https://news.cctv.com/2026/12/03/ARTInCxfQuxRuOTIIkmmo1hD261203.shtml)
+
++ [消息人士：以情报部门长官反对由以方单独打击伊朗](https://news.cctv.com/2026/12/03/ARTIK3PVBJCTYgCcASatLNDF261203.shtml)
+
++ [莫桑比克中部发生两客车相撞事故致10死4伤](https://news.cctv.com/2026/12/03/ARTIHuKwCEJCmEYebipe9426261203.shtml)
+
++ [埃森科特指责内塔尼亚胡在组阁问题上言行不一](https://news.cctv.com/2026/12/03/ARTIFGzsuNqbJr0baMP4P5ke261203.shtml)
+
++ [阿尔巴尼亚再次否认俄舰遭袭与阿有关](https://news.cctv.com/2026/12/03/ARTIpv2AzseiaXBcKYjGvsOk261203.shtml)
+
++ [英国宣布将制裁俄版“星链”研发企业](https://news.cctv.com/2026/12/03/ARTIa8bXrkoKNkTzOcxkvCEp261203.shtml)
+
++ [美参议院通过法案 要求公开更多爱泼斯坦相关档案](https://news.cctv.com/2026/12/03/ARTIJyyQcEo7itxzmydZABmo261203.shtml)
+
++ [巴拿马运河或将下调船舶通行量](https://news.cctv.com/2026/12/03/ARTID32I6plpOjN0J1TQRQSM261203.shtml)
+
++ [以色列拆除约旦河西岸8处“非法定居点”](https://news.cctv.com/2026/12/03/ARTIGAqbv51B2lNMKkfgIUdd261203.shtml)
+
++ [联合国秘书长：非洲之角面临严峻饥饿威胁](https://news.cctv.com/2026/12/03/ARTIcmV3lGmQTrFBIZUoEEOY261203.shtml)
+
++ [沙特主导的多国联军称数小时内拦截并摧毁多架无人机](https://news.cctv.com/2026/12/03/ARTIZe5pxAYsclsg2IoeHuI2261203.shtml)
+
++ [土耳其出土约1800年前女性全身雕像](https://news.cctv.com/2026/12/03/ARTI6XT9b7smjKCBwx8gZuis261203.shtml)
+
++ [因党内分歧及服役立法谈判僵局 以正直党组阁仍受阻](https://news.cctv.com/2026/12/03/ARTIOhxmB1AhIzugvr7GQWma261203.shtml)
+
++ [印度贾坎德邦发生交通事故 致11人死亡](https://news.cctv.com/2026/12/03/ARTI3ZIkWGvn3PjbfCi9K0M5261203.shtml)
+
++ [塞浦路斯总统说希望英国主权军事基地撤离](https://news.cctv.com/2026/12/03/ARTIevxwyY79P2hf4MjK3ItB261203.shtml)
+
++ [俄称已就班加西港口船只遭袭事件召见阿尔巴尼亚及利比亚大使](https://news.cctv.com/2026/12/03/ARTI6br8c8xtMPWcupJdcHZ7261203.shtml)
+
++ [俄表示将对爱沙尼亚关闭边境口岸采取反制措施](https://news.cctv.com/2026/12/02/ARTII2b1olV7vrIH4zJvw6IE261202.shtml)
+
++ [联合国粮农组织：全球农业生产率增速降至60年来最低水平](https://news.cctv.com/2026/12/02/ARTIh7PGhormKdJDHpMlg7tF261202.shtml)
+
++ [毛塔近海移民船遇险事故中有近200名塞移民死亡或失踪](https://news.cctv.com/2026/12/02/ARTIJCTH8ip2BlGmAy5lvHej261202.shtml)
+
++ [霍尔木兹海峡一液化天然气运输船遭不明飞行物袭击](https://news.cctv.com/2026/12/02/ARTIUzT8fHDTtYWHAM0MKk8I261202.shtml)
+
++ [国际移民组织说毛里塔尼亚沿海船只倾覆恐致百余人遇难](https://news.cctv.com/2026/12/02/ARTI2d7nsOUZUq4lcPgq39uQ261202.shtml)
+
++ [法国与荷兰就核威慑合作框架达成一致](https://news.cctv.com/2026/12/02/ARTIcnjlhWOqcLSS315nUzfI261202.shtml)
+
++ [中国公民所乘车辆被砸抢 中国驻津巴布韦使馆发布安全提醒](https://news.cctv.com/2026/12/02/ARTI7G0Roq6lBnAylRKKeKqg261202.shtml)
+
++ [美国务卿：美在欧军事部署审查报告将“很快”公布](https://news.cctv.com/2026/12/02/ARTIVRdynGDgGtGi3GpBb3y5261202.shtml)
+
++ [美国今年已出现12例麻疹相关死亡病例 超过2025年水平](https://news.cctv.com/2026/12/02/ARTIPHIvsZK52hHXxJeOSOOa261202.shtml)
+
++ [伊朗称两艘油轮在霍尔木兹海峡海域发生爆炸](https://news.cctv.com/2026/12/02/ARTI4zAOo3a9JLkF8TwU7HEE261202.shtml)
+
++ [联合国报告：中国首次迈入“极高人类发展水平”](https://news.cctv.com/2026/12/02/ARTIyIR8cYvtDCI6A1dMmdMQ261202.shtml)
+
++ [谋开放 促联通 共发展（亚太合作启新程）](https://news.cctv.com/2026/12/02/ARTIQaXM0tswAmrm89jq6qPJ261202.shtml)
+
++ [内塔尼亚胡动员“最后一搏” 正直党斥煽风点火](https://news.cctv.com/2026/12/02/ARTIBcKsyk0vw5urtB7ab0BY261202.shtml)
 
 + [泰国前总理他信涉嫌冒犯君主罪案二审维持无罪判决](https://news.cctv.com/2026/12/02/ARTIVU3fmrwMEJZfUHaD6mwf261202.shtml)
 
@@ -80,84 +158,4 @@
 + [日本拟重新定义“老年人” 或将门槛提升至70岁](https://news.cctv.com/2026/11/30/ARTINjLOn8XQdenlWzO3YoKJ261129.shtml)
 
 + [巴基斯坦宣布向沙特阿拉伯派遣部队](https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml)
-
-+ [泽连斯基：乌克兰愿沿当前战线停火并启动谈判](https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml)
-
-+ [巴基斯坦楼房坍塌事故死亡人数升至15人](https://news.cctv.com/2026/11/29/ARTI45s7MFiVkOJe2EgVMS0F261129.shtml)
-
-+ [美国大学入学考试组织方遭网攻 部分用户信息恐外泄](https://news.cctv.com/2026/11/29/ARTI9Of0drGdVjIkT0ej0vPQ261129.shtml)
-
-+ [印尼中爪哇省发生洪灾 超千人受灾](https://news.cctv.com/2026/11/29/ARTIKIH7XvKOURggVxxkNsAJ261129.shtml)
-
-+ [“非战·和平浮雕”和“日中永不再战之碑”在冲绳揭幕 呼吁珍爱和平、反对战争](https://news.cctv.com/2026/11/29/ARTIbtEVs6VvrdlRCMJ5kLPM261129.shtml)
-
-+ [日本前首相鸠山由纪夫：日本不应忘记历史、重蹈覆辙](https://news.cctv.com/2026/11/29/ARTIgFF2CMGhoAcg2U5wj0L4261129.shtml)
-
-+ [美方被曝正施压以色列落实加沙停火协议](https://news.cctv.com/2026/11/29/ARTIOMX7DloefuzKsQnnDnun261129.shtml)
-
-+ [内塔尼亚胡称其愿与埃森科特轮流执政](https://news.cctv.com/2026/11/29/ARTIUSn5oPmpVhYLkOk5AqP7261129.shtml)
-
-+ [美国航空公司两架客机发生擦碰事故](https://news.cctv.com/2026/11/29/ARTIKLjS5Ywl9GOZ7lMDOAT0261128.shtml)
-
-+ [大熊猫“冉冉”抵达比利时](https://news.cctv.com/2026/11/29/ARTIzevd8XXKjskNUb0LP5Xi261128.shtml)
-
-+ [风暴、断电、涨价……美国人迎来不省心的“黑五”](https://news.cctv.com/2026/11/29/ARTIDPhazOkoWgyMmKZAr2V5261128.shtml)
-
-+ [巴基斯坦航天员顺利完成天地通话 巴民众期盼英雄凯旋](https://news.cctv.com/2026/11/29/ARTIcA3Iul0wkoEnTkBING4t261128.shtml)
-
-+ [阿富汗一中学附近爆炸致10人死亡、逾110人受伤](https://news.cctv.com/2026/11/28/ARTI9ZQhfdeq58VT7Nyd1Ymg261128.shtml)
-
-+ [一见·APEC会场之外，外方领导人这样看深圳](https://news.cctv.com/2026/11/28/ARTIiGVeooxDlPjVjOn65kAr261128.shtml)
-
-+ [美国西好莱坞一加油站发生车祸引发爆炸及大火](https://news.cctv.com/2026/11/28/ARTIlhBzHFXcIdEXERK8JATW261128.shtml)
-
-+ [日本多方呼吁坚持“无核三原则”：绝不能重蹈历史覆辙](https://news.cctv.com/2026/11/28/ARTIAtHKxpL7QAlEKShh90KZ261128.shtml)
-
-+ [阿富汗库纳尔省一中学附近房屋发生炸弹爆炸事件 已致7死97伤](https://news.cctv.com/2026/11/28/ARTIEGdCjXLRMtn7FRjHmWZT261128.shtml)
-
-+ [2027年预算案在德国联邦议院过关 多数民众反对](https://news.cctv.com/2026/11/28/ARTIe60fznb0QBJ3v2hmLNSu261128.shtml)
-
-+ [阿富汗库纳尔省一中学发生爆炸致人员伤亡](https://news.cctv.com/2026/11/28/ARTIef6BkqfLSwoQKAk4nUeJ261128.shtml)
-
-+ [沙土巴就“麦加防务联盟”扩员部分原则达成一致](https://news.cctv.com/2026/11/28/ARTIfV9cWZxhcA9KwbTBM51v261128.shtml)
-
-+ [不满特朗普称普京“朋友” 泽连斯基敦促美对俄施压](https://news.cctv.com/2026/11/28/ARTIBrgmvHSUnl2xoiZC0Mib261128.shtml)
-
-+ [波兰报告新增高致病性禽流感疫情](https://news.cctv.com/2026/11/28/ARTI8AkuyzAGyJBhjvZmiNS8261128.shtml)
-
-+ [世卫组织呼吁加快埃博拉疫苗和疗法试验](https://news.cctv.com/2026/11/28/ARTIpv8Qz2vmqleAK5A5zhh3261128.shtml)
-
-+ [世卫组织：全球麻疹死亡创新低 免疫缺口需警惕](https://news.cctv.com/2026/11/28/ARTIlOReHbCsXKIfCCNCB6zI261128.shtml)
-
-+ [加拿大首份林业战略将美国关税列为关键挑战](https://news.cctv.com/2026/11/28/ARTIAdn7yloO4RWlp5MoEGD9261128.shtml)
-
-+ [美军中央司令部否认伊朗军方有关美军的多项说法](https://news.cctv.com/2026/11/28/ARTIdoXh0gnD1VrvQlwKFAzc261128.shtml)
-
-+ [阿根廷发生5.0级地震 震源深度170千米](https://news.cctv.com/2026/11/28/ARTIY5RbL7AjfeHnPO1ghJXu261128.shtml)
-
-+ [外媒关注中国空间站首次迎来外国航天员：中国航天国际合作迈出新步伐](https://news.cctv.com/2026/11/28/ARTIgI5bEBIO69nhaIvRPkqn261128.shtml)
-
-+ [英国就业和养老金部因“网络事件”中断部分线上服务](https://news.cctv.com/2026/11/28/ARTISxCf7xsezFkOP3YB5IK0261128.shtml)
-
-+ [老挝发生4.9级地震 震源深度15千米](https://news.cctv.com/2026/11/28/ARTIZMLnXwXezglANJpLX2FP261128.shtml)
-
-+ [美方称伊朗海军夺回两艘油轮的说法不实](https://news.cctv.com/2026/11/28/ARTIlqVSWjk9LYK0nKgGFxPp261128.shtml)
-
-+ [标普将法国主权信用评级展望下调至“负面”](https://news.cctv.com/2026/11/28/ARTIjNVAdwNRiv5KdhaRWl2w261128.shtml)
-
-+ [24小时超百次袭击 胡塞武装与沙特互袭升级 冲突或陷“消耗模式”](https://news.cctv.com/2026/11/28/ARTIjmOQNQWlxaCBNMBaXaIN261128.shtml)
-
-+ [普京：俄新型核潜艇“彼尔姆”号将加入太平洋舰队](https://news.cctv.com/2026/11/28/ARTIehlhlG6rbNBWXDqxnSt6261128.shtml)
-
-+ [探月通信有保障！我国主导推动ITU通过月球探索新决议](https://news.cctv.com/2026/11/28/ARTIOraEQbWOoKFHNa8wkr1P261127.shtml)
-
-+ [菌草，岛国农业的新希望（第一现场）](https://news.cctv.com/2026/11/27/ARTI8unqgExfQ7UsKfTe8aEZ261127.shtml)
-
-+ [打造创新支柱，促进亚太共同繁荣（亚太合作启新程）](https://news.cctv.com/2026/11/27/ARTIaXAfKfvcmpYXIFFLEIBS261127.shtml)
-
-+ [多国市长代表相聚新疆 感受丝路城市发展活力](https://news.cctv.com/2026/11/27/ARTIIWWaYKhwNFGik90oyojx261127.shtml)
-
-+ [新西兰看守政府总理：寻求组建稳定的新政府](https://news.cctv.com/2026/11/27/ARTIBrBtNz5qJ1AO5sLn9t7A261127.shtml)
-
-+ [韩国高考作弊查处量激增 涉智能设备案件增至去年3.6倍](https://news.cctv.com/2026/11/27/ARTIHN0DBYP6UPxysNCUT8hQ261127.shtml)
 
