@@ -159,3 +159,9 @@
 
 + [加拿大、乌克兰等九国正式启动防务银行](https://news.cctv.com/2026/12/01/ARTIdCTntpwnqkeepKPiafVz261201.shtml)
 
++ [经合组织上调2026年全球经济增速预期至3.2%](https://news.cctv.com/2026/12/04/ARTIfXxcvd3de0cFXDeugEAE261204.shtml)
+
++ [驻大阪总领馆提醒领区中国公民切勿买卖、出借银行账户](https://news.cctv.com/2026/12/04/ARTI34hW3ctPPJGTnBpo2jYP261204.shtml)
+
++ [韩国前总统尹锡悦涉无人机案二审被判处有期徒刑23年](https://news.cctv.com/2026/12/04/ARTIrYKJK7XFOtzPZ13D5J60261204.shtml)
+

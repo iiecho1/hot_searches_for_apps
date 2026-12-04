@@ -25,3 +25,17 @@
 
 + [绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统](https://m.ithome.com/html/1036668.htm)
 
++ [“你相信猫王还活着吗？”英伟达黄仁勋遭离谱提问，频现无语表情包](https://m.ithome.com/html/1036896.htm)
+
++ [麒麟 9030 Pro 芯片：华为 Mate80 Pro Max 风驰版 16+512G 8499 → 5499 元](https://m.ithome.com/html/1036914.htm)
+
++ [6.4 万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架](https://m.ithome.com/html/1037158.htm)
+
++ [网易云音乐官宣适配苹果 iPhone Duo 折叠屏手机](https://m.ithome.com/html/1036816.htm)
+
++ [黄仁勋首次承认与英伟达高管有婚外情](https://m.ithome.com/html/1036716.htm)
+
++ [金山软件：雷军与求伯君终止投票同意协议，终止后雷军持股约 23.41%](https://m.ithome.com/html/1037171.htm)
+
++ [华为 Mate 90 Air 手机发售：薄至 6.58mm、麒麟 9020 处理器，4999 元起（国补后 4499 元起）](https://m.ithome.com/html/1036743.htm)
+

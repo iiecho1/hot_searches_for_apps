@@ -101,3 +101,65 @@
 
 + [【Unity】SpriteShape形状编辑器工具使用Demo案例](https://blog.csdn.net/qq_39574690/article/details/171669288)
 
++ [【人工智能驱动的电催化研究-15】数据字典——电解液、pH、参比与归一化](https://blog.csdn.net/2402_84593233/article/details/171815690)
+
++ [delta-io/delta-rs 工程评测：Rust 原生 Delta Lake 访问库的静态证据与迁移边界](https://blog.csdn.net/TunerT_TQ/article/details/171816531)
+
++ [K8s Operator 落地：调谐循环、Finalizer 与状态漂移的 4 个坑](https://blog.csdn.net/2501_92769340/article/details/171775653)
+
++ [入职即立项，40克的AI眼镜是怎么磨出来的？讯飞葛畅：在大厂里，我把自己当成创业者 | 万有引力](https://blog.csdn.net/tangxiaoyin/article/details/171865766)
+
++ [【Linux网络】UDP 为什么一次 sendto 对应一次 recvfrom？从端口分用、数据报到 Linux 内核 sk_buff 深入解析](https://blog.csdn.net/2402_87731470/article/details/171862127)
+
++ [MySQL——表的约束](https://blog.csdn.net/2501_93697341/article/details/171648159)
+
++ [关于推荐 T-MOTOR F1404、F1408 II 无刷电机纳入车模正式可选配件目录的说明](https://blog.csdn.net/zhuoqingjoking97298/article/details/171823035)
+
++ [Agent 配置热更新：不停机调整策略、Prompt与工具](https://blog.csdn.net/sinat_41617212/article/details/171869356)
+
++ [思科路由器命令大全：Show 命令速查手册与实战排障指南](https://blog.csdn.net/qq_41840843/article/details/171828011)
+
++ [OBS Studio鸿蒙迁移实录1：总览——把桌面级录屏推流软件装进HarmonyOS NEXT，预览/录制/推流全部真机跑](https://blog.csdn.net/sjw890821sjw/article/details/171774823)
+
++ [基于YOLOv8、v10、v11、v12、26深度学习的传送带缺陷识别检测系统-网页端、小程序端和UI界面三端同步](https://blog.csdn.net/m0_68036862/article/details/171663312)
+
++ [AI日报｜2026-12-03：审计旧 Harness / 可合并评测 / Copilot 安全审查](https://blog.csdn.net/w1191474296/article/details/171821583)
+
++ [【Python编程快速上手—让繁琐工作自动化】(组织文件:用Python批量改名,把整个文件夹打包备份)](https://blog.csdn.net/2401_87629362/article/details/171604616)
+
++ [事务隔离级别、MVCC 与锁：一条线串起来](https://blog.csdn.net/2401_88601046/article/details/171821299)
+
++ [Trymodel 现已可选用 GPT-6.2 Astra：一个平台切换 Claude、Gemini 和 DeepSeek](https://blog.csdn.net/xianyu120/article/details/171869081)
+
++ [Redis 高可用集群终极指南：主从、哨兵、Cluster 有何区别？为什么 16384 个槽？脑裂怎么防？（附选型与实战）](https://blog.csdn.net/qq_36506963/article/details/171728037)
+
++ [工业时序数据库选型：电力、智能制造、石化、核工业、航天，分别需要怎样的工业时序数据库？](https://blog.csdn.net/2401_86326742/article/details/171821115)
+
++ [让 GeoTools 自动识别任意 GeoTIFF 坐标系：三级自适应 CRS 解析器实战](https://blog.csdn.net/yelangkingwuzuhu/article/details/171775095)
+
++ [将 YOLO 导出为 ONNX](https://blog.csdn.net/zengjiajun2006/article/details/171727606)
+
++ [服务器负载很高该先查哪里？cAdvisor从宿主机定位到具体容器](https://blog.csdn.net/lbbxmx111/article/details/171870578)
+
++ [【码动四季·冬】我的 2026 开源成绩单：一年 10 个仓库、257 次提交的全景复盘](https://blog.csdn.net/qq_35366330/article/details/171774324)
+
++ [向量数据库选型会：被追问三个问题之后，候选名单只剩两个](https://blog.csdn.net/COLLINSXU/article/details/171865737)
+
++ [【Spring-响应式编程】`onErrorContinue` 的作用是什么？使用它有什么潜在的风险（如丢失上下文）？](https://blog.csdn.net/qq_21383435/article/details/159892791)
+
++ [核A写了1核B读到0：嵌入式多核缺陷单测全绿也漏](https://blog.csdn.net/qq_15410539/article/details/171844635)
+
++ [chat2api：将 Web UI 能力封装为 API](https://blog.csdn.net/weixin_62528784/article/details/171870664)
+
++ [Umami网站分析实战：Typecho接入统计脚本与访问来源数据验证](https://blog.csdn.net/AIRoses/article/details/171854936)
+
++ [SaaS 接入 BI，前端传一个 tenantId 就能实现数据隔离吗？](https://blog.csdn.net/powertoolsteam/article/details/171803357)
+
++ [防火墙VRF引流实验](https://blog.csdn.net/CCyujieyujie/article/details/171763508)
+
++ [Web 端反爬与反抓包防御体系全解析](https://blog.csdn.net/csdn_silent/article/details/171795078)
+
++ [「论文导读」SelfQuant：27B 模型给自己写混合精度量化方案，平均 3.88 bit 守住 4 bit 预算，KL 比均匀 GPTQ 低 10.9%](https://blog.csdn.net/lexchien/article/details/171822808)
+
++ [MiniMax M4 发布：2.74T 参数、KV 缓存塞进 SSD，在昇腾上跑出 GB300 三倍吞吐](https://blog.csdn.net/liferecords/article/details/171842145)
+
