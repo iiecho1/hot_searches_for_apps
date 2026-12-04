@@ -1,5 +1,39 @@
 ## CCTV新闻 
-### 2026-12-03
+### 2026-12-04
+
++ [中国第21批援乍得医疗队队员获颁乍得国家勋章](https://news.cctv.com/2026/12/04/ARTIAKjT45KlNfCzLlzjDRs1261204.shtml)
+
++ [菲律宾副总统莎拉·杜特尔特首次出席弹劾审理](https://news.cctv.com/2026/12/04/ARTISAfty3PF257EVfPHbYCW261204.shtml)
+
++ [俄外长：网传的英法领导人通话记录“是真实的”](https://news.cctv.com/2026/12/04/ARTIwtyLCGAQOxMGYJUmKBEv261204.shtml)
+
++ [当中国味道融入秘鲁日常](https://news.cctv.com/2026/12/04/ARTIQfk8WcdN9fwug2YFw0E4261204.shtml)
+
++ [全球瞭望｜卢旺达媒体：中国发展实践为世界提供有益启示](https://news.cctv.com/2026/12/04/ARTIKN3Rvw6C17IBNlTcf71o261204.shtml)
+
++ [开通这五年，中老铁路见证的幸福故事](https://news.cctv.com/2026/12/04/ARTIllAB6nX7AgKtqN6zckje261204.shtml)
+
++ [从设施联通到民心相通——钢铁大动脉绘就中老合作新画卷](https://photo.cctv.com/2026/12/04/PHOA29sTsewhy0EpgKjzsq7W261204.shtml)
+
++ [法总统府：网传法英领导人涉俄乌冲突通话记录系伪造](https://news.cctv.com/2026/12/04/ARTI4zs8dtWmRrAxbnDp2QHQ261204.shtml)
+
++ [叙利亚证实海军司令在沙特执行联合训练项目时身亡](https://news.cctv.com/2026/12/04/ARTI2RnnlU0wNOvTunmJ8dmf261204.shtml)
+
++ [俄副外长：西方对抗路线危及欧安组织前景](https://news.cctv.com/2026/12/04/ARTIhbXbPYnsMZDnd7sY6L8A261204.shtml)
+
++ [古特雷斯呼吁停止袭击商业船舶 确保国际航运通道安全](https://news.cctv.com/2026/12/04/ARTIr8jWnBE8QyHLsGvvlb38261204.shtml)
+
++ [俄外交部就网络流传的通话记录召见英法两国大使](https://news.cctv.com/2026/12/04/ARTImXlBJg43Kv4ZBkoJM6dO261204.shtml)
+
++ [国际移民组织：加沙流离失所者生存条件进一步恶化](https://news.cctv.com/2026/12/04/ARTIk10yv3APWm3sFCb4VMJT261204.shtml)
+
++ [特朗普否认考虑撤换美防长赫格塞思](https://news.cctv.com/2026/12/03/ARTIHZAEu9GWjpBqDg9Bs6Ws261203.shtml)
+
++ [沙特一海军营地发生事故 致数名来访叙利亚军官身亡](https://news.cctv.com/2026/12/03/ARTIZqhSTTxwrYksUNeytRm0261203.shtml)
+
++ [美国驻菲律宾大使馆因“安全事件”短暂闭馆](https://news.cctv.com/2026/12/03/ARTIkkXSWKRlO1xaVXequ4GG261203.shtml)
+
++ [知情人士称霍尔木兹海峡冲突美军战损超出公开数据](https://news.cctv.com/2026/12/03/ARTIZiH2pyIhXSkxrZ79JhWP261203.shtml)
 
 + [时隔16年 韩国重启亲日反民族行为者财产追缴](https://news.cctv.com/2026/12/03/ARTI9aWSb0J6sPNH5I0B4O4l261203.shtml)
 
@@ -124,38 +158,4 @@
 + [内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议](https://news.cctv.com/2026/12/01/ARTIX4ZnVO5HnK3SzvLoXDuJ261201.shtml)
 
 + [加拿大、乌克兰等九国正式启动防务银行](https://news.cctv.com/2026/12/01/ARTIdCTntpwnqkeepKPiafVz261201.shtml)
-
-+ [泽连斯基：与欧盟及北约官员举行会晤 讨论安全保障](https://news.cctv.com/2026/12/01/ARTIoS4tu9lgLxLBRt1hw1hB261201.shtml)
-
-+ [厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关](https://news.cctv.com/2026/12/01/ARTIuy6qAFOHw31ln669aPMb261201.shtml)
-
-+ [安理会就下任联合国秘书长遴选举行第十轮意向性投票](https://news.cctv.com/2026/12/01/ARTI4O6kZn1hrLJXfdMHOF23261201.shtml)
-
-+ [通讯丨科技赋能早期预警 中非深化防灾减灾合作](https://news.cctv.com/2026/11/30/ARTIyRGtAjNWyqUeHYnHsfP8261130.shtml)
-
-+ [伊朗称缴获的“星链”设备属合法战利品](https://news.cctv.com/2026/11/30/ARTI2rap3VLQ3YoaQKQSYe6P261130.shtml)
-
-+ [巴基斯坦总统祝贺神舟载人飞船安全返回](https://news.cctv.com/2026/11/30/ARTIrANFTqdrqV3I48kwzw9j261130.shtml)
-
-+ [俄方预期新一轮俄美乌三方谈判在年底前举行](https://news.cctv.com/2026/11/30/ARTI6UF5IJQnjIi1Jl2KS7r5261130.shtml)
-
-+ [缅甸客车坠入山谷事故死亡人数升至24人](https://news.cctv.com/2026/11/30/ARTIibCONxE5DzSX1NXCr71l261130.shtml)
-
-+ [拉特群岛发生7.4级地震 震源深度10千米](https://news.cctv.com/2026/11/30/ARTIRZRyG8lOLjT8hJXJFbRg261130.shtml)
-
-+ [西班牙人民党宣布赢得议会选举](https://news.cctv.com/2026/11/30/ARTIotHHkHRjvrPNzY6zYFRu261130.shtml)
-
-+ [刚果（金）本轮埃博拉疫情死亡病例超6000例](https://news.cctv.com/2026/11/30/ARTIi5XGFBnvnDpDhEYubzDo261129.shtml)
-
-+ [内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明](https://news.cctv.com/2026/11/30/ARTIN4jeW80cOkTQwUjcqSaa261129.shtml)
-
-+ [“欧佩克+”主要产油国呼吁确保能源供应安全](https://news.cctv.com/2026/11/30/ARTIUBJ6agoGdumodIoCko27261130.shtml)
-
-+ [佩斯科夫：就乌克兰问题与欧洲国家开展谈判 俄持开放态度](https://news.cctv.com/2026/11/30/ARTIWRrYWcJ0YTvdSno5qrQ3261130.shtml)
-
-+ [利库德集团否认内塔尼亚胡向埃森科特提议轮流执政](https://news.cctv.com/2026/11/30/ARTIorqsEX2A0PQqB17vcfiF261130.shtml)
-
-+ [日本拟重新定义“老年人” 或将门槛提升至70岁](https://news.cctv.com/2026/11/30/ARTINjLOn8XQdenlWzO3YoKJ261129.shtml)
-
-+ [巴基斯坦宣布向沙特阿拉伯派遣部队](https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml)
 

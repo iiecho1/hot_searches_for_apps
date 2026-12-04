@@ -1,27 +1,27 @@
 ## IT之家 
-### 2026-12-03
+### 2026-12-04
 
-+ [股神巴菲特去世，享年 96 岁](https://m.ithome.com/html/1035390.htm)
++ [告别“大黑边”！微信 iOS 版 8.0.81 全面适配 iPhone Duo，还有液态玻璃](https://m.ithome.com/html/1036555.htm)
 
-+ [英伟达 CEO 黄仁勋经受近 12 小时美国闭门听证，在安保人员护送下沉默离场](https://m.ithome.com/html/1035634.htm)
++ [比特币大跌！今日已有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活](https://m.ithome.com/html/1036535.htm)
 
-+ [历史性突破！联合国开发计划署宣布中国首次迈入极高人类发展水平](https://m.ithome.com/html/1035456.htm)
++ [“蹭饭”攻略失效：12306 高铁商务座计费改为 100km 起步，12 月 28 日起施行](https://m.ithome.com/html/1036585.htm)
 
-+ [演员迈克尔 &#183; 凯恩去世：享年 93 岁，曾出演《蝙蝠侠》三部曲、《盗梦空间》、《星际穿越》等](https://m.ithome.com/html/1035418.htm)
++ [中国电信天翼终端发布麦芒 50 手机：“HUAWEI”标回归，定价 2599 元起](https://m.ithome.com/html/1036401.htm)
 
-+ [英伟达黄仁勋首次公开承认有多起婚外情](https://m.ithome.com/html/1035644.htm)
++ [小米 18 手机拍摄样张公布：徕卡光学 + 传奇一瞬，号称小米标准版史上最大影像跃升](https://m.ithome.com/html/1036392.htm)
 
-+ [英伟达黄仁勋“皮衣刀客”形象生变，改穿“老干部”风格夹克](https://m.ithome.com/html/1035653.htm)
++ [曝华为明年新机主打「阔」：直屏、折叠、影像 / 高端旗舰、中端拍照机都要「阔」](https://m.ithome.com/html/1036262.htm)
 
-+ [补齐解锁遗憾：曝某 2027 年度旗舰机评估「微阔屏」，支持 3D 人脸，预计归属华为 Mate 100 系列](https://m.ithome.com/html/1035438.htm)
++ [苹果 CEO 特努斯：微信已为 iPhone Duo 完成进一步优化](https://m.ithome.com/html/1036744.htm)
 
-+ [破亿后的重奖：华为鸿蒙生态团队 61987 名员工获“大功连”，9356 名 OD 人员另发两月工资](https://m.ithome.com/html/1035812.htm)
++ [消息称 QQ iOS 版底栏已适配液态玻璃：需手动开启，按账号逐步灰度中](https://m.ithome.com/html/1036626.htm)
 
-+ [比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力](https://m.ithome.com/html/1035621.htm)
++ [MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片](https://m.ithome.com/html/1036619.htm)
 
-+ [手机今天也更新：华为 Mate 80 Pro Max 等机型确认将推 HarmonyOS 7.0.0.130 版本](https://m.ithome.com/html/1035468.htm)
++ [英伟达黄仁勋听证会手写笔记曝光：严重错误、吸取痛苦教训、更加谨慎](https://m.ithome.com/html/1036710.htm)
 
-+ [智感旋转、AI 快捷栏都来了：华为 Mate 80 系列手机开推鸿蒙 HarmonyOS 7.0.0.130 版本](https://m.ithome.com/html/1035517.htm)
++ [自动锁敌、自动击发、自动毁伤！我国自研新一代智能化枪械亮相航展，网友直呼开挂了](https://m.ithome.com/html/1036642.htm)
 
-+ [张雪机车投资 9 亿元新工厂将开工：网友评论想去做保洁，张雪回应月薪应该有四五千](https://m.ithome.com/html/1035559.htm)
++ [绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统](https://m.ithome.com/html/1036668.htm)
 
