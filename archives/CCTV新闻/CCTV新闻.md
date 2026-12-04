@@ -1,5 +1,11 @@
 ## CCTV新闻 
-### 2026-12-04
+### 2026-12-05
+
++ [经合组织上调2026年全球经济增速预期至3.2%](https://news.cctv.com/2026/12/04/ARTIfXxcvd3de0cFXDeugEAE261204.shtml)
+
++ [驻大阪总领馆提醒领区中国公民切勿买卖、出借银行账户](https://news.cctv.com/2026/12/04/ARTI34hW3ctPPJGTnBpo2jYP261204.shtml)
+
++ [韩国前总统尹锡悦涉无人机案二审被判处有期徒刑23年](https://news.cctv.com/2026/12/04/ARTIrYKJK7XFOtzPZ13D5J60261204.shtml)
 
 + [中国第21批援乍得医疗队队员获颁乍得国家勋章](https://news.cctv.com/2026/12/04/ARTIAKjT45KlNfCzLlzjDRs1261204.shtml)
 
@@ -152,16 +158,4 @@
 + [两千人滞留克里特岛，官员称“局势已经失控”，希腊拉响欧洲新一轮移民潮警报](https://news.cctv.com/2026/12/01/ARTISUH6uezzwCA7YZlywrqb261201.shtml)
 
 + [极右翼谋求入阁，“防火墙”千疮百孔，西班牙大选“变天”冲击欧洲](https://news.cctv.com/2026/12/01/ARTIhyyoW4XAMCGo1VfDjHIS261201.shtml)
-
-+ [北美观察丨避免政府停摆谈判陷僵局 美国仅剩11天窗口期](https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml)
-
-+ [内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议](https://news.cctv.com/2026/12/01/ARTIX4ZnVO5HnK3SzvLoXDuJ261201.shtml)
-
-+ [加拿大、乌克兰等九国正式启动防务银行](https://news.cctv.com/2026/12/01/ARTIdCTntpwnqkeepKPiafVz261201.shtml)
-
-+ [经合组织上调2026年全球经济增速预期至3.2%](https://news.cctv.com/2026/12/04/ARTIfXxcvd3de0cFXDeugEAE261204.shtml)
-
-+ [驻大阪总领馆提醒领区中国公民切勿买卖、出借银行账户](https://news.cctv.com/2026/12/04/ARTI34hW3ctPPJGTnBpo2jYP261204.shtml)
-
-+ [韩国前总统尹锡悦涉无人机案二审被判处有期徒刑23年](https://news.cctv.com/2026/12/04/ARTIrYKJK7XFOtzPZ13D5J60261204.shtml)
 
