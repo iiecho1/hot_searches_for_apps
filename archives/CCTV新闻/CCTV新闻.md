@@ -1,5 +1,27 @@
 ## CCTV新闻 
-### 2026-12-05
+### 2026-12-06
+
++ [日本前外相：日本是导致日中关系恶化的责任方](https://news.cctv.com/2026/12/05/ARTIPG8KP5pY9O0pRC60USNg261205.shtml)
+
++ [联合国教科文组织第21届非遗大会闭幕 新添60项人类非遗](https://news.cctv.com/2026/12/05/ARTIH4deSz0A7GvZ6pveBPXQ261205.shtml)
+
++ [探访英国国家铁路博物馆](https://photo.cctv.com/2026/12/05/PHOAiImU3s1yeGzK7BgYdeL6261205.shtml)
+
++ [11月份中国大宗商品价格指数同比上涨15.5%](https://news.cctv.com/2026/12/05/ARTIVr0rPNXf1LSFB7UaqmXA261205.shtml)
+
++ [一架美F-16战机在霍尔木兹海峡附近坠毁](https://news.cctv.com/2026/12/05/ARTI0b3yUlOirhYS3dCifgau261205.shtml)
+
++ [民调显示：德国民众对援乌支持度进一步下滑](https://news.cctv.com/2026/12/05/ARTIAXQmpVIghn1k4o7pEzQy261205.shtml)
+
++ [美国移民与海关执法局官员开枪击中1人 伤者被送医](https://news.cctv.com/2026/12/05/ARTInkdVjzygKkuTZIeku9vT261205.shtml)
+
++ [乌克兰首都基辅遭弹道导弹袭击 致1死12伤](https://news.cctv.com/2026/12/05/ARTI77qitTH1ySAzZNl6vm7f261205.shtml)
+
++ [第18届中西亚经合组织峰会在德黑兰举行](https://news.cctv.com/2026/12/05/ARTIN24NSJF690PJumrCDzVr261205.shtml)
+
++ [俄外长将率代表团出席在美举行的二十国集团峰会](https://news.cctv.com/2026/12/05/ARTIykj4rV56qh8DF0AQD4n5261205.shtml)
+
++ [英法发表联合声明 否认网传领导人通话真实性](https://news.cctv.com/2026/12/05/ARTIbeNGY4Uk0nLv4udWDzhp261205.shtml)
 
 + [经合组织上调2026年全球经济增速预期至3.2%](https://news.cctv.com/2026/12/04/ARTIfXxcvd3de0cFXDeugEAE261204.shtml)
 
@@ -134,50 +156,4 @@
 + [中方敦促国际社会为实现巴以和平采取有力行动](https://news.cctv.com/2026/12/02/ARTIvpdI9ZyaqNrls5MLRSs7261202.shtml)
 
 + [特朗普：美国已无意与伊朗达成协议以结束冲突](https://news.cctv.com/2026/12/02/ARTIg0tPpW0zkDYUunTB75Z7261202.shtml)
-
-+ [“巴铁”航天员是如何炼成的？考核项目揭秘](https://news.cctv.com/2026/12/02/ARTIJCwqlcbjUyXHSIyHJvdo261202.shtml)
-
-+ [古特雷斯称不会留任联合国秘书长](https://news.cctv.com/2026/12/02/ARTITjWjzkwZUQgutl4EHEhu261202.shtml)
-
-+ [以防长重申解除哈马斯武装前加沙不会开始重建](https://news.cctv.com/2026/12/01/ARTI4gb8J7eZtn5vzkTdmNyy261201.shtml)
-
-+ [西班牙官方公报发布皇家法令 首相桑切斯及其内阁成员正式解职](https://news.cctv.com/2026/12/01/ARTIrK821Yk6crQx2O4K7imv261201.shtml)
-
-+ [同心致远，共赴中国—东盟“3.0之约”（和音）](https://news.cctv.com/2026/12/01/ARTIJtdhFvDbqVYFLlyZlwuE261201.shtml)
-
-+ [警惕日本数智化“洗白”新套路（国际论坛）](https://news.cctv.com/2026/12/01/ARTIHFu45bCyJj4IQqjdIkV8261201.shtml)
-
-+ [国际随笔丨从阴谋论博主到关西腔漫才，日本安保宣传为何越来越“戏精”？](https://news.cctv.com/2026/12/01/ARTIk3ICuLIVvSPYpjj2DbQb261201.shtml)
-
-+ [火山喷发造陆 日本又想“改地图”？](https://news.cctv.com/2026/12/01/ARTIpIrexmha99uXK9KtL0Oe261201.shtml)
-
-+ [朝鲜劳动党总书记、国务委员长金正恩抵达北京](https://news.cctv.com/2026/12/01/ARTI1CGMUfAClRnMBOlqR4XC261201.shtml)
-
-+ [马克龙警告特朗普不应“干涉”法国总统选举](https://news.cctv.com/2026/12/01/ARTINzsdad7q8hPltKmUvZED261201.shtml)
-
-+ [两千人滞留克里特岛，官员称“局势已经失控”，希腊拉响欧洲新一轮移民潮警报](https://news.cctv.com/2026/12/01/ARTISUH6uezzwCA7YZlywrqb261201.shtml)
-
-+ [极右翼谋求入阁，“防火墙”千疮百孔，西班牙大选“变天”冲击欧洲](https://news.cctv.com/2026/12/01/ARTIhyyoW4XAMCGo1VfDjHIS261201.shtml)
-
-+ [探访英国国家铁路博物馆](https://photo.cctv.com/2026/12/05/PHOAiImU3s1yeGzK7BgYdeL6261205.shtml)
-
-+ [11月份中国大宗商品价格指数同比上涨15.5%](https://news.cctv.com/2026/12/05/ARTIVr0rPNXf1LSFB7UaqmXA261205.shtml)
-
-+ [一架美F-16战机在霍尔木兹海峡附近坠毁](https://news.cctv.com/2026/12/05/ARTI0b3yUlOirhYS3dCifgau261205.shtml)
-
-+ [民调显示：德国民众对援乌支持度进一步下滑](https://news.cctv.com/2026/12/05/ARTIAXQmpVIghn1k4o7pEzQy261205.shtml)
-
-+ [美国移民与海关执法局官员开枪击中1人 伤者被送医](https://news.cctv.com/2026/12/05/ARTInkdVjzygKkuTZIeku9vT261205.shtml)
-
-+ [乌克兰首都基辅遭弹道导弹袭击 致1死12伤](https://news.cctv.com/2026/12/05/ARTI77qitTH1ySAzZNl6vm7f261205.shtml)
-
-+ [第18届中西亚经合组织峰会在德黑兰举行](https://news.cctv.com/2026/12/05/ARTIN24NSJF690PJumrCDzVr261205.shtml)
-
-+ [俄外长将率代表团出席在美举行的二十国集团峰会](https://news.cctv.com/2026/12/05/ARTIykj4rV56qh8DF0AQD4n5261205.shtml)
-
-+ [英法发表联合声明 否认网传领导人通话真实性](https://news.cctv.com/2026/12/05/ARTIbeNGY4Uk0nLv4udWDzhp261205.shtml)
-
-+ [联合国教科文组织第21届非遗大会闭幕 新添60项人类非遗](https://news.cctv.com/2026/12/05/ARTIH4deSz0A7GvZ6pveBPXQ261205.shtml)
-
-+ [日本前外相：日本是导致日中关系恶化的责任方](https://news.cctv.com/2026/12/05/ARTIyGbZfRyKOE31Ez3muzZp261205.shtml)
 
