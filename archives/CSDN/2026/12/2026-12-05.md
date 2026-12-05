@@ -125,3 +125,41 @@
 
 + [Flutter 3.50 拆分两大设计包，趁机搭一套干净的跨端系统](https://blog.csdn.net/leopold_man/article/details/171871767)
 
++ [Spring AI RAG 实战：文档检索增强生成与向量存储](https://blog.csdn.net/vipxieliang/article/details/171797746)
+
++ [Python帕累托分析实战：用二八法则找出贡献80%营收的核心商品](https://blog.csdn.net/m0_64336780/article/details/171420022)
+
++ [AI时代下，写博客的意义体现在哪里？](https://blog.csdn.net/JYF2007ABC/article/details/171905565)
+
++ [阿里云大数据组件](https://blog.csdn.net/weixin_44624117/article/details/171900709)
+
++ [AI和大模型—大模型中的位置编码分析](https://blog.csdn.net/fpcc/article/details/171893223)
+
++ [2026年十大流行语全解析：词元、手搓、××友好型、新大众××、夯爆了、不烧心、中国购物开箱（China Haul）、大结果、一人公司、中式DNA觉醒……AI时代的中文热词图谱](https://blog.csdn.net/qq_44866828/article/details/171869987)
+
++ [Contact Harness——使VLM智能体执行高接触操作：无微调、无演示，GPT-6 Astra直接做插拔，辅以力反馈和触觉](https://blog.csdn.net/v_JULY_v/article/details/171867292)
+
++ [AI与大模型新闻日报 | 2026-12-05](https://blog.csdn.net/dozenyaoyida/article/details/171888213)
+
++ [纠删码：用代数换存储](https://blog.csdn.net/2604_97288100/article/details/171889232)
+
++ [《C++ 多线程详解：线程创建、线程栈空间、线程调度与数据竞争》](https://blog.csdn.net/2301_81905419/article/details/171871608)
+
++ [DolphinDB 备份恢复实战：分区级备份、恢复演练与误删处置](https://blog.csdn.net/Rqaqedamancy/article/details/171900583)
+
++ [LangGraph + HITL 打造高可用智能客服：PDF知识库 + SQLite + 前后端分离（附源码）](https://blog.csdn.net/2502_91348431/article/details/171869714)
+
++ [本地大模型跑通后怎么做成应用？Dify接入Ollama搭建聊天助手](https://blog.csdn.net/2301_81152266/article/details/171815578)
+
++ [我用 X6 Harness 做了块会自动拆解的 WebGPU 机械腕表：单文件、零引擎、7 章滚动拆解](https://blog.csdn.net/m0_55394328/article/details/171862015)
+
++ [Docker（二）——使用 Docker 部署 FastAPI 应用](https://blog.csdn.net/KJ_28/article/details/171813219)
+
++ [在 4K 电视会议屏上项目管理、甘特图、工作负载图](https://blog.csdn.net/u010604770/article/details/171723848)
+
++ [计算机网络篇28：传输层——epoll 的两种工作方式 LT 与 ET，水平触发与边缘触发](https://blog.csdn.net/2502_94387000/article/details/171905900)
+
++ [3GB 显存跑通 MiniMax H3？h3-ncnn-vulkan 实战解析：跨平台流式推理与立体声音频生成](https://blog.csdn.net/lzj781210/article/details/171839503)
+
++ [从 KubeCon 2026 看云原生运维新基线，Kyverno 策略治理如何拦住裸跑容器](https://blog.csdn.net/qwe0iop0/article/details/171906622)
+

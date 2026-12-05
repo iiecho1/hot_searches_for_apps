@@ -177,3 +177,7 @@
 
 + [英法发表联合声明 否认网传领导人通话真实性](https://news.cctv.com/2026/12/05/ARTIbeNGY4Uk0nLv4udWDzhp261205.shtml)
 
++ [联合国教科文组织第21届非遗大会闭幕 新添60项人类非遗](https://news.cctv.com/2026/12/05/ARTIH4deSz0A7GvZ6pveBPXQ261205.shtml)
+
++ [日本前外相：日本是导致日中关系恶化的责任方](https://news.cctv.com/2026/12/05/ARTIyGbZfRyKOE31Ez3muzZp261205.shtml)
+

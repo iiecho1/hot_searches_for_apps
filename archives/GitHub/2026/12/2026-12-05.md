@@ -23,3 +23,19 @@
 
 + [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
++ [jundot/omlx](https://github.com/jundot/omlx)
+
++ [unslothai/unsloth](https://github.com/unslothai/unsloth)
+
++ [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
++ [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
+
++ [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
+
++ [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)
+
++ [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+
++ [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
+
