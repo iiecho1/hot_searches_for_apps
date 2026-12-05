@@ -21,3 +21,5 @@
 
 + [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
++ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+

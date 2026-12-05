@@ -101,3 +101,27 @@
 
 + [我把CLAUDE.md编译成了规则：Ratchet拦住了npm和.env，却放过了rm -rf](https://blog.csdn.net/weixin_39885962/article/details/171804835)
 
++ [用 ModelSphere 在 RTX 6000D 上部署大模型，效果如何？ ](https://blog.csdn.net/2302_78391795/article/details/171868064)
+
++ [鸿蒙赶上了一个好时代：当 AI 接走适配里的重活，生态开始加速](https://blog.csdn.net/wodekouwei/article/details/171775003)
+
++ [2026 企业级数据分析 Agent 选型指南：帆软Dora、ThoughtSpot、阿里云 Quick BI 与 Smartbi 进阶能力对比](https://blog.csdn.net/yuanziok/article/details/171815373)
+
++ [【AI实战】markitdown中文版使用教程：把PDF、Word、Excel喂给大模型前先做这一步](https://blog.csdn.net/m0_46184312/article/details/171822350)
+
++ [Vue3商城后台实战：一款商品，从规格上架走到部分退款](https://blog.csdn.net/zhouzhongyan/article/details/170989524)
+
++ [视频文案改了又要重新录音？MOSS-TTS-Nano让普通电脑也能生成旁白](https://blog.csdn.net/2602_94956987/article/details/171870413)
+
++ [Go Web 开发知识点详解：从 HTTP 原理到 Gin 框架](https://blog.csdn.net/2402_88969947/article/details/171870939)
+
++ [PgHero轻量PostgreSQL监控：Docker部署、连接统计与执行计划](https://blog.csdn.net/m0_71444338/article/details/171864311)
+
++ [如何运用Spring Boot、uni-app、Element Plus从零开发一套预问诊系统？](https://blog.csdn.net/baina666/article/details/171862832)
+
++ [vue 表格组件实现复杂的电商 SKU 产品列表同时支持展开子表](https://blog.csdn.net/honkun6/article/details/171859981)
+
++ [一次前向预测 21 帧 3D 运动：把人和机器人的动作都写成表面几何](https://blog.csdn.net/Arborseek/article/details/171848527)
+
++ [Flutter 3.50 拆分两大设计包，趁机搭一套干净的跨端系统](https://blog.csdn.net/leopold_man/article/details/171871767)
+

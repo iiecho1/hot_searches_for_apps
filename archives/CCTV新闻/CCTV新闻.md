@@ -159,3 +159,21 @@
 
 + [极右翼谋求入阁，“防火墙”千疮百孔，西班牙大选“变天”冲击欧洲](https://news.cctv.com/2026/12/01/ARTIhyyoW4XAMCGo1VfDjHIS261201.shtml)
 
++ [探访英国国家铁路博物馆](https://photo.cctv.com/2026/12/05/PHOAiImU3s1yeGzK7BgYdeL6261205.shtml)
+
++ [11月份中国大宗商品价格指数同比上涨15.5%](https://news.cctv.com/2026/12/05/ARTIVr0rPNXf1LSFB7UaqmXA261205.shtml)
+
++ [一架美F-16战机在霍尔木兹海峡附近坠毁](https://news.cctv.com/2026/12/05/ARTI0b3yUlOirhYS3dCifgau261205.shtml)
+
++ [民调显示：德国民众对援乌支持度进一步下滑](https://news.cctv.com/2026/12/05/ARTIAXQmpVIghn1k4o7pEzQy261205.shtml)
+
++ [美国移民与海关执法局官员开枪击中1人 伤者被送医](https://news.cctv.com/2026/12/05/ARTInkdVjzygKkuTZIeku9vT261205.shtml)
+
++ [乌克兰首都基辅遭弹道导弹袭击 致1死12伤](https://news.cctv.com/2026/12/05/ARTI77qitTH1ySAzZNl6vm7f261205.shtml)
+
++ [第18届中西亚经合组织峰会在德黑兰举行](https://news.cctv.com/2026/12/05/ARTIN24NSJF690PJumrCDzVr261205.shtml)
+
++ [俄外长将率代表团出席在美举行的二十国集团峰会](https://news.cctv.com/2026/12/05/ARTIykj4rV56qh8DF0AQD4n5261205.shtml)
+
++ [英法发表联合声明 否认网传领导人通话真实性](https://news.cctv.com/2026/12/05/ARTIbeNGY4Uk0nLv4udWDzhp261205.shtml)
+
