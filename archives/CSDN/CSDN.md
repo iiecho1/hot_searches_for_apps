@@ -101,3 +101,39 @@
 
 + [Electron 在鸿蒙PC读文件、调打印机与串口](https://blog.csdn.net/2601_96950610/article/details/171909779)
 
++ [一句需求怎样变成能玩的3D网页？DeepSeek Harness从生成到运行实战](https://blog.csdn.net/u010726809/article/details/171809394)
+
++ [【L3 静态源码取证｜工程评测】databricks-solutions/ai-dev-kit ：Databricks 编码代理技能与 MCP 工具入口静态取证分析](https://blog.csdn.net/TunerT_TQ/article/details/171846089)
+
++ [从 HTML 到 APK：四六级阅读通 2.10 的编译原理、核心方法与 WebView 封装实战](https://blog.csdn.net/nmdbbzcl/article/details/171925731)
+
++ [路由器路由重分发命令：import-route 与 redistribute 的语法差异与排错实战](https://blog.csdn.net/qq_41840843/article/details/171890075)
+
++ [【无线传输】基于异构耦合和可翻转中性线在宇偶校验时间对称性中的宽范围稳健无线功率传输Matlab实现](https://blog.csdn.net/matlab_dingdang/article/details/171884341)
+
++ [INA219 读毫安级电流，LabVIEW 里没有现成库：自己封一个 SubVI](https://blog.csdn.net/bjcyck/article/details/171888192)
+
++ [Flutter低级教程（2027年1月重制版）](https://blog.csdn.net/2403_88863963/article/details/171877875)
+
++ [国产大模型开始卷效率了，阶跃 Step 5 实测](https://blog.csdn.net/CC1991_/article/details/171867187)
+
++ [Contact Harness——使VLM智能体执行高接触操作：无微调、无演示，GPT-6 Astra直接做插拔，辅以力反馈和触觉](https://blog.csdn.net/v_JULY_v/article/details/171867292)
+
++ [从 KubeCon 2026 看云原生运维新基线，Kyverno 策略治理如何拦住裸跑容器](https://blog.csdn.net/qwe0iop0/article/details/171906622)
+
++ [MyGo v0.11.1正式发布：聚焦 Markdown、富文本、编辑器与飞出层体验修复](https://blog.csdn.net/weixin_48502062/article/details/171821529)
+
++ [Qwen4‑35B‑A3B 正式开源， AtomGit 完成昇腾0Day 适配， 模型服务已上线 AtomCode](https://blog.csdn.net/csdn_codechina/article/details/171870549)
+
++ [第 28 篇：Promise 全解析：状态、then/catch/finally、静态方法 all/race/allSettled/any](https://blog.csdn.net/qq_27447515/article/details/171870688)
+
++ [基于 GitLab Webhook 实现 Jenkins 自动化构建（Pipeline 版）](https://blog.csdn.net/weixin_51867896/article/details/171907617)
+
++ [对比Dockerfile的copy和docker cp的区别](https://blog.csdn.net/zt15732625878/article/details/171897378)
+
++ [MATLAB：六个帧号都对得上，为什么还会配错日志？](https://blog.csdn.net/hxy_programmer/article/details/171927180)
+
++ [【MQ与中间件】容器内Java服务发不出邮件：docker network connect与JVM的DNS负缓存](https://blog.csdn.net/2403_88625492/article/details/171607211)
+
++ [K8S 的认证与安全](https://blog.csdn.net/2502_92810024/article/details/171891135)
+

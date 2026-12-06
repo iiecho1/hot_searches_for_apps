@@ -157,3 +157,13 @@
 
 + [特朗普：美国已无意与伊朗达成协议以结束冲突](https://news.cctv.com/2026/12/02/ARTIg0tPpW0zkDYUunTB75Z7261202.shtml)
 
++ [中国驻沙特使馆发布安全提醒](https://news.cctv.com/2026/12/06/ARTIr8ojUl0POv9exKOPYLt2261206.shtml)
+
++ [法国将把向俄罗斯公民发放的旅游签证数量减半](https://news.cctv.com/2026/12/06/ARTI4RoyhNB0R7zKrzuLgNsX261206.shtml)
+
++ [巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死](https://news.cctv.com/2026/12/06/ARTI2YWzsPBzZTQXN7cxoSnA261206.shtml)
+
++ [德国天然气储备率跌破50% 明显低于往年同期水平](https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml)
+
++ [美国胡德堡枪击案凶手已被执行死刑](https://news.cctv.com/2026/12/06/ARTIXw8pUXorW5RrYur4Op9z261206.shtml)
+
