@@ -167,3 +167,15 @@
 
 + [美国胡德堡枪击案凶手已被执行死刑](https://news.cctv.com/2026/12/06/ARTIXw8pUXorW5RrYur4Op9z261206.shtml)
 
++ [哈马斯证实军事负责人萨比赫身亡](https://news.cctv.com/2026/12/06/ARTIYvKjBKkTvZPQ98mI8rcj261206.shtml)
+
++ [驻冲绳美军士兵涉嫌酒驾被捕](https://news.cctv.com/2026/12/06/ARTIwUflWvAAaTi216YYjVa5261206.shtml)
+
++ [知情人士：初步迹象显示美军误击己方F-16战机](https://news.cctv.com/2026/12/06/ARTIRJvGEumUS6NVcXtTRL7g261206.shtml)
+
++ [伊朗警告：伊美局势“随时可能失控”](https://news.cctv.com/2026/12/06/ARTIvv1VzIffx8XWZm2ywheg261206.shtml)
+
++ [6名以色列团结党议员将加入正直党](https://news.cctv.com/2026/12/06/ARTIgTUFTmvZ9Xv2O35PB1jk261206.shtml)
+
++ [伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火](https://news.cctv.com/2026/12/06/ARTIGqc0GFTJRfrXqoceJb33261206.shtml)
+

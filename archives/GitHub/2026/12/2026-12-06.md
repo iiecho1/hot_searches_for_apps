@@ -29,3 +29,9 @@
 
 + [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
 
++ [andrewyng/openworker](https://github.com/andrewyng/openworker)
+
++ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+
++ [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
+

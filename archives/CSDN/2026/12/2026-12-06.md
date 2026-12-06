@@ -137,3 +137,47 @@
 
 + [K8S 的认证与安全](https://blog.csdn.net/2502_92810024/article/details/171891135)
 
++ [SpringBoot3+Vue3+Flowable 项目工时管理：日工时、周报审批与人工成本怎么闭环](https://blog.csdn.net/zhouzhongyan/article/details/166014911)
+
++ [AI技术学习｜Codex：Prompt、Thread、Context与沙箱审批机制](https://blog.csdn.net/2401_86112610/article/details/171910578)
+
++ [从词向量到 Transformer：AI 大模型背后的原理拆解](https://blog.csdn.net/zxc18344522713/article/details/171941785)
+
++ [【AI智能体】DeepSeek Harness 从部署到高级技能使用实战操作详解](https://blog.csdn.net/zhangcongyi420/article/details/171538323)
+
++ [OBS Studio鸿蒙迁移实录3：图形后端（上）——GLES 不是桌面 GL 的“子集“，shader 四连击与驱动黑盒](https://blog.csdn.net/sjw890821sjw/article/details/171894364)
+
++ [Nacos 部署上线与 Eureka 对比：从 Eureka 到 Nacos，值不值？（五）](https://blog.csdn.net/2502_93799892/article/details/171601218)
+
++ [工业时序数据库选型：电力、智能制造、石化、核工业、航天，分别需要怎样的工业时序数据库？](https://blog.csdn.net/2401_86326742/article/details/171821115)
+
++ [两大办公AI费用对比：6 个任务，耗时5小时让 AI 做表、做 PPT、搭3D场景，各要花多少钱？](https://blog.csdn.net/qq_51646682/article/details/171932409)
+
++ [【Agent】Google优化Swarm多智能体架构](https://blog.csdn.net/qq_35812205/article/details/171908872)
+
++ [Contact Harness——使VLM智能体执行高接触操作：无微调、无演示，GPT-6 Astra直接做插拔(插拔中改变光照/背景/插座位置)，辅以力反馈和触觉](https://blog.csdn.net/v_JULY_v/article/details/171867292)
+
++ [4 个 Agent 同题盖广州塔：出图最漂亮的那个，账单是 0](https://blog.csdn.net/beautifulmemory/article/details/171939839)
+
++ [地质学大一生转码自述：学完 C 后，我为什么押注 Java + Python，还盯上了蓝桥杯](https://blog.csdn.net/2602_96406895/article/details/171941741)
+
++ [【无人艇协同】面向效能均衡的救援基地群布局与异构无人艇配置协同优化Matlab复现含文献](https://blog.csdn.net/m0_57702748/article/details/171939030)
+
++ [【优化求解】基于系统动力学、遗传算法与熵权分类的可持续旅游优化与城市诊断框架的MATLAB实现](https://blog.csdn.net/m0_60703264/article/details/171937354)
+
++ [【数学建模】基于 MATLAB 的产品装配、质量检测、拆解返工与利润优化决策项目](https://blog.csdn.net/Matlab_dashi/article/details/171923883)
+
++ [【无人艇控制】基于matlab卡尔曼滤波-滑模控制的无人艇航向控制系统仿真【含Matlab源码 16259期】复现含文献](https://blog.csdn.net/TIQCmatlab/article/details/171928114)
+
++ [Java / Spring / LangGraph4j 什么时候该压缩对话历史](https://blog.csdn.net/qq_38315241/article/details/171819452)
+
++ [从零打造带降级路由的 Agentic RAG 校园智能体（附前端终端UI实战）](https://blog.csdn.net/qq_34940879/article/details/171905127)
+
++ [K8s集群启动全流程指南](https://blog.csdn.net/q1054261752/article/details/171907768)
+
++ [Agent 配置热更新：不停机调 Prompt、策略与工具](https://blog.csdn.net/2301_78967866/article/details/171905519)
+
++ [大模型LoRA微调实战：用LLaMA-Factory微调Qwen2.5-3B医疗问答模型](https://blog.csdn.net/weixin_50260670/article/details/171909492)
+
++ [Gemini Robotics 2 为机器人带来全身智能 （WBI）](https://blog.csdn.net/yorkhunter/article/details/171100493)
+

@@ -49,3 +49,7 @@
 
 + [礼来宣布国内首个口服 GLP-1 减重药“穆优达”开卖，电商预售 666 元起](https://m.ithome.com/html/1037536.htm)
 
++ [国际领先！全球最快的中国高铁列车 CR450 完成设计定型](https://m.ithome.com/html/1037357.htm)
+
++ [马斯克再次点赞中国制造：中国非常了不起，推荐大家去中国看看](https://m.ithome.com/html/1037289.htm)
+
