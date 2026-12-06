@@ -1,5 +1,55 @@
 ## CCTV新闻 
-### 2026-12-06
+### 2026-12-07
+
++ [普京：统俄党应坚持务实发展道路](https://news.cctv.com/2026/12/07/ARTIqenHMPVUdhDcWHMeyYFU261207.shtml)
+
++ [埃森科特考虑申请延长组阁期限](https://news.cctv.com/2026/12/07/ARTIbiSCvktBEiDtxMtdlwGy261207.shtml)
+
++ [伊朗捕获一架MQM-170型无人机](https://news.cctv.com/2026/12/07/ARTIan2QKdLMHPvioAMbzsZe261207.shtml)
+
++ [埃森科特或宣布组建少数派政府](https://news.cctv.com/2026/12/07/ARTIEhMK5JkVQuPZD4QiPQt6261207.shtml)
+
++ [美南部遭强风暴袭击 超480万人处于龙卷风警戒范围](https://news.cctv.com/2026/12/07/ARTIfnhK25F15CJXLvbYglIl261207.shtml)
+
++ [特朗普敦促美联储大幅降息](https://news.cctv.com/2026/12/07/ARTIBmmYPOFJSwjvPtx5fgPI261207.shtml)
+
++ [阿曼湾多艘油轮接连遭袭 霍尔木兹海峡安全风险持续升高](https://news.cctv.com/2026/12/07/ARTI2bjeBCg1YIGtFlhZjxes261207.shtml)
+
++ [德国儿童青少年酗酒问题反弹](https://news.cctv.com/2026/12/07/ARTIlQi4CuaoTuvMeo8UNbr1261207.shtml)
+
++ [美国参议院民主党领袖舒默宣布将于2028年退休](https://news.cctv.com/2026/12/07/ARTIkyuIqCoDxsSlg6aplV1M261207.shtml)
+
++ [印尼警方称巴布亚局势趋稳 5人因传播虚假信息被捕](https://news.cctv.com/2026/12/06/ARTImhCs0G7db4ZnBWCBhA2V261206.shtml)
+
++ [死灰复燃 日本自民党“黑金”丑闻议员筹款派对激增](https://news.cctv.com/2026/12/06/ARTInjACyuevpHUVwLzfyZzd261206.shtml)
+
++ [中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话](https://news.cctv.com/2026/12/06/ARTIHvxnBudmyexyOfQJ7Dhn261206.shtml)
+
++ [梅德韦杰夫再次当选统一俄罗斯党主席](https://news.cctv.com/2026/12/06/ARTIruDk2wkFCQU2n2SOkt0U261206.shtml)
+
++ [李在明夫妇正式入住青瓦台总统官邸](https://news.cctv.com/2026/12/06/ARTIztS4NAA3gKUq2BLq2Dxx261206.shtml)
+
++ [哈马斯证实军事负责人萨比赫身亡](https://news.cctv.com/2026/12/06/ARTIYvKjBKkTvZPQ98mI8rcj261206.shtml)
+
++ [驻冲绳美军士兵涉嫌酒驾被捕](https://news.cctv.com/2026/12/06/ARTIwUflWvAAaTi216YYjVa5261206.shtml)
+
++ [知情人士：初步迹象显示美军误击己方F-16战机](https://news.cctv.com/2026/12/06/ARTIRJvGEumUS6NVcXtTRL7g261206.shtml)
+
++ [伊朗警告：伊美局势“随时可能失控”](https://news.cctv.com/2026/12/06/ARTIvv1VzIffx8XWZm2ywheg261206.shtml)
+
++ [6名以色列团结党议员将加入正直党](https://news.cctv.com/2026/12/06/ARTIgTUFTmvZ9Xv2O35PB1jk261206.shtml)
+
++ [伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火](https://news.cctv.com/2026/12/06/ARTIGqc0GFTJRfrXqoceJb33261206.shtml)
+
++ [中国驻沙特使馆发布安全提醒](https://news.cctv.com/2026/12/06/ARTIr8ojUl0POv9exKOPYLt2261206.shtml)
+
++ [法国将把向俄罗斯公民发放的旅游签证数量减半](https://news.cctv.com/2026/12/06/ARTI4RoyhNB0R7zKrzuLgNsX261206.shtml)
+
++ [巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死](https://news.cctv.com/2026/12/06/ARTI2YWzsPBzZTQXN7cxoSnA261206.shtml)
+
++ [德国天然气储备率跌破50% 明显低于往年同期水平](https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml)
+
++ [美国胡德堡枪击案凶手已被执行死刑](https://news.cctv.com/2026/12/06/ARTIXw8pUXorW5RrYur4Op9z261206.shtml)
 
 + [日本前外相：日本是导致日中关系恶化的责任方](https://news.cctv.com/2026/12/05/ARTIPG8KP5pY9O0pRC60USNg261205.shtml)
 
@@ -108,74 +158,4 @@
 + [土耳其出土约1800年前女性全身雕像](https://news.cctv.com/2026/12/03/ARTI6XT9b7smjKCBwx8gZuis261203.shtml)
 
 + [因党内分歧及服役立法谈判僵局 以正直党组阁仍受阻](https://news.cctv.com/2026/12/03/ARTIOhxmB1AhIzugvr7GQWma261203.shtml)
-
-+ [印度贾坎德邦发生交通事故 致11人死亡](https://news.cctv.com/2026/12/03/ARTI3ZIkWGvn3PjbfCi9K0M5261203.shtml)
-
-+ [塞浦路斯总统说希望英国主权军事基地撤离](https://news.cctv.com/2026/12/03/ARTIevxwyY79P2hf4MjK3ItB261203.shtml)
-
-+ [俄称已就班加西港口船只遭袭事件召见阿尔巴尼亚及利比亚大使](https://news.cctv.com/2026/12/03/ARTI6br8c8xtMPWcupJdcHZ7261203.shtml)
-
-+ [俄表示将对爱沙尼亚关闭边境口岸采取反制措施](https://news.cctv.com/2026/12/02/ARTII2b1olV7vrIH4zJvw6IE261202.shtml)
-
-+ [联合国粮农组织：全球农业生产率增速降至60年来最低水平](https://news.cctv.com/2026/12/02/ARTIh7PGhormKdJDHpMlg7tF261202.shtml)
-
-+ [毛塔近海移民船遇险事故中有近200名塞移民死亡或失踪](https://news.cctv.com/2026/12/02/ARTIJCTH8ip2BlGmAy5lvHej261202.shtml)
-
-+ [霍尔木兹海峡一液化天然气运输船遭不明飞行物袭击](https://news.cctv.com/2026/12/02/ARTIUzT8fHDTtYWHAM0MKk8I261202.shtml)
-
-+ [国际移民组织说毛里塔尼亚沿海船只倾覆恐致百余人遇难](https://news.cctv.com/2026/12/02/ARTI2d7nsOUZUq4lcPgq39uQ261202.shtml)
-
-+ [法国与荷兰就核威慑合作框架达成一致](https://news.cctv.com/2026/12/02/ARTIcnjlhWOqcLSS315nUzfI261202.shtml)
-
-+ [中国公民所乘车辆被砸抢 中国驻津巴布韦使馆发布安全提醒](https://news.cctv.com/2026/12/02/ARTI7G0Roq6lBnAylRKKeKqg261202.shtml)
-
-+ [美国务卿：美在欧军事部署审查报告将“很快”公布](https://news.cctv.com/2026/12/02/ARTIVRdynGDgGtGi3GpBb3y5261202.shtml)
-
-+ [美国今年已出现12例麻疹相关死亡病例 超过2025年水平](https://news.cctv.com/2026/12/02/ARTIPHIvsZK52hHXxJeOSOOa261202.shtml)
-
-+ [伊朗称两艘油轮在霍尔木兹海峡海域发生爆炸](https://news.cctv.com/2026/12/02/ARTI4zAOo3a9JLkF8TwU7HEE261202.shtml)
-
-+ [联合国报告：中国首次迈入“极高人类发展水平”](https://news.cctv.com/2026/12/02/ARTIyIR8cYvtDCI6A1dMmdMQ261202.shtml)
-
-+ [谋开放 促联通 共发展（亚太合作启新程）](https://news.cctv.com/2026/12/02/ARTIQaXM0tswAmrm89jq6qPJ261202.shtml)
-
-+ [内塔尼亚胡动员“最后一搏” 正直党斥煽风点火](https://news.cctv.com/2026/12/02/ARTIBcKsyk0vw5urtB7ab0BY261202.shtml)
-
-+ [泰国前总理他信涉嫌冒犯君主罪案二审维持无罪判决](https://news.cctv.com/2026/12/02/ARTIVU3fmrwMEJZfUHaD6mwf261202.shtml)
-
-+ [伊朗议长：伊朗与中国在各领域持续深化合作](https://news.cctv.com/2026/12/02/ARTIrAnmG7tAfWfIslPIFgXs261202.shtml)
-
-+ [国际随笔丨中餐申遗，一桌菜里的中国与世界](https://news.cctv.com/2026/12/02/ARTIHluzlGiwzrlfNUW8T3FZ261202.shtml)
-
-+ [巴西延长中国公民赴巴短期免签政策至2028年底](https://news.cctv.com/2026/12/02/ARTIYs0qcea02xlh7nYiTEiB261202.shtml)
-
-+ [黎多地爆发抗议 反对将涉真主党案移交司法委员会](https://news.cctv.com/2026/12/02/ARTI0N993ZMMzNZQfBkZMTw4261202.shtml)
-
-+ [英国一空军基地报告发现“可疑包裹”](https://news.cctv.com/2026/12/02/ARTIjxIClDkbF5EC2T9Lj4dn261202.shtml)
-
-+ [中方敦促国际社会为实现巴以和平采取有力行动](https://news.cctv.com/2026/12/02/ARTIvpdI9ZyaqNrls5MLRSs7261202.shtml)
-
-+ [特朗普：美国已无意与伊朗达成协议以结束冲突](https://news.cctv.com/2026/12/02/ARTIg0tPpW0zkDYUunTB75Z7261202.shtml)
-
-+ [中国驻沙特使馆发布安全提醒](https://news.cctv.com/2026/12/06/ARTIr8ojUl0POv9exKOPYLt2261206.shtml)
-
-+ [法国将把向俄罗斯公民发放的旅游签证数量减半](https://news.cctv.com/2026/12/06/ARTI4RoyhNB0R7zKrzuLgNsX261206.shtml)
-
-+ [巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死](https://news.cctv.com/2026/12/06/ARTI2YWzsPBzZTQXN7cxoSnA261206.shtml)
-
-+ [德国天然气储备率跌破50% 明显低于往年同期水平](https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml)
-
-+ [美国胡德堡枪击案凶手已被执行死刑](https://news.cctv.com/2026/12/06/ARTIXw8pUXorW5RrYur4Op9z261206.shtml)
-
-+ [哈马斯证实军事负责人萨比赫身亡](https://news.cctv.com/2026/12/06/ARTIYvKjBKkTvZPQ98mI8rcj261206.shtml)
-
-+ [驻冲绳美军士兵涉嫌酒驾被捕](https://news.cctv.com/2026/12/06/ARTIwUflWvAAaTi216YYjVa5261206.shtml)
-
-+ [知情人士：初步迹象显示美军误击己方F-16战机](https://news.cctv.com/2026/12/06/ARTIRJvGEumUS6NVcXtTRL7g261206.shtml)
-
-+ [伊朗警告：伊美局势“随时可能失控”](https://news.cctv.com/2026/12/06/ARTIvv1VzIffx8XWZm2ywheg261206.shtml)
-
-+ [6名以色列团结党议员将加入正直党](https://news.cctv.com/2026/12/06/ARTIgTUFTmvZ9Xv2O35PB1jk261206.shtml)
-
-+ [伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火](https://news.cctv.com/2026/12/06/ARTIGqc0GFTJRfrXqoceJb33261206.shtml)
 
