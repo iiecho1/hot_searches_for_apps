@@ -21,3 +21,15 @@
 
 + [土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招](https://www.v2ex.com/t/1262487)
 
++ [Edge 浏览器越来越恶心了](https://www.v2ex.com/t/1262543)
+
++ [腾讯现在内斗这么凶吗？](https://www.v2ex.com/t/1262537)
+
++ [公司要降薪 2k，怎么办](https://www.v2ex.com/t/1262609)
+
++ [干货，100%Claude 防封号教学指南！](https://www.v2ex.com/t/1262533)
+
++ [ChatGPT Dot 新玩法：在抖音/B 站收藏视频，自动触发 Dot 讨论](https://www.v2ex.com/t/1262496)
+
++ [做了个给独立博客用的评论系统](https://www.v2ex.com/t/1262531)
+

@@ -159,3 +159,21 @@
 
 + [因党内分歧及服役立法谈判僵局 以正直党组阁仍受阻](https://news.cctv.com/2026/12/03/ARTIOhxmB1AhIzugvr7GQWma261203.shtml)
 
++ [美军证实F-16飞行员因遭友机错误瞄准紧急弹射](https://news.cctv.com/2026/12/07/ARTIqqaNc2KVTVaoRw2A2lk1261207.shtml)
+
++ [美国南方司令部称在加勒比海袭击一“毒品走私船”](https://news.cctv.com/2026/12/07/ARTIaLG7LmgwRPb7Q3pGLpTO261207.shtml)
+
++ [伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放](https://news.cctv.com/2026/12/07/ARTIDM9U5BTKXdkwT5SSmeOl261207.shtml)
+
++ [美中央司令部称在阿曼湾使一艘商用油轮丧失航行能力](https://news.cctv.com/2026/12/07/ARTIGlExA2Tm7IXsagRsEXhh261207.shtml)
+
++ [沙特主导的多国联军称拦截飞向利雅得的无人机](https://news.cctv.com/2026/12/07/ARTI3F8qZ5stq5AXWvSgevme261207.shtml)
+
++ [澳大利亚发生鲨鱼袭击人事件 一人遇难](https://news.cctv.com/2026/12/07/ARTIMCZhTomFZuefPNHoNZzX261207.shtml)
+
++ [以色列正直党领导人埃森科特宣布已成功组阁](https://news.cctv.com/2026/12/07/ARTIsJZhHR9goCaZO4bJKlwU261207.shtml)
+
++ [以色列利库德集团呼吁埃森科特阵营议员对组阁投反对票](https://news.cctv.com/2026/12/07/ARTI1kFmaqsmB3kZorMnJXv3261207.shtml)
+
++ [厄瓜多尔强降雨引发灾害已致至少45人死亡](https://news.cctv.com/2026/12/07/ARTIlHfj5hrFgtplhJgXNpxi261207.shtml)
+

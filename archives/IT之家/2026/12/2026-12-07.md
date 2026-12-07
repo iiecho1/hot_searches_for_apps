@@ -25,3 +25,27 @@
 
 + [礼来宣布国内首个口服 GLP-1 减重药“穆优达”开卖，电商预售 666 元起](https://m.ithome.com/html/1037536.htm)
 
++ [16+512G 7999 → 3899 元：华为 Pura 80 Pro+ 新低，配一英寸高动态主摄](https://m.ithome.com/html/1037712.htm)
+
++ [因收到合规通知，“B 站空降助手”开源浏览器扩展宣布下架](https://m.ithome.com/html/1037596.htm)
+
++ [红果短剧撤下“重生”“穿越”等入口](https://m.ithome.com/html/1037668.htm)
+
++ [网友称自己华硕游戏本送修百思买后 4TB SSD 被调包为 1TB，已向警方报案维权](https://m.ithome.com/html/1037573.htm)
+
++ [5499 → 3799 元：苹果 iPad mini 8 国补再降，可叠教育优惠 + 以旧换新](https://m.ithome.com/html/1037683.htm)
+
++ [马航 MH370 航班搜寻今日重启，12 年仍未找到残骸](https://m.ithome.com/html/1037587.htm)
+
++ [特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片](https://m.ithome.com/html/1037605.htm)
+
++ [16+512G 8499 → 5399 元补货：华为 Mate80 Pro Max 风驰版配 9030 Pro 芯片](https://m.ithome.com/html/1037680.htm)
+
++ [吉利星越 L PLUS 智混 SUV 上市：Flyme Auto2 智能座舱，先享价 14.77 万元起](https://m.ithome.com/html/1037762.htm)
+
++ [古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列](https://m.ithome.com/html/1037792.htm)
+
++ [消息称 SK 海力士明年不再生产 24GB LPDDR5X 移动端内存，手机厂商将 12~16GB 作为主流配置](https://m.ithome.com/html/1037716.htm)
+
++ [法拉第未来收到纳斯达克退市决定，拟请求举行听证会](https://m.ithome.com/html/1037656.htm)
+
