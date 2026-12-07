@@ -177,3 +177,27 @@
 
 + [厄瓜多尔强降雨引发灾害已致至少45人死亡](https://news.cctv.com/2026/12/07/ARTIlHfj5hrFgtplhJgXNpxi261207.shtml)
 
++ [美参院民主党领袖不寻求连任 或引发党内激烈角逐](https://news.cctv.com/2026/12/07/ARTI6LogP372UFXLn4sJ99yn261207.shtml)
+
++ [中国是全球南方工业化的“搭梯者”](https://news.cctv.com/2026/12/07/ARTIN6cFLNtzanOEkHisaSWs261207.shtml)
+
++ [东盟加快数字经济一体化建设（国际视点）](https://news.cctv.com/2026/12/07/ARTIMMMezQZSCPTaVf0Y5n9J261207.shtml)
+
++ [专访丨期待与中国深化合作 携手推动全球南方发展——访联合国工发组织总干事](https://news.cctv.com/2026/12/07/ARTIhyY46DTChyJPkgEGoCk2261207.shtml)
+
++ [美国国安局考虑限制AI辅助密码技术研究](https://news.cctv.com/2026/12/07/ARTIrCTpXmGgjMsnEajSAMrZ261207.shtml)
+
++ [全球媒体聚焦丨“超级厄尔尼诺”或令2027年更加炎热](https://news.cctv.com/2026/12/07/ARTItdOXt4itmN9nwq6C8oDe261207.shtml)
+
++ [中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案](https://news.cctv.com/2026/12/07/ARTIbbRic0lWw7oSxW6VQmLA261207.shtml)
+
++ [泰国下议院启动对总理及17名部长的不信任动议辩论](https://news.cctv.com/2026/12/07/ARTIOWAcybQhyOsZLVHyetrb261207.shtml)
+
++ [马来西亚重启寻找MH370航班的搜索行动](https://news.cctv.com/2026/12/07/ARTIZoQrjcFP6L59XlOx1idr261207.shtml)
+
++ [卢拉批评所谓“美洲之盾”倡议 呼吁拉美加强合作](https://news.cctv.com/2026/12/07/ARTIiTDopqk5b6NdAqNz0qin261207.shtml)
+
++ [布达佩斯：“圣诞老人”奔跑多瑙河畔](https://photo.cctv.com/2026/12/07/PHOAu5236Vd0M7NuyheXyEDN261207.shtml)
+
++ [美国证券交易所开启“23/5”交易模式](https://news.cctv.com/2026/12/07/ARTISyX3E4KRsTuIJgn3mS3q261207.shtml)
+

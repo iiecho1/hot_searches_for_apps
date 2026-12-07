@@ -49,3 +49,11 @@
 
 + [法拉第未来收到纳斯达克退市决定，拟请求举行听证会](https://m.ithome.com/html/1037656.htm)
 
++ [今日大雪：雪纷飞，仲冬始](https://m.ithome.com/html/1037794.htm)
+
++ [你的金币还有时间兑换：“微信支付有优惠”小程序关闭时间延期至 2027 年 2 月 28 日](https://m.ithome.com/html/1037780.htm)
+
++ [曝微信 iOS 版在直板 iPhone 也能实现液态玻璃，即将开启灰度](https://m.ithome.com/html/1037808.htm)
+
++ [黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询](https://m.ithome.com/html/1037786.htm)
+
