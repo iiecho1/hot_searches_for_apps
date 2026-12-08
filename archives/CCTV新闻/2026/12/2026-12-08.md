@@ -159,3 +159,17 @@
 
 + [叙利亚证实海军司令在沙特执行联合训练项目时身亡](https://news.cctv.com/2026/12/04/ARTI2RnnlU0wNOvTunmJ8dmf261204.shtml)
 
++ [中国公民横滨遇袭 驻日本大使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIvwSy0bqilARPe8ONlahI261208.shtml)
+
++ [一中国公民在日本横滨遇袭，中使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIrBPgxWVZM5HQIMAMDM3o261208.shtml)
+
++ [国际随笔丨回望珍珠港，警惕日本“新的战前状态”](https://news.cctv.com/2026/12/08/ARTIrFwSCGmnhr8PYv9W2lCv261208.shtml)
+
++ [抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果](https://news.cctv.com/2026/12/08/ARTIBYIlTzXQejkFNeIWhprf261208.shtml)
+
++ [中国公民在美遇袭身亡案中两名嫌疑人被控谋杀罪](https://news.cctv.com/2026/12/08/ARTIikEN8j6HkxCtdUCnkFjC261208.shtml)
+
++ [厄瓜多尔开展国际联合禁毒执法 缴获7.5吨可卡因](https://news.cctv.com/2026/12/08/ARTIkEW1xjdmp2jKTXU47wr5261208.shtml)
+
++ [泽连斯基称英国将再向乌提供“风暴之影”巡航导弹](https://news.cctv.com/2026/12/08/ARTIIbBd87bVJG1CwfoAqXNj261208.shtml)
+

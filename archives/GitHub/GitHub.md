@@ -33,3 +33,29 @@
 
 + [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
++ [helm/helm](https://github.com/helm/helm)
+
++ [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+
++ [prettier/prettier](https://github.com/prettier/prettier)
+
++ [fluxcd/flux2](https://github.com/fluxcd/flux2)
+
++ [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+
++ [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
+
++ [nodejs/node](https://github.com/nodejs/node)
+
++ [rancher/rancher](https://github.com/rancher/rancher)
+
++ [goharbor/harbor](https://github.com/goharbor/harbor)
+
++ [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+
++ [prometheus/prometheus](https://github.com/prometheus/prometheus)
+
++ [grafana/loki](https://github.com/grafana/loki)
+
++ [andrewyng/openworker](https://github.com/andrewyng/openworker)
+
