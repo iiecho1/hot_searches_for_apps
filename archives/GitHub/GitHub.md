@@ -1,39 +1,11 @@
 ## GitHub 
-### 2026-12-08
-
-+ [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
-
-+ [Niko1221/Strata](https://github.com/Niko1221/Strata)
-
-+ [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
-
-+ [thesysdev/openui](https://github.com/thesysdev/openui)
-
-+ [Infisical/infisical](https://github.com/Infisical/infisical)
-
-+ [jesdga95/basalt](https://github.com/jesdga95/basalt)
-
-+ [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
-
-+ [unslothai/unsloth](https://github.com/unslothai/unsloth)
-
-+ [jundot/omlx](https://github.com/jundot/omlx)
-
-+ [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)
-
-+ [flectar/mail](https://github.com/flectar/mail)
-
-+ [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+### 2026-12-09
 
 + [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-+ [avelino/awesome-go](https://github.com/avelino/awesome-go)
-
-+ [tt-a1i/archify](https://github.com/tt-a1i/archify)
-
-+ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
 + [helm/helm](https://github.com/helm/helm)
+
++ [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 
 + [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
 
@@ -43,9 +15,17 @@
 
 + [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
++ [thesysdev/openui](https://github.com/thesysdev/openui)
+
 + [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
 
 + [nodejs/node](https://github.com/nodejs/node)
+
++ [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+
++ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
++ [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 + [rancher/rancher](https://github.com/rancher/rancher)
 
@@ -53,9 +33,13 @@
 
 + [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
 
++ [jesdga95/basalt](https://github.com/jesdga95/basalt)
+
 + [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
 + [grafana/loki](https://github.com/grafana/loki)
+
++ [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
 
 + [andrewyng/openworker](https://github.com/andrewyng/openworker)
 

@@ -1,5 +1,23 @@
 ## CCTV新闻 
-### 2026-12-08
+### 2026-12-09
+
++ [美国纽约警方每日增派100名警员加强地铁安保](https://news.cctv.com/2026/12/09/ARTIwLf5tUrXsRPpr4u84HJ3261209.shtml)
+
++ [美国俄亥俄州一小学附近发生枪击案 2名未成年人死亡](https://news.cctv.com/2026/12/09/ARTIMr1iwrSUWb8zysfvFV7g261209.shtml)
+
++ [中国公民横滨遇袭 驻日本大使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIvwSy0bqilARPe8ONlahI261208.shtml)
+
++ [一中国公民在日本横滨遇袭，中使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIrBPgxWVZM5HQIMAMDM3o261208.shtml)
+
++ [国际随笔丨回望珍珠港，警惕日本“新的战前状态”](https://news.cctv.com/2026/12/08/ARTIrFwSCGmnhr8PYv9W2lCv261208.shtml)
+
++ [抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果](https://news.cctv.com/2026/12/08/ARTIBYIlTzXQejkFNeIWhprf261208.shtml)
+
++ [中国公民在美遇袭身亡案中两名嫌疑人被控谋杀罪](https://news.cctv.com/2026/12/08/ARTIikEN8j6HkxCtdUCnkFjC261208.shtml)
+
++ [厄瓜多尔开展国际联合禁毒执法 缴获7.5吨可卡因](https://news.cctv.com/2026/12/08/ARTIkEW1xjdmp2jKTXU47wr5261208.shtml)
+
++ [泽连斯基称英国将再向乌提供“风暴之影”巡航导弹](https://news.cctv.com/2026/12/08/ARTIIbBd87bVJG1CwfoAqXNj261208.shtml)
 
 + [联合国机构：也门粮食危机加剧 8月初以来近40万人流离失所](https://news.cctv.com/2026/12/08/ARTIYilD7B03IUmRlNkoHOdx261208.shtml)
 
@@ -140,36 +158,4 @@
 + [驻大阪总领馆提醒领区中国公民切勿买卖、出借银行账户](https://news.cctv.com/2026/12/04/ARTI34hW3ctPPJGTnBpo2jYP261204.shtml)
 
 + [韩国前总统尹锡悦涉无人机案二审被判处有期徒刑23年](https://news.cctv.com/2026/12/04/ARTIrYKJK7XFOtzPZ13D5J60261204.shtml)
-
-+ [中国第21批援乍得医疗队队员获颁乍得国家勋章](https://news.cctv.com/2026/12/04/ARTIAKjT45KlNfCzLlzjDRs1261204.shtml)
-
-+ [菲律宾副总统莎拉·杜特尔特首次出席弹劾审理](https://news.cctv.com/2026/12/04/ARTISAfty3PF257EVfPHbYCW261204.shtml)
-
-+ [俄外长：网传的英法领导人通话记录“是真实的”](https://news.cctv.com/2026/12/04/ARTIwtyLCGAQOxMGYJUmKBEv261204.shtml)
-
-+ [当中国味道融入秘鲁日常](https://news.cctv.com/2026/12/04/ARTIQfk8WcdN9fwug2YFw0E4261204.shtml)
-
-+ [全球瞭望｜卢旺达媒体：中国发展实践为世界提供有益启示](https://news.cctv.com/2026/12/04/ARTIKN3Rvw6C17IBNlTcf71o261204.shtml)
-
-+ [开通这五年，中老铁路见证的幸福故事](https://news.cctv.com/2026/12/04/ARTIllAB6nX7AgKtqN6zckje261204.shtml)
-
-+ [从设施联通到民心相通——钢铁大动脉绘就中老合作新画卷](https://photo.cctv.com/2026/12/04/PHOA29sTsewhy0EpgKjzsq7W261204.shtml)
-
-+ [法总统府：网传法英领导人涉俄乌冲突通话记录系伪造](https://news.cctv.com/2026/12/04/ARTI4zs8dtWmRrAxbnDp2QHQ261204.shtml)
-
-+ [叙利亚证实海军司令在沙特执行联合训练项目时身亡](https://news.cctv.com/2026/12/04/ARTI2RnnlU0wNOvTunmJ8dmf261204.shtml)
-
-+ [中国公民横滨遇袭 驻日本大使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIvwSy0bqilARPe8ONlahI261208.shtml)
-
-+ [一中国公民在日本横滨遇袭，中使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIrBPgxWVZM5HQIMAMDM3o261208.shtml)
-
-+ [国际随笔丨回望珍珠港，警惕日本“新的战前状态”](https://news.cctv.com/2026/12/08/ARTIrFwSCGmnhr8PYv9W2lCv261208.shtml)
-
-+ [抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果](https://news.cctv.com/2026/12/08/ARTIBYIlTzXQejkFNeIWhprf261208.shtml)
-
-+ [中国公民在美遇袭身亡案中两名嫌疑人被控谋杀罪](https://news.cctv.com/2026/12/08/ARTIikEN8j6HkxCtdUCnkFjC261208.shtml)
-
-+ [厄瓜多尔开展国际联合禁毒执法 缴获7.5吨可卡因](https://news.cctv.com/2026/12/08/ARTIkEW1xjdmp2jKTXU47wr5261208.shtml)
-
-+ [泽连斯基称英国将再向乌提供“风暴之影”巡航导弹](https://news.cctv.com/2026/12/08/ARTIIbBd87bVJG1CwfoAqXNj261208.shtml)
 
