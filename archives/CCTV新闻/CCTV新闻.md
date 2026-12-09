@@ -159,3 +159,19 @@
 
 + [韩国前总统尹锡悦涉无人机案二审被判处有期徒刑23年](https://news.cctv.com/2026/12/04/ARTIrYKJK7XFOtzPZ13D5J60261204.shtml)
 
++ [韩国执政党等四党提交最高法院院长弹劾动议案](https://news.cctv.com/2026/12/09/ARTITlyYhRejMUbzCxt8AE32261209.shtml)
+
++ [国际金融协会：全球债务规模持续攀升 多重风险凸显](https://news.cctv.com/2026/12/09/ARTIjc9XGAfhU1oi4I30usWk261209.shtml)
+
++ [美国“战争部”更名条款，删了](https://news.cctv.com/2026/12/09/ARTIH7YU9OqF1WKv82VKzwi0261209.shtml)
+
++ [加拿大统计局：加对美国以外国家出口持续增长](https://news.cctv.com/2026/12/09/ARTI1jESIpIvgBOj5nffJ41w261209.shtml)
+
++ [鸠山由纪夫：日本理应以反省的态度正视历史](https://news.cctv.com/2026/12/09/ARTILGsifUHpfaRbsUeD6eKw261209.shtml)
+
++ [阿富汗称对巴基斯坦境内目标实施报复性空袭](https://news.cctv.com/2026/12/09/ARTIcggQAfUxfQKWAfaFphrg261209.shtml)
+
++ [联合国机构：洪灾加剧加沙人道主义危机 救援物资严重短缺](https://news.cctv.com/2026/12/09/ARTICFucHYMF8kirI2SekXDT261209.shtml)
+
++ [古巴外交部：已就飞机侵犯领空事件与美加交涉](https://news.cctv.com/2026/12/09/ARTIdMrv58uHqc30Oq0C2QyV261209.shtml)
+
