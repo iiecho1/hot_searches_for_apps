@@ -1,5 +1,37 @@
 ## CCTV新闻 
-### 2026-12-09
+### 2026-12-10
+
++ [内塔尼亚胡传统联盟被打破 以色列议会今日表决新政府](https://news.cctv.com/2026/12/10/ARTIMOUusJXcrzXDqHqLiIFr261210.shtml)
+
++ [哥伦比亚总统称遭遇未遂袭击 事件致一死一重伤](https://news.cctv.com/2026/12/10/ARTIN0ZjsdvTVVbta0ocffwb261210.shtml)
+
++ [美联储主席：通胀水平依然过高 给美民众带来沉重负担](https://news.cctv.com/2026/12/10/ARTI1w75L9ZVVidao2YtH9bw261210.shtml)
+
++ [美联储宣布加息25个基点](https://news.cctv.com/2026/12/10/ARTIWhXu4VgCpJGraAIZLvXI261210.shtml)
+
++ [俄法院延长涉间谍案日本记者羁押期至明年3月](https://news.cctv.com/2026/12/10/ARTI2zXNSjrbrmhglAsuA7Oy261210.shtml)
+
++ [全球瞭望丨外媒：零关税显著推动南非农产品对华出口](https://news.cctv.com/2026/12/09/ARTIepqsV3XHHA2T1jOPaq6R261209.shtml)
+
++ [综述｜秘鲁政商界人士期待共享中国发展新机遇](https://news.cctv.com/2026/12/09/ARTIAxUujcYSjZC5JKoCmbbm261209.shtml)
+
++ [以官员称以黎将于10日举行新一轮军事层级会谈](https://news.cctv.com/2026/12/09/ARTIjvdAbcAidHz0Z8jGNYNm261209.shtml)
+
++ [韩国执政党等四党提交最高法院院长弹劾动议案](https://news.cctv.com/2026/12/09/ARTITlyYhRejMUbzCxt8AE32261209.shtml)
+
++ [国际金融协会：全球债务规模持续攀升 多重风险凸显](https://news.cctv.com/2026/12/09/ARTIjc9XGAfhU1oi4I30usWk261209.shtml)
+
++ [美国“战争部”更名条款，删了](https://news.cctv.com/2026/12/09/ARTIH7YU9OqF1WKv82VKzwi0261209.shtml)
+
++ [加拿大统计局：加对美国以外国家出口持续增长](https://news.cctv.com/2026/12/09/ARTI1jESIpIvgBOj5nffJ41w261209.shtml)
+
++ [鸠山由纪夫：日本理应以反省的态度正视历史](https://news.cctv.com/2026/12/09/ARTILGsifUHpfaRbsUeD6eKw261209.shtml)
+
++ [阿富汗称对巴基斯坦境内目标实施报复性空袭](https://news.cctv.com/2026/12/09/ARTIcggQAfUxfQKWAfaFphrg261209.shtml)
+
++ [联合国机构：洪灾加剧加沙人道主义危机 救援物资严重短缺](https://news.cctv.com/2026/12/09/ARTICFucHYMF8kirI2SekXDT261209.shtml)
+
++ [古巴外交部：已就飞机侵犯领空事件与美加交涉](https://news.cctv.com/2026/12/09/ARTIdMrv58uHqc30Oq0C2QyV261209.shtml)
 
 + [美国纽约警方每日增派100名警员加强地铁安保](https://news.cctv.com/2026/12/09/ARTIwLf5tUrXsRPpr4u84HJ3261209.shtml)
 
@@ -128,50 +160,4 @@
 + [巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死](https://news.cctv.com/2026/12/06/ARTI2YWzsPBzZTQXN7cxoSnA261206.shtml)
 
 + [德国天然气储备率跌破50% 明显低于往年同期水平](https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml)
-
-+ [美国胡德堡枪击案凶手已被执行死刑](https://news.cctv.com/2026/12/06/ARTIXw8pUXorW5RrYur4Op9z261206.shtml)
-
-+ [日本前外相：日本是导致日中关系恶化的责任方](https://news.cctv.com/2026/12/05/ARTIPG8KP5pY9O0pRC60USNg261205.shtml)
-
-+ [联合国教科文组织第21届非遗大会闭幕 新添60项人类非遗](https://news.cctv.com/2026/12/05/ARTIH4deSz0A7GvZ6pveBPXQ261205.shtml)
-
-+ [探访英国国家铁路博物馆](https://photo.cctv.com/2026/12/05/PHOAiImU3s1yeGzK7BgYdeL6261205.shtml)
-
-+ [11月份中国大宗商品价格指数同比上涨15.5%](https://news.cctv.com/2026/12/05/ARTIVr0rPNXf1LSFB7UaqmXA261205.shtml)
-
-+ [一架美F-16战机在霍尔木兹海峡附近坠毁](https://news.cctv.com/2026/12/05/ARTI0b3yUlOirhYS3dCifgau261205.shtml)
-
-+ [民调显示：德国民众对援乌支持度进一步下滑](https://news.cctv.com/2026/12/05/ARTIAXQmpVIghn1k4o7pEzQy261205.shtml)
-
-+ [美国移民与海关执法局官员开枪击中1人 伤者被送医](https://news.cctv.com/2026/12/05/ARTInkdVjzygKkuTZIeku9vT261205.shtml)
-
-+ [乌克兰首都基辅遭弹道导弹袭击 致1死12伤](https://news.cctv.com/2026/12/05/ARTI77qitTH1ySAzZNl6vm7f261205.shtml)
-
-+ [第18届中西亚经合组织峰会在德黑兰举行](https://news.cctv.com/2026/12/05/ARTIN24NSJF690PJumrCDzVr261205.shtml)
-
-+ [俄外长将率代表团出席在美举行的二十国集团峰会](https://news.cctv.com/2026/12/05/ARTIykj4rV56qh8DF0AQD4n5261205.shtml)
-
-+ [英法发表联合声明 否认网传领导人通话真实性](https://news.cctv.com/2026/12/05/ARTIbeNGY4Uk0nLv4udWDzhp261205.shtml)
-
-+ [经合组织上调2026年全球经济增速预期至3.2%](https://news.cctv.com/2026/12/04/ARTIfXxcvd3de0cFXDeugEAE261204.shtml)
-
-+ [驻大阪总领馆提醒领区中国公民切勿买卖、出借银行账户](https://news.cctv.com/2026/12/04/ARTI34hW3ctPPJGTnBpo2jYP261204.shtml)
-
-+ [韩国前总统尹锡悦涉无人机案二审被判处有期徒刑23年](https://news.cctv.com/2026/12/04/ARTIrYKJK7XFOtzPZ13D5J60261204.shtml)
-
-+ [韩国执政党等四党提交最高法院院长弹劾动议案](https://news.cctv.com/2026/12/09/ARTITlyYhRejMUbzCxt8AE32261209.shtml)
-
-+ [国际金融协会：全球债务规模持续攀升 多重风险凸显](https://news.cctv.com/2026/12/09/ARTIjc9XGAfhU1oi4I30usWk261209.shtml)
-
-+ [美国“战争部”更名条款，删了](https://news.cctv.com/2026/12/09/ARTIH7YU9OqF1WKv82VKzwi0261209.shtml)
-
-+ [加拿大统计局：加对美国以外国家出口持续增长](https://news.cctv.com/2026/12/09/ARTI1jESIpIvgBOj5nffJ41w261209.shtml)
-
-+ [鸠山由纪夫：日本理应以反省的态度正视历史](https://news.cctv.com/2026/12/09/ARTILGsifUHpfaRbsUeD6eKw261209.shtml)
-
-+ [阿富汗称对巴基斯坦境内目标实施报复性空袭](https://news.cctv.com/2026/12/09/ARTIcggQAfUxfQKWAfaFphrg261209.shtml)
-
-+ [联合国机构：洪灾加剧加沙人道主义危机 救援物资严重短缺](https://news.cctv.com/2026/12/09/ARTICFucHYMF8kirI2SekXDT261209.shtml)
-
-+ [古巴外交部：已就飞机侵犯领空事件与美加交涉](https://news.cctv.com/2026/12/09/ARTIdMrv58uHqc30Oq0C2QyV261209.shtml)
 

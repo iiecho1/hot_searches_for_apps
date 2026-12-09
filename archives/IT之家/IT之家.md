@@ -1,51 +1,27 @@
 ## IT之家 
-### 2026-12-09
+### 2026-12-10
 
-+ [小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨](https://m.ithome.com/html/1037999.htm)
++ [国产科幻大片《流浪地球 3》首支片段发布：“感官投影”“丘脑”等设定首曝，大年初一全国上映](https://m.ithome.com/html/1039049.htm)
 
-+ [小米 18 手机新色「碎冰紫」官图发布，卢伟冰称其为绝美标准版旗舰](https://m.ithome.com/html/1037870.htm)
-
-+ [中国科学院通报“中国天眼”付费参观：全面停止有偿参观，15 人被处理](https://m.ithome.com/html/1038272.htm)
-
-+ [进一步打通苹果生态：华为鸿蒙 7 系统“130”版本再曝新特性，文件管理新增 iCloud 访问入口](https://m.ithome.com/html/1037881.htm)
-
-+ [高德地图：全球首个针对可折叠设计 iPhone 的分屏导航上线，鸿蒙和安卓后续就来](https://m.ithome.com/html/1037920.htm)
-
-+ [虎牙因提供含有危害社会公德内容的网络表演，被没收违法所得 587.5 元、并处罚款 2 万元](https://m.ithome.com/html/1038191.htm)
-
-+ [含产线操作工：比亚迪为现有百万员工全员缴纳五险一金，去年缴纳社保超 200 亿元](https://m.ithome.com/html/1038271.htm)
-
-+ [今年下半年唯二达成百万激活国产旗舰，曝华为 Mate 90 系列手机最新销量约 105.31 万台](https://m.ithome.com/html/1038092.htm)
-
-+ [AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS](https://m.ithome.com/html/1038084.htm)
-
-+ [卢伟冰谈小米 18 新机：不是一台 Pro 级的标准版，而是一台“标准版 Pro”](https://m.ithome.com/html/1037846.htm)
-
-+ [20:00 抢 80 元京东 PLUS 神券：全网 12.12 预热开启，iPhone 18 Pro Max 立减 1400 元](https://m.ithome.com/html/1038195.htm)
-
-+ [MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT](https://m.ithome.com/html/1038307.htm)
-
-+ [卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到](https://m.ithome.com/html/1038634.htm)
-
-+ [原特斯拉高管孔艳双加入小米后职位确定，担任汽车销交服部零售运营部负责人](https://m.ithome.com/html/1038485.htm)
-
-+ [魅族魅蓝 30 新机发布：6.56 英寸高刷屏、Helio G99 处理器，首发 899 元](https://m.ithome.com/html/1038894.htm)
-
-+ [司机在高速开辅助驾驶睡着，车辆冲入施工区酿事故被认定全责](https://m.ithome.com/html/1038832.htm)
++ [消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室](https://m.ithome.com/html/1039076.htm)
 
 + [又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能](https://m.ithome.com/html/1038946.htm)
 
-+ [消息称特斯拉解散 4680 电池团队，人员分流至其他部门](https://m.ithome.com/html/1038840.htm)
-
 + [魅族京东自营旗舰店客服确认，魅蓝 30 新机未搭载 Flyme 系统](https://m.ithome.com/html/1038921.htm)
-
-+ [iPhone 17 京东 4991 元，12.12 自营 PLUS 补贴后再破五千](https://m.ithome.com/html/1038833.htm)
 
 + [华为星芒刘赫：收到意见持续改进，OSTA O1 Pro 本月将迎版本升级含 30+ 优化点](https://m.ithome.com/html/1038925.htm)
 
-+ [卢伟冰公布小米 18 新一代「超级像素」屏幕实机效果，多场景峰值亮度 4000nits](https://m.ithome.com/html/1038680.htm)
++ [华为官宣成为电影《流浪地球 3》「手机行业独家合作伙伴」，Mate 90 RS 联动海报发布](https://m.ithome.com/html/1039112.htm)
 
-+ [中芯国际联创谢志峰：存储芯片就是超级周期，没有泡沫！2032 年中美芯片产业并驾齐驱](https://m.ithome.com/html/1038626.htm)
++ [华为回应“钱包刷卡页看到短剧推荐服务”：已取消相关推荐服务](https://m.ithome.com/html/1039141.htm)
 
-+ [消息称某厂 6.57 英寸 18:9 微阔屏手机已开案，预计为华为 Mate 系列新机](https://m.ithome.com/html/1038562.htm)
++ [酷狗音乐 22 周年 &#183; 鸿蒙特别版正式发布：玻璃设计、全景声 3.0，适配华为折叠屏手机](https://m.ithome.com/html/1038905.htm)
+
++ [雷军晒小米 18 标准版徕卡 2 亿大底潜望长焦镜头模组，称长焦影像迎来史诗级加强](https://m.ithome.com/html/1039174.htm)
+
++ [开通联通 eSIM 送 200G 流量：iPhone Air 京东再破五千，12+256G 8799 → 4972 元](https://m.ithome.com/html/1039139.htm)
+
++ [小米：澎程 N90 获 11 月增程销冠，连续 2 个月大型 SUV 销量第一](https://m.ithome.com/html/1038990.htm)
+
++ [消息称大众内部爆发“权力斗争”：要不要把小鹏的软件引入欧洲](https://m.ithome.com/html/1039113.htm)
 
