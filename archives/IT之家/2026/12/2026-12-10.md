@@ -25,3 +25,15 @@
 
 + [消息称大众内部爆发“权力斗争”：要不要把小鹏的软件引入欧洲](https://m.ithome.com/html/1039113.htm)
 
++ [顺丰回应“被曝明知骗局仍配合发货”：涉事人员全部停职配合调查，将在全网开展专项排查](https://m.ithome.com/html/1039490.htm)
+
++ [《流浪地球 3》地心发动机刷屏出圈：中国能建称科幻中向地层要能量的宏大想象正照进现实](https://m.ithome.com/html/1039460.htm)
+
++ [英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金](https://m.ithome.com/html/1039578.htm)
+
++ [消息称华为星芒 OSTA O1 Pro 手机销量破万，首发价 5499 元起](https://m.ithome.com/html/1039514.htm)
+
++ [华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试，有望近期再推“136”版本更新](https://m.ithome.com/html/1039550.htm)
+
++ [2027 年高位内存千元机新玩法：曝有头部厂商做「优选 5G 手机」，ID 设计和硬件由 ODM 贴牌交付](https://m.ithome.com/html/1039422.htm)
+

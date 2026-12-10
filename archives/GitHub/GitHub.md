@@ -25,3 +25,13 @@
 
 + [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
 
++ [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
+
++ [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
++ [zed-industries/gpui](https://github.com/zed-industries/gpui)
+
++ [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+
++ [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
+

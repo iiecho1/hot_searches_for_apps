@@ -161,3 +161,31 @@
 
 + [德国天然气储备率跌破50% 明显低于往年同期水平](https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml)
 
++ [普京：俄军完全掌握着战略主动 进攻速度正在加快](https://news.cctv.com/2026/12/10/ARTITE4DxB5kI4DzWbq6CkQx261210.shtml)
+
++ [报告显示2026年初德国无家可归者逾52万](https://news.cctv.com/2026/12/10/ARTINZvt48or3FboiH3md6Iu261210.shtml)
+
++ [哥伦比亚总统险遭无人机暗杀](https://news.cctv.com/2026/12/10/ARTIQ6K01W3nbAz5HsZylo8d261210.shtml)
+
++ [国际航协称伊朗战事致各航司累计多飞7330万公里](https://news.cctv.com/2026/12/10/ARTI9PO5K3K3swoovs2ZWq3h261210.shtml)
+
++ [全球单月平均气温首次较工业化前高出2摄氏度](https://news.cctv.com/2026/12/10/ARTIYnrgdIsTGwKrFlxoCMeE261210.shtml)
+
++ [埃森科特公布内阁名单 批评内塔尼亚胡加深以社会分裂](https://news.cctv.com/2026/12/10/ARTIzAA2NxfXlrE7F7wl4b5G261210.shtml)
+
++ [印度学者：中国在人工智能的倡议和发展走在世界前列](https://news.cctv.com/2026/12/10/ARTIWYcJT3CTvfAl2VJneDEW261210.shtml)
+
++ [守护地球，中国值得一张“感谢卡”](https://news.cctv.com/2026/12/10/ARTInrD2Snf6WrjCcokR690b261210.shtml)
+
++ [日媒曝“允许运进核武器”已被写入日本安保战略草案](https://news.cctv.com/2026/12/10/ARTIPAJoxWJIMFsC0RqUj0nC261210.shtml)
+
++ [风浪再大，以“和”为舟就能靠岸](https://news.cctv.com/2026/12/10/ARTIQmQwuFvOOOM0SpgXKtbI261210.shtml)
+
++ [德媒：照片比对进一步确认“北溪”案涉案人员身份](https://news.cctv.com/2026/12/10/ARTI1JTPKtSvzdraTUjIqX5M261210.shtml)
+
++ [古巴外长：美国没资格对古巴设立目标](https://news.cctv.com/2026/12/10/ARTIfILr91HFPuawmqoJpSk1261210.shtml)
+
++ [特朗普称美国正逐步赢得对伊朗战争 拒绝民主党撤军呼声](https://news.cctv.com/2026/12/10/ARTI3aDTu5k4kJ03MGxaQ80r261210.shtml)
+
++ [美联邦调查局局长被曝秘访俄罗斯](https://news.cctv.com/2026/12/10/ARTIpEPI8eq4HMVDCIiYRd4n261210.shtml)
+
