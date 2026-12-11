@@ -1,5 +1,79 @@
 ## CCTV新闻 
-### 2026-12-10
+### 2026-12-11
+
++ [日遗化武销毁，不容日方一拖再拖（钟声）](https://news.cctv.com/2026/12/11/ARTIK91qphHIahuLjDng2SYy261211.shtml)
+
++ [巴勒斯坦：期待以色列出现“真正的伙伴”](https://news.cctv.com/2026/12/11/ARTIZvJj7zsY8ReVWnbPe0Ui261211.shtml)
+
++ [特朗普签行政令 建立打击暴力犯罪国家协议](https://news.cctv.com/2026/12/11/ARTItZLqGIPwJZfa1rOmB6Q7261211.shtml)
+
++ [以色列新一届政府通过议会信任投票 埃森科特出任以总理](https://news.cctv.com/2026/12/11/ARTIMlqiBfMpZ7HrjzYGXNNU261211.shtml)
+
++ [黎巴嫩总理发表电视讲话 强调维护国家安全](https://news.cctv.com/2026/12/11/ARTICYq2ht8MxESwoSUvrpXd261211.shtml)
+
++ [特朗普称美联储利率政策导致美国股市大幅下跌](https://news.cctv.com/2026/12/11/ARTINHTtz2QfhKS6YKpNQp0W261211.shtml)
+
++ [加拿大总理称已建立海外情报机构并开展业务](https://news.cctv.com/2026/12/11/ARTIAG0OO6ZSb82aUvAdbsQv261211.shtml)
+
++ [沙特主导的多国联军称摧毁一处胡塞武装训练营及据点](https://news.cctv.com/2026/12/11/ARTI5XVGeyfkhNdgca1i6iqh261211.shtml)
+
++ [欧盟第22轮对俄制裁谈判陷入僵局](https://news.cctv.com/2026/12/11/ARTIRvNn8VwwLXCVoJKAeuvh261211.shtml)
+
++ [英国暂停向厄立特里亚公民发放访客签证](https://news.cctv.com/2026/12/11/ARTIjmjXOvG1loKKa5MFWjzQ261211.shtml)
+
++ [埃森科特承诺扩大以军征兵规模 设立“10·7”事件国家调查委员会](https://news.cctv.com/2026/12/11/ARTIQfEvEHLKHHzGhdOIBNYB261211.shtml)
+
++ [以色列议会召开特别全体会议 对新政府举行信任投票](https://news.cctv.com/2026/12/10/ARTIKzGE5SiMT5vcryoFMt5I261210.shtml)
+
++ [联合国贸发会议：霍尔木兹海峡航运受阻推高粮食进口国成本](https://news.cctv.com/2026/12/10/ARTIminymtP6WmTJrOn4uU2b261210.shtml)
+
++ [普京：发展对华关系是俄外交优先方向](https://news.cctv.com/2026/12/10/ARTIF0nNVCxZN6dSk4HqWgV8261210.shtml)
+
++ [欧盟能源专员：今年已多花1600亿欧元进口能源](https://news.cctv.com/2026/12/10/ARTIPE5LdiRpQSNngoWgiPn7261210.shtml)
+
++ [欧盟欲打造“军事申根” 为跨境军事调动提速](https://news.cctv.com/2026/12/10/ARTIxvYB2EuVEBCUrjzz1P2B261210.shtml)
+
++ [英国气象局预测2027年或成有记录以来最热年份](https://news.cctv.com/2026/12/10/ARTI5fklNqKBvMlptkqp8IdQ261210.shtml)
+
++ [乌克兰议会通过2027年国家预算 国防相关资金占GDP达43.5%](https://news.cctv.com/2026/12/10/ARTIbn1PzMms0If1QxyTTz2m261210.shtml)
+
++ [欧盟推迟下一轮多年期预算谈判至2027年1月](https://news.cctv.com/2026/12/10/ARTIqiggln4MwA8XXeZw9jbs261210.shtml)
+
++ [印尼今年前11个月野火过火面积超350万公顷](https://news.cctv.com/2026/12/10/ARTI0sBvpdKxxGG86mJyBmSd261210.shtml)
+
++ [中国赋能全球发展的共赢之道](https://news.cctv.com/2026/12/10/ARTIWG4RBKqrWakLfHwFcMPA261210.shtml)
+
++ [纪录片《同心而行丨生意与情义》](https://news.cctv.com/2026/12/10/ARTIdUCixMlBSzaCKeqblTBB261210.shtml)
+
++ [我眼中的习主席｜富有远见的领导人](https://news.cctv.com/2026/12/10/ARTIgPtqXeSmun8U4YHP0Xqu261210.shtml)
+
++ [普京：俄军完全掌握着战略主动 进攻速度正在加快](https://news.cctv.com/2026/12/10/ARTITE4DxB5kI4DzWbq6CkQx261210.shtml)
+
++ [报告显示2026年初德国无家可归者逾52万](https://news.cctv.com/2026/12/10/ARTINZvt48or3FboiH3md6Iu261210.shtml)
+
++ [哥伦比亚总统险遭无人机暗杀](https://news.cctv.com/2026/12/10/ARTIQ6K01W3nbAz5HsZylo8d261210.shtml)
+
++ [国际航协称伊朗战事致各航司累计多飞7330万公里](https://news.cctv.com/2026/12/10/ARTI9PO5K3K3swoovs2ZWq3h261210.shtml)
+
++ [全球单月平均气温首次较工业化前高出2摄氏度](https://news.cctv.com/2026/12/10/ARTIYnrgdIsTGwKrFlxoCMeE261210.shtml)
+
++ [埃森科特公布内阁名单 批评内塔尼亚胡加深以社会分裂](https://news.cctv.com/2026/12/10/ARTIzAA2NxfXlrE7F7wl4b5G261210.shtml)
+
++ [印度学者：中国在人工智能的倡议和发展走在世界前列](https://news.cctv.com/2026/12/10/ARTIWYcJT3CTvfAl2VJneDEW261210.shtml)
+
++ [守护地球，中国值得一张“感谢卡”](https://news.cctv.com/2026/12/10/ARTInrD2Snf6WrjCcokR690b261210.shtml)
+
++ [日媒曝“允许运进核武器”已被写入日本安保战略草案](https://news.cctv.com/2026/12/10/ARTIPAJoxWJIMFsC0RqUj0nC261210.shtml)
+
++ [风浪再大，以“和”为舟就能靠岸](https://news.cctv.com/2026/12/10/ARTIQmQwuFvOOOM0SpgXKtbI261210.shtml)
+
++ [德媒：照片比对进一步确认“北溪”案涉案人员身份](https://news.cctv.com/2026/12/10/ARTI1JTPKtSvzdraTUjIqX5M261210.shtml)
+
++ [古巴外长：美国没资格对古巴设立目标](https://news.cctv.com/2026/12/10/ARTIfILr91HFPuawmqoJpSk1261210.shtml)
+
++ [特朗普称美国正逐步赢得对伊朗战争 拒绝民主党撤军呼声](https://news.cctv.com/2026/12/10/ARTI3aDTu5k4kJ03MGxaQ80r261210.shtml)
+
++ [美联邦调查局局长被曝秘访俄罗斯](https://news.cctv.com/2026/12/10/ARTIpEPI8eq4HMVDCIiYRd4n261210.shtml)
 
 + [内塔尼亚胡传统联盟被打破 以色列议会今日表决新政府](https://news.cctv.com/2026/12/10/ARTIMOUusJXcrzXDqHqLiIFr261210.shtml)
 
@@ -86,106 +160,4 @@
 + [中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案](https://news.cctv.com/2026/12/07/ARTIbbRic0lWw7oSxW6VQmLA261207.shtml)
 
 + [泰国下议院启动对总理及17名部长的不信任动议辩论](https://news.cctv.com/2026/12/07/ARTIOWAcybQhyOsZLVHyetrb261207.shtml)
-
-+ [马来西亚重启寻找MH370航班的搜索行动](https://news.cctv.com/2026/12/07/ARTIZoQrjcFP6L59XlOx1idr261207.shtml)
-
-+ [卢拉批评所谓“美洲之盾”倡议 呼吁拉美加强合作](https://news.cctv.com/2026/12/07/ARTIiTDopqk5b6NdAqNz0qin261207.shtml)
-
-+ [布达佩斯：“圣诞老人”奔跑多瑙河畔](https://photo.cctv.com/2026/12/07/PHOAu5236Vd0M7NuyheXyEDN261207.shtml)
-
-+ [美国证券交易所开启“23/5”交易模式](https://news.cctv.com/2026/12/07/ARTISyX3E4KRsTuIJgn3mS3q261207.shtml)
-
-+ [美军证实F-16飞行员因遭友机错误瞄准紧急弹射](https://news.cctv.com/2026/12/07/ARTIqqaNc2KVTVaoRw2A2lk1261207.shtml)
-
-+ [美国南方司令部称在加勒比海袭击一“毒品走私船”](https://news.cctv.com/2026/12/07/ARTIaLG7LmgwRPb7Q3pGLpTO261207.shtml)
-
-+ [伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放](https://news.cctv.com/2026/12/07/ARTIDM9U5BTKXdkwT5SSmeOl261207.shtml)
-
-+ [美中央司令部称在阿曼湾使一艘商用油轮丧失航行能力](https://news.cctv.com/2026/12/07/ARTIGlExA2Tm7IXsagRsEXhh261207.shtml)
-
-+ [沙特主导的多国联军称拦截飞向利雅得的无人机](https://news.cctv.com/2026/12/07/ARTI3F8qZ5stq5AXWvSgevme261207.shtml)
-
-+ [澳大利亚发生鲨鱼袭击人事件 一人遇难](https://news.cctv.com/2026/12/07/ARTIMCZhTomFZuefPNHoNZzX261207.shtml)
-
-+ [以色列正直党领导人埃森科特宣布已成功组阁](https://news.cctv.com/2026/12/07/ARTIsJZhHR9goCaZO4bJKlwU261207.shtml)
-
-+ [以色列利库德集团呼吁埃森科特阵营议员对组阁投反对票](https://news.cctv.com/2026/12/07/ARTI1kFmaqsmB3kZorMnJXv3261207.shtml)
-
-+ [厄瓜多尔强降雨引发灾害已致至少45人死亡](https://news.cctv.com/2026/12/07/ARTIlHfj5hrFgtplhJgXNpxi261207.shtml)
-
-+ [普京：统俄党应坚持务实发展道路](https://news.cctv.com/2026/12/07/ARTIqenHMPVUdhDcWHMeyYFU261207.shtml)
-
-+ [埃森科特考虑申请延长组阁期限](https://news.cctv.com/2026/12/07/ARTIbiSCvktBEiDtxMtdlwGy261207.shtml)
-
-+ [伊朗捕获一架MQM-170型无人机](https://news.cctv.com/2026/12/07/ARTIan2QKdLMHPvioAMbzsZe261207.shtml)
-
-+ [埃森科特或宣布组建少数派政府](https://news.cctv.com/2026/12/07/ARTIEhMK5JkVQuPZD4QiPQt6261207.shtml)
-
-+ [美南部遭强风暴袭击 超480万人处于龙卷风警戒范围](https://news.cctv.com/2026/12/07/ARTIfnhK25F15CJXLvbYglIl261207.shtml)
-
-+ [特朗普敦促美联储大幅降息](https://news.cctv.com/2026/12/07/ARTIBmmYPOFJSwjvPtx5fgPI261207.shtml)
-
-+ [阿曼湾多艘油轮接连遭袭 霍尔木兹海峡安全风险持续升高](https://news.cctv.com/2026/12/07/ARTI2bjeBCg1YIGtFlhZjxes261207.shtml)
-
-+ [德国儿童青少年酗酒问题反弹](https://news.cctv.com/2026/12/07/ARTIlQi4CuaoTuvMeo8UNbr1261207.shtml)
-
-+ [美国参议院民主党领袖舒默宣布将于2028年退休](https://news.cctv.com/2026/12/07/ARTIkyuIqCoDxsSlg6aplV1M261207.shtml)
-
-+ [印尼警方称巴布亚局势趋稳 5人因传播虚假信息被捕](https://news.cctv.com/2026/12/06/ARTImhCs0G7db4ZnBWCBhA2V261206.shtml)
-
-+ [死灰复燃 日本自民党“黑金”丑闻议员筹款派对激增](https://news.cctv.com/2026/12/06/ARTInjACyuevpHUVwLzfyZzd261206.shtml)
-
-+ [中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话](https://news.cctv.com/2026/12/06/ARTIHvxnBudmyexyOfQJ7Dhn261206.shtml)
-
-+ [梅德韦杰夫再次当选统一俄罗斯党主席](https://news.cctv.com/2026/12/06/ARTIruDk2wkFCQU2n2SOkt0U261206.shtml)
-
-+ [李在明夫妇正式入住青瓦台总统官邸](https://news.cctv.com/2026/12/06/ARTIztS4NAA3gKUq2BLq2Dxx261206.shtml)
-
-+ [哈马斯证实军事负责人萨比赫身亡](https://news.cctv.com/2026/12/06/ARTIYvKjBKkTvZPQ98mI8rcj261206.shtml)
-
-+ [驻冲绳美军士兵涉嫌酒驾被捕](https://news.cctv.com/2026/12/06/ARTIwUflWvAAaTi216YYjVa5261206.shtml)
-
-+ [知情人士：初步迹象显示美军误击己方F-16战机](https://news.cctv.com/2026/12/06/ARTIRJvGEumUS6NVcXtTRL7g261206.shtml)
-
-+ [伊朗警告：伊美局势“随时可能失控”](https://news.cctv.com/2026/12/06/ARTIvv1VzIffx8XWZm2ywheg261206.shtml)
-
-+ [6名以色列团结党议员将加入正直党](https://news.cctv.com/2026/12/06/ARTIgTUFTmvZ9Xv2O35PB1jk261206.shtml)
-
-+ [伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火](https://news.cctv.com/2026/12/06/ARTIGqc0GFTJRfrXqoceJb33261206.shtml)
-
-+ [中国驻沙特使馆发布安全提醒](https://news.cctv.com/2026/12/06/ARTIr8ojUl0POv9exKOPYLt2261206.shtml)
-
-+ [法国将把向俄罗斯公民发放的旅游签证数量减半](https://news.cctv.com/2026/12/06/ARTI4RoyhNB0R7zKrzuLgNsX261206.shtml)
-
-+ [巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死](https://news.cctv.com/2026/12/06/ARTI2YWzsPBzZTQXN7cxoSnA261206.shtml)
-
-+ [德国天然气储备率跌破50% 明显低于往年同期水平](https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml)
-
-+ [普京：俄军完全掌握着战略主动 进攻速度正在加快](https://news.cctv.com/2026/12/10/ARTITE4DxB5kI4DzWbq6CkQx261210.shtml)
-
-+ [报告显示2026年初德国无家可归者逾52万](https://news.cctv.com/2026/12/10/ARTINZvt48or3FboiH3md6Iu261210.shtml)
-
-+ [哥伦比亚总统险遭无人机暗杀](https://news.cctv.com/2026/12/10/ARTIQ6K01W3nbAz5HsZylo8d261210.shtml)
-
-+ [国际航协称伊朗战事致各航司累计多飞7330万公里](https://news.cctv.com/2026/12/10/ARTI9PO5K3K3swoovs2ZWq3h261210.shtml)
-
-+ [全球单月平均气温首次较工业化前高出2摄氏度](https://news.cctv.com/2026/12/10/ARTIYnrgdIsTGwKrFlxoCMeE261210.shtml)
-
-+ [埃森科特公布内阁名单 批评内塔尼亚胡加深以社会分裂](https://news.cctv.com/2026/12/10/ARTIzAA2NxfXlrE7F7wl4b5G261210.shtml)
-
-+ [印度学者：中国在人工智能的倡议和发展走在世界前列](https://news.cctv.com/2026/12/10/ARTIWYcJT3CTvfAl2VJneDEW261210.shtml)
-
-+ [守护地球，中国值得一张“感谢卡”](https://news.cctv.com/2026/12/10/ARTInrD2Snf6WrjCcokR690b261210.shtml)
-
-+ [日媒曝“允许运进核武器”已被写入日本安保战略草案](https://news.cctv.com/2026/12/10/ARTIPAJoxWJIMFsC0RqUj0nC261210.shtml)
-
-+ [风浪再大，以“和”为舟就能靠岸](https://news.cctv.com/2026/12/10/ARTIQmQwuFvOOOM0SpgXKtbI261210.shtml)
-
-+ [德媒：照片比对进一步确认“北溪”案涉案人员身份](https://news.cctv.com/2026/12/10/ARTI1JTPKtSvzdraTUjIqX5M261210.shtml)
-
-+ [古巴外长：美国没资格对古巴设立目标](https://news.cctv.com/2026/12/10/ARTIfILr91HFPuawmqoJpSk1261210.shtml)
-
-+ [特朗普称美国正逐步赢得对伊朗战争 拒绝民主党撤军呼声](https://news.cctv.com/2026/12/10/ARTI3aDTu5k4kJ03MGxaQ80r261210.shtml)
-
-+ [美联邦调查局局长被曝秘访俄罗斯](https://news.cctv.com/2026/12/10/ARTIpEPI8eq4HMVDCIiYRd4n261210.shtml)
 
