@@ -1,5 +1,33 @@
 ## CCTV新闻 
-### 2026-12-11
+### 2026-12-12
+
++ [俄总统助理：普京提议在新年期间实施停火](https://news.cctv.com/2026/12/12/ARTIpyePDFNpLyWwQQ6Pv23M261212.shtml)
+
++ [哥伦比亚总统：4名嫌疑人因涉嫌参与恐袭被捕](https://news.cctv.com/2026/12/12/ARTI6qUZEGKHMm8Dl2pQvJjB261212.shtml)
+
++ [俄发射“安加拉-1.2”轻型运载火箭 搭载多颗军用卫星](https://news.cctv.com/2026/12/12/ARTIbPeXzZfnWF6ZBXzwTyjS261212.shtml)
+
++ [巴西一渔船沉没 15人下落不明](https://news.cctv.com/2026/12/11/ARTIC7SuqU0uRnEdzNQWWsHp261211.shtml)
+
++ [阿根廷总统座驾遭投掷不明物体](https://news.cctv.com/2026/12/11/ARTIN9EKvQIsEkf2q3aFWe7L261211.shtml)
+
++ [也门胡塞武装称沙特空袭萨那附近 致8死12伤](https://news.cctv.com/2026/12/11/ARTIV4GdcqOYbTbbhQJ2P71W261211.shtml)
+
++ [外交部：南京大屠杀是日本军国主义犯下的严重反人类罪行](https://news.cctv.com/2026/12/11/ARTIGIxVDCI4vR6BlAKvOVwG261211.shtml)
+
++ [土方称美国积极回应解决F-35战机项目问题](https://news.cctv.com/2026/12/11/ARTIR4RTzM9yfNBPd19vwpbF261211.shtml)
+
++ [公安部应邀赴柬，与柬警方共同踏勘13个电诈园区](https://news.cctv.com/2026/12/11/ARTIgUhmmSyXY2rtggYLVF1b261211.shtml)
+
++ [以开放作答 与世界共赢](https://news.cctv.com/2026/12/11/ARTI915CryK8vkGcGNoTtbF4261211.shtml)
+
++ [泰国总理及17名内阁成员在下议院不信任投票中过关](https://news.cctv.com/2026/12/11/ARTIw5hfE8Mf94kbLE2CKyPr261211.shtml)
+
++ [伊朗外长：伊朗在战争和外交两方面都做好了准备](https://news.cctv.com/2026/12/11/ARTI2QZDb2Fm0Kyk65KXAXro261211.shtml)
+
++ [美国海军宣布组建第九舰队](https://news.cctv.com/2026/12/11/ARTIi0XP2IfUdOa6On2pthbM261211.shtml)
+
++ [以色列新一届政府宣誓就职 埃森科特出任总理](https://news.cctv.com/2026/12/11/ARTITPWIUbTYVpqiVTIikgdq261211.shtml)
 
 + [日遗化武销毁，不容日方一拖再拖（钟声）](https://news.cctv.com/2026/12/11/ARTIK91qphHIahuLjDng2SYy261211.shtml)
 
@@ -132,32 +160,4 @@
 + [土耳其北部一煤矿发生爆炸 已致14人受伤](https://news.cctv.com/2026/12/08/ARTI4kYuLAGonGJkH38UW3yT261208.shtml)
 
 + [欧盟气候监测机构：今年南极臭氧空洞面积仍较大](https://news.cctv.com/2026/12/08/ARTIufvxqO4PLrzGJB3co5hq261208.shtml)
-
-+ [芬兰总统称不希望俄乌冲突蔓延至波罗的海](https://news.cctv.com/2026/12/08/ARTIPV0gIUTwJp7LoBehfxeV261208.shtml)
-
-+ [俄外交官探视被扣俄记者 要求美方停止迫害](https://news.cctv.com/2026/12/08/ARTIYD1df65KDvvCoXcRXSvP261208.shtml)
-
-+ [伊朗官员称最高领袖未授权开展核谈判](https://news.cctv.com/2026/12/08/ARTIbzIviMy820ZeEWeePa3b261208.shtml)
-
-+ [荷兰鹿特丹港氢气管道泄漏起火 部分港区关闭](https://news.cctv.com/2026/12/08/ARTIqtoMq8w1sJWYvRrN73rD261208.shtml)
-
-+ [英国一军事基地发现可疑包裹 警方介入调查](https://news.cctv.com/2026/12/08/ARTI2p4z6XQCspfKActBQmmD261208.shtml)
-
-+ [索马里南部城市拜多阿发生战斗 至少40人死亡](https://news.cctv.com/2026/12/07/ARTIh5XYJVWUCdUzI3Ox6TNm261207.shtml)
-
-+ [美参院民主党领袖不寻求连任 或引发党内激烈角逐](https://news.cctv.com/2026/12/07/ARTI6LogP372UFXLn4sJ99yn261207.shtml)
-
-+ [中国是全球南方工业化的“搭梯者”](https://news.cctv.com/2026/12/07/ARTIN6cFLNtzanOEkHisaSWs261207.shtml)
-
-+ [东盟加快数字经济一体化建设（国际视点）](https://news.cctv.com/2026/12/07/ARTIMMMezQZSCPTaVf0Y5n9J261207.shtml)
-
-+ [专访丨期待与中国深化合作 携手推动全球南方发展——访联合国工发组织总干事](https://news.cctv.com/2026/12/07/ARTIhyY46DTChyJPkgEGoCk2261207.shtml)
-
-+ [美国国安局考虑限制AI辅助密码技术研究](https://news.cctv.com/2026/12/07/ARTIrCTpXmGgjMsnEajSAMrZ261207.shtml)
-
-+ [全球媒体聚焦丨“超级厄尔尼诺”或令2027年更加炎热](https://news.cctv.com/2026/12/07/ARTItdOXt4itmN9nwq6C8oDe261207.shtml)
-
-+ [中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案](https://news.cctv.com/2026/12/07/ARTIbbRic0lWw7oSxW6VQmLA261207.shtml)
-
-+ [泰国下议院启动对总理及17名部长的不信任动议辩论](https://news.cctv.com/2026/12/07/ARTIOWAcybQhyOsZLVHyetrb261207.shtml)
 
