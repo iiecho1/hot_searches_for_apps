@@ -101,3 +101,59 @@
 
 + [Flutter学习day23--混合栈导航统一与返回键处理](https://blog.csdn.net/qq_63223749/article/details/172262771)
 
++ [【人工智能驱动的电催化研究-18】描述统计、分布与不确定度](https://blog.csdn.net/2402_84593233/article/details/172298781)
+
++ [GPT-6.3 Astra深度实测拆解：从Unity 3D清明上河图、GEnx-1B发动机到圣家堂光影的六大高难任务](https://blog.csdn.net/loulanyue_/article/details/172317106)
+
++ [【K8s】08持久化存储：PV/PVC、StorageClass 与 CSI](https://blog.csdn.net/qq_41840843/article/details/172260968)
+
++ [准点率从78%拉到92%：我用TimechoAI做交通物流ETA预测](https://blog.csdn.net/Dreamy_zsy/article/details/172255367)
+
++ [Agent强化学习：一条轨迹究竟算几票](https://blog.csdn.net/weixin_74809706/article/details/171906990)
+
++ [LMDeploy实战_LLM推理部署工具链](https://blog.csdn.net/2302_78391795/article/details/172251868)
+
++ [向量数据库选型：不引独立组件，用国产库内核跑完建表到检索](https://blog.csdn.net/beautifulmemory/article/details/172262335)
+
++ [鸿蒙手机怎么远程控制电脑？ToDesk原生适配鸿蒙跨端远控实测](https://blog.csdn.net/2401_87629362/article/details/172192813)
+
++ [买了模型、建了平台、招了人，但AI真的创造价值了吗？](https://blog.csdn.net/qq_32682301/article/details/172193803)
+
++ [【通信】有线 / WiFi 网络延迟对比绘图脚本 原始延迟、有效延迟包、丢包统计Matlab实现](https://blog.csdn.net/m0_60703264/article/details/172314230)
+
++ [【码道修行季·文武合试】码道写工具，果办写汇报：我把“写周报“做成了一条流水线](https://blog.csdn.net/Rqaqedamancy/article/details/172126632)
+
++ [修改YOLO配置前检查接口权重与实验条件](https://blog.csdn.net/2501_94734507/article/details/172192737)
+
++ [CoRL 2023 论文解读：REFLECT 如何帮机器人查明失败原因、修正计划](https://blog.csdn.net/2401_83830408/article/details/172263114)
+
++ [SpringBoot+Vue+Uniapp 假勤多端协作：请假、班次与日结如何算成同一天](https://blog.csdn.net/zhouzhongyan/article/details/172003483)
+
++ [小程序上线 3 个月，0 投流，5 个调整，45% 的用户增长](https://blog.csdn.net/qq_46285118/article/details/172263131)
+
++ [GPT-6.3 Astra 即将登场？24 小时无人值守档位 `persistent` 与跨端 Agent `Orbit` 源码深度解析](https://blog.csdn.net/2609_96793082/article/details/172232633)
+
++ [多流水线通信架构整理](https://blog.csdn.net/weixin_53695360/article/details/172249570)
+
++ [为什么 Kafka 开启事务后吞吐腰斩？EOS 落地的 4 个代价](https://blog.csdn.net/2501_92769340/article/details/172264337)
+
++ [华为云码道 CodeArts 自定义 Skills 实战：把发布前检查做成 Agent 技能包](https://blog.csdn.net/qq_35366330/article/details/172184415)
+
++ [KingbaseES 分区剪枝失效：多值 IN 子查询为什么扫了全部分区](https://blog.csdn.net/augen1355/article/details/172246869)
+
++ [网络安全知识以及未来趋势](https://blog.csdn.net/m0_64122244/article/details/172230271)
+
++ [Spring Boot 接口偶发卡 5 秒：GC 日志显示 1 次 Full GC，不是数据库慢](https://blog.csdn.net/weixin_71309014/article/details/172258820)
+
++ [给客户远程协助怎么不翻车：把“不翻车“拆成 6 个实测项](https://blog.csdn.net/2401_86688088/article/details/172262807)
+
++ [Docker 部署 NavHub，搭建自己的导航页及多服务器监控面板](https://blog.csdn.net/qq_29183811/article/details/172315772)
+
++ [PPT 式可视化编辑器的拖拽吸附与对齐算法：阈值换算、优先级仲裁与迟滞设计](https://blog.csdn.net/Yidianpainting/article/details/172302364)
+
++ [云原生企业级灾备容灾实战：Velero 全量备份、定时策略、PV 持久化备份、跨集群恢复、故障演练、生产事故兜底全集前言](https://blog.csdn.net/2301_81827883/article/details/172262752)
+
++ [CI 门禁矩阵怎么排兵布阵：两级流水线、便宜先跑，与门禁自身的假绿](https://blog.csdn.net/xiaoyukongyi/article/details/172298149)
+
++ [SQLite FTS5 中文素材搜不到？用trigram分词和触发器做本地全文检索](https://blog.csdn.net/yh22e1990/article/details/172234031)
+

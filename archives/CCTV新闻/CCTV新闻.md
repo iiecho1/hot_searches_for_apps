@@ -161,3 +161,21 @@
 
 + [欧盟气候监测机构：今年南极臭氧空洞面积仍较大](https://news.cctv.com/2026/12/08/ARTIufvxqO4PLrzGJB3co5hq261208.shtml)
 
++ [美军“乔治·华盛顿”号航母据称停靠日本横须贺基地](https://news.cctv.com/2026/12/12/ARTIh1OzpO1KiESZcic1QCqf261212.shtml)
+
++ [日本大幅增加未来5年防卫预算](https://news.cctv.com/2026/12/12/ARTIQfwZg3BBYhjBeIpnbpud261212.shtml)
+
++ [捷克内务部遭网络攻击 多个政务系统预防性下线](https://news.cctv.com/2026/12/12/ARTI1xkEImxDay6xoLq22NCX261212.shtml)
+
++ [欧洲头条丨欧洲打造“军事申根”？一纸协议背后的三道考题](https://news.cctv.com/2026/12/12/ARTI0yZ6H4DqauRGmD1nNagw261212.shtml)
+
++ [深观察 | 内塔尼亚胡“退场”之后能否卷土重来？](https://news.cctv.com/2026/12/12/ARTI0Z6EifW8yyBKMf1qGUKT261212.shtml)
+
++ [美国参议院通过短期拨款法案以避免政府停摆](https://news.cctv.com/2026/12/12/ARTINIRWmDzh6ZxEiIL2zFKP261212.shtml)
+
++ [中国古代青铜器展亮相意大利那不勒斯](https://photo.cctv.com/2026/12/12/PHOAmCjLYCZeOHv6dqnt7ZLx261212.shtml)
+
++ [强行通过国家预算案 法国政府再次面临不信任动议](https://news.cctv.com/2026/12/12/ARTIWOJ0eCQlDhqFSv69zTlo261212.shtml)
+
++ [爱尔兰瑞安航空部分数据泄露 涉及约50万名乘客](https://news.cctv.com/2026/12/12/ARTIc43mSEwTjsXbw3q9MmdR261212.shtml)
+

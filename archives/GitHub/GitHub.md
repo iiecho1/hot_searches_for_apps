@@ -31,3 +31,11 @@
 
 + [xtool-org/xtool](https://github.com/xtool-org/xtool)
 
++ [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+
++ [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+
++ [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
++ [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+
