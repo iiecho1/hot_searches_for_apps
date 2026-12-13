@@ -1,5 +1,15 @@
 ## CCTV新闻 
-### 2026-12-13
+### 2026-12-14
+
++ [菲律宾发生运钞车劫案](https://news.cctv.com/2026/12/13/ARTI73eQyDzUcnVhZ247pbEQ261213.shtml)
+
++ [【让历史说话】那就是一场大屠杀，不容置疑！](https://news.cctv.com/2026/12/13/ARTIjgCsPwHm4MWzCJm0uRTt261213.shtml)
+
++ [国际人士瞩目中央经济工作会议为世界发展注入稳定性](https://news.cctv.com/2026/12/13/ARTIqtHFYozwllV0meIpm1T7261213.shtml)
+
++ [“由一代代美中青年接力守护的民间友谊”](https://news.cctv.com/2026/12/13/ARTIJmpvxA2nlU9tNczH4sQo261213.shtml)
+
++ [抹不掉的侵略历史罪状，藏不住的再军事化野心](https://news.cctv.com/2026/12/13/ARTIbviiZrs1PzMVTkTGRJoR261213.shtml)
 
 + [深观察 | 生效前夕生变数 美沙核协议面临搁浅](https://news.cctv.com/2026/12/13/ARTIh1MGNKRNmEKQZdLyRh2f261213.shtml)
 
@@ -148,16 +158,4 @@
 + [全球瞭望丨外媒：零关税显著推动南非农产品对华出口](https://news.cctv.com/2026/12/09/ARTIepqsV3XHHA2T1jOPaq6R261209.shtml)
 
 + [综述｜秘鲁政商界人士期待共享中国发展新机遇](https://news.cctv.com/2026/12/09/ARTIAxUujcYSjZC5JKoCmbbm261209.shtml)
-
-+ [以官员称以黎将于10日举行新一轮军事层级会谈](https://news.cctv.com/2026/12/09/ARTIjvdAbcAidHz0Z8jGNYNm261209.shtml)
-
-+ [韩国执政党等四党提交最高法院院长弹劾动议案](https://news.cctv.com/2026/12/09/ARTITlyYhRejMUbzCxt8AE32261209.shtml)
-
-+ [国际金融协会：全球债务规模持续攀升 多重风险凸显](https://news.cctv.com/2026/12/09/ARTIjc9XGAfhU1oi4I30usWk261209.shtml)
-
-+ [美国“战争部”更名条款，删了](https://news.cctv.com/2026/12/09/ARTIH7YU9OqF1WKv82VKzwi0261209.shtml)
-
-+ [加拿大统计局：加对美国以外国家出口持续增长](https://news.cctv.com/2026/12/09/ARTI1jESIpIvgBOj5nffJ41w261209.shtml)
-
-+ [鸠山由纪夫：日本理应以反省的态度正视历史](https://news.cctv.com/2026/12/09/ARTILGsifUHpfaRbsUeD6eKw261209.shtml)
 

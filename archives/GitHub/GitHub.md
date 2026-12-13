@@ -1,27 +1,27 @@
 ## GitHub 
-### 2026-12-13
+### 2026-12-14
 
 + [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
-+ [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-+ [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
-
-+ [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-
-+ [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
++ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 + [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
++ [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+
 + [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
-+ [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
++ [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+
++ [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
 + [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
-+ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
++ [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
 
-+ [weave-os/router](https://github.com/weave-os/router)
++ [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
 
-+ [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
++ [antoniaci/blackbird](https://github.com/antoniaci/blackbird)
+
++ [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
 

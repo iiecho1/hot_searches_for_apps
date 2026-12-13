@@ -1,27 +1,27 @@
 ## IT之家 
-### 2026-12-13
+### 2026-12-14
 
-+ [消息称华为鸿蒙电脑侧载能力已开放](https://m.ithome.com/html/1041010.htm)
-
-+ [DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，在群聊中收发消息](https://m.ithome.com/html/1041036.htm)
-
-+ [曝华为畅享 100 系列 3 款机型累计激活量突破百万，下一代「祁连山」打磨中](https://m.ithome.com/html/1040895.htm)
-
-+ [男子被解雇时个人手机遭公司远程格式化，法院判决公司书面道歉并赔偿](https://m.ithome.com/html/1040965.htm)
++ [《黑神话：悟空》制作人冯骥直呼 GPT-6.3 Astra“惨绝人寰”：真正的大冲击，还远远没有开始](https://m.ithome.com/html/1041099.htm)
 
 + [徐直军：明后年华为终端可能遇到暂时困难](https://m.ithome.com/html/1041066.htm)
 
-+ [“没有 Flyme 的魅族手机”魅蓝 30 开启预售，首发价 899 元起](https://m.ithome.com/html/1040843.htm)
++ [业内人士称魅族手机用 Flyme 系统一直需要交钱](https://m.ithome.com/html/1041116.htm)
 
-+ [特朗普称撮合 TikTok 交易“为美国赚了 100 亿美元”，实际仅到账 25 亿](https://m.ithome.com/html/1040987.htm)
++ [20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用](https://m.ithome.com/html/1041165.htm)
 
-+ [华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练](https://m.ithome.com/html/1041040.htm)
++ [消息称苹果 iPhone Duo 销量突破 57 万台，国行定价 15,999 元起](https://m.ithome.com/html/1041151.htm)
 
-+ [领克 900L 旗舰大七座 SUV 上市：全系标配 EM-P 900V 超级电混，限时置换价 28.98 万元起](https://m.ithome.com/html/1041037.htm)
++ [消息称小米 18 手机 512GB 版补货中，销量“没有网上吹那么高，但确实相较于前代翻倍了”](https://m.ithome.com/html/1041164.htm)
 
-+ [国际汽联主席：F1 需要一支中国车队，目前已经有了很多意向](https://m.ithome.com/html/1040983.htm)
++ [华为平板官宣已支持近 600 款鸿蒙 PC 应用，覆盖 QQ、微信、WPS 等](https://m.ithome.com/html/1041105.htm)
 
-+ [消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野](https://m.ithome.com/html/1041029.htm)
++ [消息称华为 Pura X Max 阔折叠手机销量突破 130 万台，定价 10,999 元起](https://m.ithome.com/html/1041229.htm)
 
-+ [月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配](https://m.ithome.com/html/1040929.htm)
++ [开发者成功为小米 YU7 汽车后排控制屏解锁 BL 锁，并获得 Root 权限](https://m.ithome.com/html/1041119.htm)
+
++ [就两岁儿子抚养权纠纷，马斯克与 28 岁网红圣克莱尔达成和解](https://m.ithome.com/html/1041088.htm)
+
++ [DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作](https://m.ithome.com/html/1041108.htm)
+
++ [荣耀 X10 Note“阔直板”平板上架京东：7.5 英寸屏、三色可选，预计 12 月 30 日发布](https://m.ithome.com/html/1041092.htm)
 
