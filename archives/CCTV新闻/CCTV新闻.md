@@ -1,5 +1,37 @@
 ## CCTV新闻 
-### 2026-12-12
+### 2026-12-13
+
++ [深观察 | 生效前夕生变数 美沙核协议面临搁浅](https://news.cctv.com/2026/12/13/ARTIh1MGNKRNmEKQZdLyRh2f261213.shtml)
+
++ [俄罗斯副外长：欧洲若不改变 俄欧关系无法回到过去](https://news.cctv.com/2026/12/13/ARTI5RjXkjOKbxhm6GvYED2v261213.shtml)
+
++ [也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡](https://news.cctv.com/2026/12/13/ARTICr9I5O1Ss584AjUVJRXf261213.shtml)
+
++ [伊朗称一架美军MQ-9无人机在布什尔以南被击落](https://news.cctv.com/2026/12/13/ARTI5Nh6HBvrOGS0nG58qBct261213.shtml)
+
++ [特朗普签署短期拨款法案 避免美国政府停摆](https://news.cctv.com/2026/12/13/ARTIcYBrpMh1HlJ6efU8ceiC261213.shtml)
+
++ [我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险](https://news.cctv.com/2026/12/13/ARTIMGxt5wRlfQb7kTNBGoTd261213.shtml)
+
++ [14名中国公民受塞尔维亚军工厂爆炸波及留院治疗](https://news.cctv.com/2026/12/12/ARTIunYr9QjyR3I2ucLwHpHy261212.shtml)
+
++ [美军“乔治·华盛顿”号航母据称停靠日本横须贺基地](https://news.cctv.com/2026/12/12/ARTIh1OzpO1KiESZcic1QCqf261212.shtml)
+
++ [日本大幅增加未来5年防卫预算](https://news.cctv.com/2026/12/12/ARTIQfwZg3BBYhjBeIpnbpud261212.shtml)
+
++ [捷克内务部遭网络攻击 多个政务系统预防性下线](https://news.cctv.com/2026/12/12/ARTI1xkEImxDay6xoLq22NCX261212.shtml)
+
++ [欧洲头条丨欧洲打造“军事申根”？一纸协议背后的三道考题](https://news.cctv.com/2026/12/12/ARTI0yZ6H4DqauRGmD1nNagw261212.shtml)
+
++ [深观察 | 内塔尼亚胡“退场”之后能否卷土重来？](https://news.cctv.com/2026/12/12/ARTI0Z6EifW8yyBKMf1qGUKT261212.shtml)
+
++ [美国参议院通过短期拨款法案以避免政府停摆](https://news.cctv.com/2026/12/12/ARTINIRWmDzh6ZxEiIL2zFKP261212.shtml)
+
++ [中国古代青铜器展亮相意大利那不勒斯](https://photo.cctv.com/2026/12/12/PHOAmCjLYCZeOHv6dqnt7ZLx261212.shtml)
+
++ [强行通过国家预算案 法国政府再次面临不信任动议](https://news.cctv.com/2026/12/12/ARTIWOJ0eCQlDhqFSv69zTlo261212.shtml)
+
++ [爱尔兰瑞安航空部分数据泄露 涉及约50万名乘客](https://news.cctv.com/2026/12/12/ARTIc43mSEwTjsXbw3q9MmdR261212.shtml)
 
 + [俄总统助理：普京提议在新年期间实施停火](https://news.cctv.com/2026/12/12/ARTIpyePDFNpLyWwQQ6Pv23M261212.shtml)
 
@@ -128,54 +160,4 @@
 + [加拿大统计局：加对美国以外国家出口持续增长](https://news.cctv.com/2026/12/09/ARTI1jESIpIvgBOj5nffJ41w261209.shtml)
 
 + [鸠山由纪夫：日本理应以反省的态度正视历史](https://news.cctv.com/2026/12/09/ARTILGsifUHpfaRbsUeD6eKw261209.shtml)
-
-+ [阿富汗称对巴基斯坦境内目标实施报复性空袭](https://news.cctv.com/2026/12/09/ARTIcggQAfUxfQKWAfaFphrg261209.shtml)
-
-+ [联合国机构：洪灾加剧加沙人道主义危机 救援物资严重短缺](https://news.cctv.com/2026/12/09/ARTICFucHYMF8kirI2SekXDT261209.shtml)
-
-+ [古巴外交部：已就飞机侵犯领空事件与美加交涉](https://news.cctv.com/2026/12/09/ARTIdMrv58uHqc30Oq0C2QyV261209.shtml)
-
-+ [美国纽约警方每日增派100名警员加强地铁安保](https://news.cctv.com/2026/12/09/ARTIwLf5tUrXsRPpr4u84HJ3261209.shtml)
-
-+ [美国俄亥俄州一小学附近发生枪击案 2名未成年人死亡](https://news.cctv.com/2026/12/09/ARTIMr1iwrSUWb8zysfvFV7g261209.shtml)
-
-+ [中国公民横滨遇袭 驻日本大使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIvwSy0bqilARPe8ONlahI261208.shtml)
-
-+ [一中国公民在日本横滨遇袭，中使馆再次提醒在日中国公民注意人身安全](https://news.cctv.com/2026/12/08/ARTIrBPgxWVZM5HQIMAMDM3o261208.shtml)
-
-+ [国际随笔丨回望珍珠港，警惕日本“新的战前状态”](https://news.cctv.com/2026/12/08/ARTIrFwSCGmnhr8PYv9W2lCv261208.shtml)
-
-+ [抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果](https://news.cctv.com/2026/12/08/ARTIBYIlTzXQejkFNeIWhprf261208.shtml)
-
-+ [中国公民在美遇袭身亡案中两名嫌疑人被控谋杀罪](https://news.cctv.com/2026/12/08/ARTIikEN8j6HkxCtdUCnkFjC261208.shtml)
-
-+ [厄瓜多尔开展国际联合禁毒执法 缴获7.5吨可卡因](https://news.cctv.com/2026/12/08/ARTIkEW1xjdmp2jKTXU47wr5261208.shtml)
-
-+ [泽连斯基称英国将再向乌提供“风暴之影”巡航导弹](https://news.cctv.com/2026/12/08/ARTIIbBd87bVJG1CwfoAqXNj261208.shtml)
-
-+ [联合国机构：也门粮食危机加剧 8月初以来近40万人流离失所](https://news.cctv.com/2026/12/08/ARTIYilD7B03IUmRlNkoHOdx261208.shtml)
-
-+ [美股“不眠” 全球交易所进入“加时”赛？](https://jingji.cctv.com/2026/12/08/ARTIaSjVeR4eTNICvhQkviyH261208.shtml)
-
-+ [土耳其北部一煤矿发生爆炸 已致14人受伤](https://news.cctv.com/2026/12/08/ARTI4kYuLAGonGJkH38UW3yT261208.shtml)
-
-+ [欧盟气候监测机构：今年南极臭氧空洞面积仍较大](https://news.cctv.com/2026/12/08/ARTIufvxqO4PLrzGJB3co5hq261208.shtml)
-
-+ [美军“乔治·华盛顿”号航母据称停靠日本横须贺基地](https://news.cctv.com/2026/12/12/ARTIh1OzpO1KiESZcic1QCqf261212.shtml)
-
-+ [日本大幅增加未来5年防卫预算](https://news.cctv.com/2026/12/12/ARTIQfwZg3BBYhjBeIpnbpud261212.shtml)
-
-+ [捷克内务部遭网络攻击 多个政务系统预防性下线](https://news.cctv.com/2026/12/12/ARTI1xkEImxDay6xoLq22NCX261212.shtml)
-
-+ [欧洲头条丨欧洲打造“军事申根”？一纸协议背后的三道考题](https://news.cctv.com/2026/12/12/ARTI0yZ6H4DqauRGmD1nNagw261212.shtml)
-
-+ [深观察 | 内塔尼亚胡“退场”之后能否卷土重来？](https://news.cctv.com/2026/12/12/ARTI0Z6EifW8yyBKMf1qGUKT261212.shtml)
-
-+ [美国参议院通过短期拨款法案以避免政府停摆](https://news.cctv.com/2026/12/12/ARTINIRWmDzh6ZxEiIL2zFKP261212.shtml)
-
-+ [中国古代青铜器展亮相意大利那不勒斯](https://photo.cctv.com/2026/12/12/PHOAmCjLYCZeOHv6dqnt7ZLx261212.shtml)
-
-+ [强行通过国家预算案 法国政府再次面临不信任动议](https://news.cctv.com/2026/12/12/ARTIWOJ0eCQlDhqFSv69zTlo261212.shtml)
-
-+ [爱尔兰瑞安航空部分数据泄露 涉及约50万名乘客](https://news.cctv.com/2026/12/12/ARTIc43mSEwTjsXbw3q9MmdR261212.shtml)
 
