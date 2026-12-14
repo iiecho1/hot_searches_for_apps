@@ -25,3 +25,13 @@
 
 + [荣耀 X10 Note“阔直板”平板上架京东：7.5 英寸屏、三色可选，预计 12 月 30 日发布](https://m.ithome.com/html/1041092.htm)
 
++ [史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品](https://m.ithome.com/html/1041260.htm)
+
++ [出货量近乎腰斩，日本相机在中国市场 10 月同比暴跌 49%](https://m.ithome.com/html/1041243.htm)
+
++ [货不对板：高中生花 3286 元买“i9 级处理器”电脑、使用卡顿严重，法院判决商家全额退款并赔偿](https://m.ithome.com/html/1041254.htm)
+
++ [消息称小米 18 Fold 中折叠手机销量约 13.05 万台](https://m.ithome.com/html/1041228.htm)
+
++ [玛莎拉蒂全新 Levante SUV 内饰公布，细节显示新车或搭载华为鸿蒙座舱](https://m.ithome.com/html/1041154.htm)
+

@@ -159,3 +159,33 @@
 
 + [综述｜秘鲁政商界人士期待共享中国发展新机遇](https://news.cctv.com/2026/12/09/ARTIAxUujcYSjZC5JKoCmbbm261209.shtml)
 
++ [伊朗警方称捣毁一个从事军用级武器运输与非法销售的团伙](https://news.cctv.com/2026/12/14/ARTIHvUTsPz9EgqD8AIVA5Ok261214.shtml)
+
++ [科威特谴责伊朗无人机袭击 警告局势“危险升级”](https://news.cctv.com/2026/12/14/ARTIfsPyKufV2xxoTKHHJVFc261214.shtml)
+
++ [伊朗称摧毁美军在科威特一处无人机通信中心](https://news.cctv.com/2026/12/14/ARTIfQG6BKTL3HSK5kpVQGPQ261214.shtml)
+
++ [胡塞武装称沙特主导联军空袭也门一医院 致6死9伤](https://news.cctv.com/2026/12/14/ARTIRMY7u7sxkQas6Zf2k8jW261214.shtml)
+
++ [印度西孟加拉邦一煤矿发生爆炸 2人死亡50余人被困](https://news.cctv.com/2026/12/14/ARTIRPRV6CQmTawQG33Guw62261214.shtml)
+
++ [哈马斯：以色列新外长涉加沙言论意在“洗白”罪行](https://news.cctv.com/2026/12/14/ARTIG5iAiPJ7iiv4RnGxN6e9261214.shtml)
+
++ [驳斥传言 伊拉克称无意退出欧佩克](https://news.cctv.com/2026/12/14/ARTI4hHdnB5r3KYesqhUCAmd261214.shtml)
+
++ [韩国前行政安全部长李祥敏涉紧急戒严案终审获刑9年](https://news.cctv.com/2026/12/14/ARTI2BPud1cSViyQcyQCBjLV261214.shtml)
+
++ [联合国特使呼吁苏丹冲突方尽快达成人道主义停火](https://news.cctv.com/2026/12/14/ARTI7UiFZgRQw1z5GcFZFpAA261214.shtml)
+
++ [涨军费还要减税 高市政权“既要又要”藏不住功利算计](https://news.cctv.com/2026/12/14/ARTISKUrdzzTIxhjpWdyrFjB261214.shtml)
+
++ [大国外交进行时丨习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩](https://news.cctv.com/2026/12/14/ARTIGYA7YAY1XgMgHwM0m1oQ261214.shtml)
+
++ [韩国涉毒犯罪年轻化 警方发起专项打击](https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml)
+
++ [塞尔维亚军工厂爆炸事故已致14人遇难 现场趋稳 灭火仍在持续](https://news.cctv.com/2026/12/14/ARTI46XAsS2Gj0POcrgDJjo1261214.shtml)
+
++ [伊朗称两艘油轮在霍尔木兹海峡触雷后起火爆炸](https://news.cctv.com/2026/12/14/ARTIFr3rRThqgTBTB8JnHbzv261214.shtml)
+
++ [胡塞武装称沙特空袭也门扎马尔省致2死37伤](https://news.cctv.com/2026/12/14/ARTIKSvo1n7GTrwlEEnJBBcd261214.shtml)
+
