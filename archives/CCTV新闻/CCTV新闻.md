@@ -1,5 +1,67 @@
 ## CCTV新闻 
-### 2026-12-14
+### 2026-12-15
+
++ [“铭记历史 珍爱和平”二战历史图片展在菲律宾举行](https://news.cctv.com/2026/12/15/ARTIV0llv3533YVC1G7rROax261215.shtml)
+
++ [日本东京都一动物园发生狼逃脱事件](https://news.cctv.com/2026/12/15/ARTICZb16ZkeakzgW4JnHDdX261215.shtml)
+
++ [欧盟机构：2026年全球森林火灾碳排放量创24年来新低](https://news.cctv.com/2026/12/15/ARTIO4bfv7efS1ZkPbRemXp6261215.shtml)
+
++ [旅韩双胞胎大熊猫今日启程回国 爱宝乐园举行欢送仪式](https://news.cctv.com/2026/12/15/ARTI0bskojJsmuLOmbWkoaQj261215.shtml)
+
++ [哥伦比亚宣布与古巴和尼加拉瓜断绝外交关系](https://news.cctv.com/2026/12/15/ARTI0Fr1zn7xuOBKpunTZrts261215.shtml)
+
++ [古特雷斯告别演说：以沉重心情离开联合国](https://news.cctv.com/2026/12/15/ARTIFfPvqgQAjRmYSR8zcPRU261215.shtml)
+
++ [中国公民在美遇袭案三名嫌犯出庭 17岁嫌犯按成人起诉最高或面临终身监禁](https://news.cctv.com/2026/12/15/ARTItjLXb4wfPYtjoFhbLZC5261215.shtml)
+
++ [建设合作伙伴关系，促进世界经济增长！习近平提出这些重要主张](https://news.cctv.com/2026/12/15/ARTISEo1Zj0Qr0rAyXgpnF9L261215.shtml)
+
++ [沙特主导联军称挫败胡塞武装针对利雅得的袭击企图](https://news.cctv.com/2026/12/15/ARTIJqvnaAuK671n68Npv0oi261215.shtml)
+
++ [沙特首都利雅得传出爆炸声 费萨利亚塔遭袭](https://news.cctv.com/2026/12/15/ARTIH8WuS9GDuPqTxsHVnn4j261215.shtml)
+
++ [欧盟以网络攻击为由制裁伊朗3名个人和1个实体](https://news.cctv.com/2026/12/14/ARTI4ponh7Ft8yYWM96moLS3261214.shtml)
+
++ [俄国防部宣布将在年末及年初传统节日及新年期间临时停火](https://news.cctv.com/2026/12/14/ARTIPPdJpZdXWNB4gJT322hZ261214.shtml)
+
++ [法国限制15岁以下未成年人使用社交媒体计划获欧委会放行](https://news.cctv.com/2026/12/14/ARTI9jJQTY9fkdXYN45ypSqy261214.shtml)
+
++ [泽连斯基称防空拦截弹供应再延迟 敦促美方兑现承诺](https://news.cctv.com/2026/12/14/ARTIcbD7p5itTqFnVbtjVDdW261214.shtml)
+
++ [伊朗军队称第四艘油轮在霍尔木兹海峡以东起火](https://news.cctv.com/2026/12/14/ARTIyYWoBTDNx6xsgbOFtVn9261214.shtml)
+
++ [以色列政府批准设立2023年10月7日袭击事件国家调查委员会](https://news.cctv.com/2026/12/14/ARTIQZ3JGYWSSLAZXQdtQ2my261214.shtml)
+
++ [伊朗警方称捣毁一个从事军用级武器运输与非法销售的团伙](https://news.cctv.com/2026/12/14/ARTIHvUTsPz9EgqD8AIVA5Ok261214.shtml)
+
++ [科威特谴责伊朗无人机袭击 警告局势“危险升级”](https://news.cctv.com/2026/12/14/ARTIfsPyKufV2xxoTKHHJVFc261214.shtml)
+
++ [伊朗称摧毁美军在科威特一处无人机通信中心](https://news.cctv.com/2026/12/14/ARTIfQG6BKTL3HSK5kpVQGPQ261214.shtml)
+
++ [胡塞武装称沙特主导联军空袭也门一医院 致6死9伤](https://news.cctv.com/2026/12/14/ARTIRMY7u7sxkQas6Zf2k8jW261214.shtml)
+
++ [印度西孟加拉邦一煤矿发生爆炸 2人死亡50余人被困](https://news.cctv.com/2026/12/14/ARTIRPRV6CQmTawQG33Guw62261214.shtml)
+
++ [哈马斯：以色列新外长涉加沙言论意在“洗白”罪行](https://news.cctv.com/2026/12/14/ARTIG5iAiPJ7iiv4RnGxN6e9261214.shtml)
+
++ [驳斥传言 伊拉克称无意退出欧佩克](https://news.cctv.com/2026/12/14/ARTI4hHdnB5r3KYesqhUCAmd261214.shtml)
+
++ [韩国前行政安全部长李祥敏涉紧急戒严案终审获刑9年](https://news.cctv.com/2026/12/14/ARTI2BPud1cSViyQcyQCBjLV261214.shtml)
+
++ [联合国特使呼吁苏丹冲突方尽快达成人道主义停火](https://news.cctv.com/2026/12/14/ARTI7UiFZgRQw1z5GcFZFpAA261214.shtml)
+
++ [涨军费还要减税 高市政权“既要又要”藏不住功利算计](https://news.cctv.com/2026/12/14/ARTISKUrdzzTIxhjpWdyrFjB261214.shtml)
+
++ [大国外交进行时丨习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩](https://news.cctv.com/2026/12/14/ARTIGYA7YAY1XgMgHwM0m1oQ261214.shtml)
+
++ [韩国涉毒犯罪年轻化 警方发起专项打击](https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml)
+
++ [塞尔维亚军工厂爆炸事故已致14人遇难 现场趋稳 灭火仍在持续](https://news.cctv.com/2026/12/14/ARTI46XAsS2Gj0POcrgDJjo1261214.shtml)
+
++ [伊朗称两艘油轮在霍尔木兹海峡触雷后起火爆炸](https://news.cctv.com/2026/12/14/ARTIFr3rRThqgTBTB8JnHbzv261214.shtml)
+
++ [胡塞武装称沙特空袭也门扎马尔省致2死37伤](https://news.cctv.com/2026/12/14/ARTIKSvo1n7GTrwlEEnJBBcd261214.shtml)
 
 + [菲律宾发生运钞车劫案](https://news.cctv.com/2026/12/13/ARTI73eQyDzUcnVhZ247pbEQ261213.shtml)
 
@@ -96,96 +158,4 @@
 + [以色列议会召开特别全体会议 对新政府举行信任投票](https://news.cctv.com/2026/12/10/ARTIKzGE5SiMT5vcryoFMt5I261210.shtml)
 
 + [联合国贸发会议：霍尔木兹海峡航运受阻推高粮食进口国成本](https://news.cctv.com/2026/12/10/ARTIminymtP6WmTJrOn4uU2b261210.shtml)
-
-+ [普京：发展对华关系是俄外交优先方向](https://news.cctv.com/2026/12/10/ARTIF0nNVCxZN6dSk4HqWgV8261210.shtml)
-
-+ [欧盟能源专员：今年已多花1600亿欧元进口能源](https://news.cctv.com/2026/12/10/ARTIPE5LdiRpQSNngoWgiPn7261210.shtml)
-
-+ [欧盟欲打造“军事申根” 为跨境军事调动提速](https://news.cctv.com/2026/12/10/ARTIxvYB2EuVEBCUrjzz1P2B261210.shtml)
-
-+ [英国气象局预测2027年或成有记录以来最热年份](https://news.cctv.com/2026/12/10/ARTI5fklNqKBvMlptkqp8IdQ261210.shtml)
-
-+ [乌克兰议会通过2027年国家预算 国防相关资金占GDP达43.5%](https://news.cctv.com/2026/12/10/ARTIbn1PzMms0If1QxyTTz2m261210.shtml)
-
-+ [欧盟推迟下一轮多年期预算谈判至2027年1月](https://news.cctv.com/2026/12/10/ARTIqiggln4MwA8XXeZw9jbs261210.shtml)
-
-+ [印尼今年前11个月野火过火面积超350万公顷](https://news.cctv.com/2026/12/10/ARTI0sBvpdKxxGG86mJyBmSd261210.shtml)
-
-+ [中国赋能全球发展的共赢之道](https://news.cctv.com/2026/12/10/ARTIWG4RBKqrWakLfHwFcMPA261210.shtml)
-
-+ [纪录片《同心而行丨生意与情义》](https://news.cctv.com/2026/12/10/ARTIdUCixMlBSzaCKeqblTBB261210.shtml)
-
-+ [我眼中的习主席｜富有远见的领导人](https://news.cctv.com/2026/12/10/ARTIgPtqXeSmun8U4YHP0Xqu261210.shtml)
-
-+ [普京：俄军完全掌握着战略主动 进攻速度正在加快](https://news.cctv.com/2026/12/10/ARTITE4DxB5kI4DzWbq6CkQx261210.shtml)
-
-+ [报告显示2026年初德国无家可归者逾52万](https://news.cctv.com/2026/12/10/ARTINZvt48or3FboiH3md6Iu261210.shtml)
-
-+ [哥伦比亚总统险遭无人机暗杀](https://news.cctv.com/2026/12/10/ARTIQ6K01W3nbAz5HsZylo8d261210.shtml)
-
-+ [国际航协称伊朗战事致各航司累计多飞7330万公里](https://news.cctv.com/2026/12/10/ARTI9PO5K3K3swoovs2ZWq3h261210.shtml)
-
-+ [全球单月平均气温首次较工业化前高出2摄氏度](https://news.cctv.com/2026/12/10/ARTIYnrgdIsTGwKrFlxoCMeE261210.shtml)
-
-+ [埃森科特公布内阁名单 批评内塔尼亚胡加深以社会分裂](https://news.cctv.com/2026/12/10/ARTIzAA2NxfXlrE7F7wl4b5G261210.shtml)
-
-+ [印度学者：中国在人工智能的倡议和发展走在世界前列](https://news.cctv.com/2026/12/10/ARTIWYcJT3CTvfAl2VJneDEW261210.shtml)
-
-+ [守护地球，中国值得一张“感谢卡”](https://news.cctv.com/2026/12/10/ARTInrD2Snf6WrjCcokR690b261210.shtml)
-
-+ [日媒曝“允许运进核武器”已被写入日本安保战略草案](https://news.cctv.com/2026/12/10/ARTIPAJoxWJIMFsC0RqUj0nC261210.shtml)
-
-+ [风浪再大，以“和”为舟就能靠岸](https://news.cctv.com/2026/12/10/ARTIQmQwuFvOOOM0SpgXKtbI261210.shtml)
-
-+ [德媒：照片比对进一步确认“北溪”案涉案人员身份](https://news.cctv.com/2026/12/10/ARTI1JTPKtSvzdraTUjIqX5M261210.shtml)
-
-+ [古巴外长：美国没资格对古巴设立目标](https://news.cctv.com/2026/12/10/ARTIfILr91HFPuawmqoJpSk1261210.shtml)
-
-+ [特朗普称美国正逐步赢得对伊朗战争 拒绝民主党撤军呼声](https://news.cctv.com/2026/12/10/ARTI3aDTu5k4kJ03MGxaQ80r261210.shtml)
-
-+ [美联邦调查局局长被曝秘访俄罗斯](https://news.cctv.com/2026/12/10/ARTIpEPI8eq4HMVDCIiYRd4n261210.shtml)
-
-+ [内塔尼亚胡传统联盟被打破 以色列议会今日表决新政府](https://news.cctv.com/2026/12/10/ARTIMOUusJXcrzXDqHqLiIFr261210.shtml)
-
-+ [哥伦比亚总统称遭遇未遂袭击 事件致一死一重伤](https://news.cctv.com/2026/12/10/ARTIN0ZjsdvTVVbta0ocffwb261210.shtml)
-
-+ [美联储主席：通胀水平依然过高 给美民众带来沉重负担](https://news.cctv.com/2026/12/10/ARTI1w75L9ZVVidao2YtH9bw261210.shtml)
-
-+ [美联储宣布加息25个基点](https://news.cctv.com/2026/12/10/ARTIWhXu4VgCpJGraAIZLvXI261210.shtml)
-
-+ [俄法院延长涉间谍案日本记者羁押期至明年3月](https://news.cctv.com/2026/12/10/ARTI2zXNSjrbrmhglAsuA7Oy261210.shtml)
-
-+ [全球瞭望丨外媒：零关税显著推动南非农产品对华出口](https://news.cctv.com/2026/12/09/ARTIepqsV3XHHA2T1jOPaq6R261209.shtml)
-
-+ [综述｜秘鲁政商界人士期待共享中国发展新机遇](https://news.cctv.com/2026/12/09/ARTIAxUujcYSjZC5JKoCmbbm261209.shtml)
-
-+ [伊朗警方称捣毁一个从事军用级武器运输与非法销售的团伙](https://news.cctv.com/2026/12/14/ARTIHvUTsPz9EgqD8AIVA5Ok261214.shtml)
-
-+ [科威特谴责伊朗无人机袭击 警告局势“危险升级”](https://news.cctv.com/2026/12/14/ARTIfsPyKufV2xxoTKHHJVFc261214.shtml)
-
-+ [伊朗称摧毁美军在科威特一处无人机通信中心](https://news.cctv.com/2026/12/14/ARTIfQG6BKTL3HSK5kpVQGPQ261214.shtml)
-
-+ [胡塞武装称沙特主导联军空袭也门一医院 致6死9伤](https://news.cctv.com/2026/12/14/ARTIRMY7u7sxkQas6Zf2k8jW261214.shtml)
-
-+ [印度西孟加拉邦一煤矿发生爆炸 2人死亡50余人被困](https://news.cctv.com/2026/12/14/ARTIRPRV6CQmTawQG33Guw62261214.shtml)
-
-+ [哈马斯：以色列新外长涉加沙言论意在“洗白”罪行](https://news.cctv.com/2026/12/14/ARTIG5iAiPJ7iiv4RnGxN6e9261214.shtml)
-
-+ [驳斥传言 伊拉克称无意退出欧佩克](https://news.cctv.com/2026/12/14/ARTI4hHdnB5r3KYesqhUCAmd261214.shtml)
-
-+ [韩国前行政安全部长李祥敏涉紧急戒严案终审获刑9年](https://news.cctv.com/2026/12/14/ARTI2BPud1cSViyQcyQCBjLV261214.shtml)
-
-+ [联合国特使呼吁苏丹冲突方尽快达成人道主义停火](https://news.cctv.com/2026/12/14/ARTI7UiFZgRQw1z5GcFZFpAA261214.shtml)
-
-+ [涨军费还要减税 高市政权“既要又要”藏不住功利算计](https://news.cctv.com/2026/12/14/ARTISKUrdzzTIxhjpWdyrFjB261214.shtml)
-
-+ [大国外交进行时丨习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩](https://news.cctv.com/2026/12/14/ARTIGYA7YAY1XgMgHwM0m1oQ261214.shtml)
-
-+ [韩国涉毒犯罪年轻化 警方发起专项打击](https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml)
-
-+ [塞尔维亚军工厂爆炸事故已致14人遇难 现场趋稳 灭火仍在持续](https://news.cctv.com/2026/12/14/ARTI46XAsS2Gj0POcrgDJjo1261214.shtml)
-
-+ [伊朗称两艘油轮在霍尔木兹海峡触雷后起火爆炸](https://news.cctv.com/2026/12/14/ARTIFr3rRThqgTBTB8JnHbzv261214.shtml)
-
-+ [胡塞武装称沙特空袭也门扎马尔省致2死37伤](https://news.cctv.com/2026/12/14/ARTIKSvo1n7GTrwlEEnJBBcd261214.shtml)
 

@@ -1,27 +1,29 @@
 ## GitHub 
-### 2026-12-14
+### 2026-12-15
+
++ [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
 + [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
-+ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
++ [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
 
-+ [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
++ [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
+
++ [openai/skills](https://github.com/openai/skills)
+
++ [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
 
 + [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
-+ [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
++ [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
 + [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
 
-+ [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
-
 + [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
-+ [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
++ [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
 
-+ [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
++ [openai/openai-cookbook](https://github.com/openai/openai-cookbook)
 
-+ [antoniaci/blackbird](https://github.com/antoniaci/blackbird)
-
-+ [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
++ [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
 
