@@ -1,5 +1,23 @@
 ## CCTV新闻 
-### 2026-12-16
+### 2026-12-17
+
++ [以军误击叙利亚南部联合国设施 造成维和人员伤亡](https://news.cctv.com/2026/12/17/ARTIsBuyDYv1IZ0Fm0QiIWYC261216.shtml)
+
++ [哥本哈根、曼彻斯特成为2029年国际奥委会全会候选举办地](https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml)
+
++ [沙特主导联军称拦截并摧毁一枚胡塞武装向利雅得发射的导弹](https://news.cctv.com/2026/12/16/ARTIhU5jjpxW52z7wlokHQF8261216.shtml)
+
++ [伊朗称一油轮在霍尔木兹海峡以东海域起火](https://news.cctv.com/2026/12/16/ARTIVw3Dwm6JUjhscIEtgb3C261216.shtml)
+
++ [欧洲人士表示习主席为中欧关系指引方向](https://news.cctv.com/2026/12/16/ARTIBEEvTHosyZzTOdkSsZSh261216.shtml)
+
++ [推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话](https://news.cctv.com/2026/12/16/ARTIFAx8S3amnZgAyojaIe7E261216.shtml)
+
++ [法国通过法案以加强抵御网络攻击能力](https://news.cctv.com/2026/12/16/ARTINUB2LRDyrrqUlB0LZ4UW261216.shtml)
+
++ [尼日利亚拉沙热疫情已致283人死亡](https://news.cctv.com/2026/12/16/ARTIXGyiI3mEYCoIIYAHlDNs261216.shtml)
+
++ [英媒：泽连斯基称如能停战愿下台且不再参选](https://news.cctv.com/2026/12/16/ARTI64wWYyazMUUWin5hy4Wc261216.shtml)
 
 + [高尔夫、马术、现代五项等面临2032年布里斯班奥运会出局风险](https://news.cctv.com/2026/12/16/ARTIcBIGUEIzHT09cUVr7VCu261216.shtml)
 
@@ -138,36 +156,4 @@
 + [俄总统助理：普京提议在新年期间实施停火](https://news.cctv.com/2026/12/12/ARTIpyePDFNpLyWwQQ6Pv23M261212.shtml)
 
 + [哥伦比亚总统：4名嫌疑人因涉嫌参与恐袭被捕](https://news.cctv.com/2026/12/12/ARTI6qUZEGKHMm8Dl2pQvJjB261212.shtml)
-
-+ [俄发射“安加拉-1.2”轻型运载火箭 搭载多颗军用卫星](https://news.cctv.com/2026/12/12/ARTIbPeXzZfnWF6ZBXzwTyjS261212.shtml)
-
-+ [巴西一渔船沉没 15人下落不明](https://news.cctv.com/2026/12/11/ARTIC7SuqU0uRnEdzNQWWsHp261211.shtml)
-
-+ [阿根廷总统座驾遭投掷不明物体](https://news.cctv.com/2026/12/11/ARTIN9EKvQIsEkf2q3aFWe7L261211.shtml)
-
-+ [也门胡塞武装称沙特空袭萨那附近 致8死12伤](https://news.cctv.com/2026/12/11/ARTIV4GdcqOYbTbbhQJ2P71W261211.shtml)
-
-+ [外交部：南京大屠杀是日本军国主义犯下的严重反人类罪行](https://news.cctv.com/2026/12/11/ARTIGIxVDCI4vR6BlAKvOVwG261211.shtml)
-
-+ [土方称美国积极回应解决F-35战机项目问题](https://news.cctv.com/2026/12/11/ARTIR4RTzM9yfNBPd19vwpbF261211.shtml)
-
-+ [公安部应邀赴柬，与柬警方共同踏勘13个电诈园区](https://news.cctv.com/2026/12/11/ARTIgUhmmSyXY2rtggYLVF1b261211.shtml)
-
-+ [以开放作答 与世界共赢](https://news.cctv.com/2026/12/11/ARTI915CryK8vkGcGNoTtbF4261211.shtml)
-
-+ [泰国总理及17名内阁成员在下议院不信任投票中过关](https://news.cctv.com/2026/12/11/ARTIw5hfE8Mf94kbLE2CKyPr261211.shtml)
-
-+ [沙特主导联军称拦截并摧毁一枚胡塞武装向利雅得发射的导弹](https://news.cctv.com/2026/12/16/ARTIhU5jjpxW52z7wlokHQF8261216.shtml)
-
-+ [伊朗称一油轮在霍尔木兹海峡以东海域起火](https://news.cctv.com/2026/12/16/ARTIVw3Dwm6JUjhscIEtgb3C261216.shtml)
-
-+ [欧洲人士表示习主席为中欧关系指引方向](https://news.cctv.com/2026/12/16/ARTIBEEvTHosyZzTOdkSsZSh261216.shtml)
-
-+ [推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话](https://news.cctv.com/2026/12/16/ARTIFAx8S3amnZgAyojaIe7E261216.shtml)
-
-+ [法国通过法案以加强抵御网络攻击能力](https://news.cctv.com/2026/12/16/ARTINUB2LRDyrrqUlB0LZ4UW261216.shtml)
-
-+ [尼日利亚拉沙热疫情已致283人死亡](https://news.cctv.com/2026/12/16/ARTIXGyiI3mEYCoIIYAHlDNs261216.shtml)
-
-+ [英媒：泽连斯基称如能停战愿下台且不再参选](https://news.cctv.com/2026/12/16/ARTI64wWYyazMUUWin5hy4Wc261216.shtml)
 

@@ -1,31 +1,21 @@
 ## GitHub 
-### 2026-12-16
-
-+ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-+ [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-+ [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-+ [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
-
-+ [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
-
-+ [obra/superpowers](https://github.com/obra/superpowers)
-
-+ [mksglu/context-mode](https://github.com/mksglu/context-mode)
-
-+ [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
-
-+ [mattpocock/skills](https://github.com/mattpocock/skills)
-
-+ [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+### 2026-12-17
 
 + [openai/plugins](https://github.com/openai/plugins)
 
++ [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+
++ [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+
 + [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
++ [mattpocock/skills](https://github.com/mattpocock/skills)
+
++ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
 + [Zaneris/passenger](https://github.com/Zaneris/passenger)
+
++ [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
 
 + [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
 
