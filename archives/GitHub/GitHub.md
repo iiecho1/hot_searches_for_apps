@@ -1,29 +1,25 @@
 ## GitHub 
-### 2026-12-15
+### 2026-12-16
+
++ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 + [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-+ [mksglu/context-mode](https://github.com/mksglu/context-mode)
-
-+ [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
++ [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 + [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
 
-+ [openai/skills](https://github.com/openai/skills)
-
-+ [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
-
 + [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
-+ [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
++ [obra/superpowers](https://github.com/obra/superpowers)
 
-+ [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
++ [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
-+ [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
++ [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
 
-+ [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
++ [mattpocock/skills](https://github.com/mattpocock/skills)
 
-+ [openai/openai-cookbook](https://github.com/openai/openai-cookbook)
++ [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
 
-+ [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
++ [openai/plugins](https://github.com/openai/plugins)
 

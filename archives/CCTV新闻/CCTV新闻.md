@@ -1,5 +1,35 @@
 ## CCTV新闻 
-### 2026-12-15
+### 2026-12-16
+
++ [高尔夫、马术、现代五项等面临2032年布里斯班奥运会出局风险](https://news.cctv.com/2026/12/16/ARTIcBIGUEIzHT09cUVr7VCu261216.shtml)
+
++ [乌克兰首都基辅遭弹道导弹袭击 7人死亡](https://news.cctv.com/2026/12/16/ARTI8hI1lCg0UkY6XiJsPmDO261216.shtml)
+
++ [巴基斯坦俾路支省发生恐怖袭击事件 致多人死亡](https://news.cctv.com/2026/12/16/ARTISkbrFU3G2ygQR6DzbXD8261216.shtml)
+
++ [也门胡塞武装称打击沙特多个目标](https://news.cctv.com/2026/12/16/ARTI1VtUOxvx9qBjhyi6FeQO261216.shtml)
+
++ [大国外交进行时丨英国接棒成为二十国集团新一任轮值主席国](https://news.cctv.com/2026/12/16/ARTIlJluhkFO9bHTaDuQJEMA261216.shtml)
+
++ [以色列新任总理埃森科特计划近期访美](https://news.cctv.com/2026/12/15/ARTIcaoDURmDVkrSwlMo1s37261215.shtml)
+
++ [哥伦比亚西南部发生爆炸袭击 至少50人受伤](https://news.cctv.com/2026/12/15/ARTIuYMcFIijB5eepuXfKvnC261215.shtml)
+
++ [旅韩双胞胎大熊猫幼崽“睿宝”和“辉宝”平安接返回国](https://news.cctv.com/2026/12/15/ARTIFetLtJ9uUX5QOl4cZPrI261215.shtml)
+
++ [古特雷斯发表告别演说 用联合国六种语言致谢](https://news.cctv.com/2026/12/15/ARTIZ2OBv9xM4YqPckkJv8tG261215.shtml)
+
++ [泰国政府将向外国游客收取旅游入境费](https://news.cctv.com/2026/12/15/ARTIe9suUlI0LUV65888cVeM261215.shtml)
+
++ [美国立法解禁超音速民航](https://news.cctv.com/2026/12/15/ARTIFoI5ZFglNWtWfVBMvjc7261215.shtml)
+
++ [俄罗斯学者：让“全球南方”成为全球经济治理的重要力量](https://news.cctv.com/2026/12/15/ARTIUA5RVcs43sdbLjeHhNA9261215.shtml)
+
++ [白俄罗斯称俄乌计划15日至16日进行大规模战俘交换](https://news.cctv.com/2026/12/15/ARTIJoQF2D5pZlJoA6yLy0z5261215.shtml)
+
++ [多名中国公民因涉嫌违法携带管制品被拘留 驻马达加斯加使馆发布提醒](https://news.cctv.com/2026/12/15/ARTIkU5HPANVh5VVLVmGCLSb261215.shtml)
+
++ [美国战略石油储备降至40多年来最低水平](https://news.cctv.com/2026/12/15/ARTIqZETIySKWPt5winSg7Oq261215.shtml)
 
 + [“铭记历史 珍爱和平”二战历史图片展在菲律宾举行](https://news.cctv.com/2026/12/15/ARTIV0llv3533YVC1G7rROax261215.shtml)
 
@@ -126,36 +156,4 @@
 + [以开放作答 与世界共赢](https://news.cctv.com/2026/12/11/ARTI915CryK8vkGcGNoTtbF4261211.shtml)
 
 + [泰国总理及17名内阁成员在下议院不信任投票中过关](https://news.cctv.com/2026/12/11/ARTIw5hfE8Mf94kbLE2CKyPr261211.shtml)
-
-+ [伊朗外长：伊朗在战争和外交两方面都做好了准备](https://news.cctv.com/2026/12/11/ARTI2QZDb2Fm0Kyk65KXAXro261211.shtml)
-
-+ [美国海军宣布组建第九舰队](https://news.cctv.com/2026/12/11/ARTIi0XP2IfUdOa6On2pthbM261211.shtml)
-
-+ [以色列新一届政府宣誓就职 埃森科特出任总理](https://news.cctv.com/2026/12/11/ARTITPWIUbTYVpqiVTIikgdq261211.shtml)
-
-+ [日遗化武销毁，不容日方一拖再拖（钟声）](https://news.cctv.com/2026/12/11/ARTIK91qphHIahuLjDng2SYy261211.shtml)
-
-+ [巴勒斯坦：期待以色列出现“真正的伙伴”](https://news.cctv.com/2026/12/11/ARTIZvJj7zsY8ReVWnbPe0Ui261211.shtml)
-
-+ [特朗普签行政令 建立打击暴力犯罪国家协议](https://news.cctv.com/2026/12/11/ARTItZLqGIPwJZfa1rOmB6Q7261211.shtml)
-
-+ [以色列新一届政府通过议会信任投票 埃森科特出任以总理](https://news.cctv.com/2026/12/11/ARTIMlqiBfMpZ7HrjzYGXNNU261211.shtml)
-
-+ [黎巴嫩总理发表电视讲话 强调维护国家安全](https://news.cctv.com/2026/12/11/ARTICYq2ht8MxESwoSUvrpXd261211.shtml)
-
-+ [特朗普称美联储利率政策导致美国股市大幅下跌](https://news.cctv.com/2026/12/11/ARTINHTtz2QfhKS6YKpNQp0W261211.shtml)
-
-+ [加拿大总理称已建立海外情报机构并开展业务](https://news.cctv.com/2026/12/11/ARTIAG0OO6ZSb82aUvAdbsQv261211.shtml)
-
-+ [沙特主导的多国联军称摧毁一处胡塞武装训练营及据点](https://news.cctv.com/2026/12/11/ARTI5XVGeyfkhNdgca1i6iqh261211.shtml)
-
-+ [欧盟第22轮对俄制裁谈判陷入僵局](https://news.cctv.com/2026/12/11/ARTIRvNn8VwwLXCVoJKAeuvh261211.shtml)
-
-+ [英国暂停向厄立特里亚公民发放访客签证](https://news.cctv.com/2026/12/11/ARTIjmjXOvG1loKKa5MFWjzQ261211.shtml)
-
-+ [埃森科特承诺扩大以军征兵规模 设立“10·7”事件国家调查委员会](https://news.cctv.com/2026/12/11/ARTIQfEvEHLKHHzGhdOIBNYB261211.shtml)
-
-+ [以色列议会召开特别全体会议 对新政府举行信任投票](https://news.cctv.com/2026/12/10/ARTIKzGE5SiMT5vcryoFMt5I261210.shtml)
-
-+ [联合国贸发会议：霍尔木兹海峡航运受阻推高粮食进口国成本](https://news.cctv.com/2026/12/10/ARTIminymtP6WmTJrOn4uU2b261210.shtml)
 
