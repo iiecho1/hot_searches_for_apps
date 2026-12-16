@@ -23,3 +23,15 @@
 
 + [openai/plugins](https://github.com/openai/plugins)
 
++ [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+
++ [Zaneris/passenger](https://github.com/Zaneris/passenger)
+
++ [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
+
++ [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
+
++ [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+
++ [gofiber/fiber](https://github.com/gofiber/fiber)
+

@@ -157,3 +157,17 @@
 
 + [泰国总理及17名内阁成员在下议院不信任投票中过关](https://news.cctv.com/2026/12/11/ARTIw5hfE8Mf94kbLE2CKyPr261211.shtml)
 
++ [沙特主导联军称拦截并摧毁一枚胡塞武装向利雅得发射的导弹](https://news.cctv.com/2026/12/16/ARTIhU5jjpxW52z7wlokHQF8261216.shtml)
+
++ [伊朗称一油轮在霍尔木兹海峡以东海域起火](https://news.cctv.com/2026/12/16/ARTIVw3Dwm6JUjhscIEtgb3C261216.shtml)
+
++ [欧洲人士表示习主席为中欧关系指引方向](https://news.cctv.com/2026/12/16/ARTIBEEvTHosyZzTOdkSsZSh261216.shtml)
+
++ [推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话](https://news.cctv.com/2026/12/16/ARTIFAx8S3amnZgAyojaIe7E261216.shtml)
+
++ [法国通过法案以加强抵御网络攻击能力](https://news.cctv.com/2026/12/16/ARTINUB2LRDyrrqUlB0LZ4UW261216.shtml)
+
++ [尼日利亚拉沙热疫情已致283人死亡](https://news.cctv.com/2026/12/16/ARTIXGyiI3mEYCoIIYAHlDNs261216.shtml)
+
++ [英媒：泽连斯基称如能停战愿下台且不再参选](https://news.cctv.com/2026/12/16/ARTI64wWYyazMUUWin5hy4Wc261216.shtml)
+

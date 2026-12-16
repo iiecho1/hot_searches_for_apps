@@ -101,3 +101,37 @@
 
 + [Kibana 仪表盘搭建](https://blog.csdn.net/qq_37633855/article/details/172482965)
 
++ [Hive - Hive 与 HBase 的集成：数据读写实操](https://blog.csdn.net/qq_41187124/article/details/157659944)
+
++ [C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型](https://blog.csdn.net/Face_FeaR/article/details/172559404)
+
++ [从单机干到集群：一次集中式数据库落地的完整实操，顺带聊聊集中式与分布式之间那条线](https://blog.csdn.net/qq_32682301/article/details/172449363)
+
++ [GPT-6.3 Astra 额度很快见底？Codex 负责人建议 low 或 medium，附推理强度对照表和可抄配置｜AI开发者日报 第41期](https://blog.csdn.net/2501_91976946/article/details/172377656)
+
++ [C++ 高性能内存池(四):三种「释放内存」的写法与联调实战：传大小、不传大小、定长池，到底该选哪种？](https://blog.csdn.net/2601_94861874/article/details/172377646)
+
++ [GPT-6.3 Astra:从音视频理解到代码驱动的视觉生成](https://blog.csdn.net/qq_35812205/article/details/172508492)
+
++ [Python量子力学可视化教程导读2026](https://blog.csdn.net/kkiron/article/details/172411559)
+
++ [【粉丝福利社】10本实战AI图书，从商业落地到技术开发全覆盖](https://blog.csdn.net/aa2528877987/article/details/172443764)
+
++ [2026 最新 GPT-6.3 Astra 上手实测与多端接入指南：Python SDK、Cherry Studio、Cursor 配置及参数调优](https://blog.csdn.net/hliangsheng/article/details/172420826)
+
++ [Vue3 + Univer：在网页中打造 Excel 级电子表格](https://blog.csdn.net/mss359681091/article/details/172561262)
+
++ [# 前后端每次改代码都得手工打包？Jenkins串起Vue与Maven自动构建流程 ## 前言 维护前后端分离项目的开发者，最熟悉的重复工作莫过于改完代码后打包前端、传静态文件，再重新打包后端 J](https://blog.csdn.net/qq_51601665/article/details/172432137)
+
++ [实测对比：Go 无界协程、信号量与固定 Worker 池在 4 类负载下的内存拐点](https://blog.csdn.net/2501_92769340/article/details/172380278)
+
++ [前端权限系统设计：按钮级鉴权+动态路由，一次配置全局生效](https://blog.csdn.net/AIRoses/article/details/172411479)
+
++ [DMM6500 万用表 + LabVIEW 扫描怎么做？](https://blog.csdn.net/bjcyck/article/details/166949741)
+
++ [DeepSeek Harness（DSH 0.3.0-rc.1）接入 GPT-6.3 Astra，附 YAML 配置和 404 排查](https://blog.csdn.net/zxysm/article/details/172433308)
+
++ [GPT-6.3 Astra 深度解析与接入指南：原生音视频理解与24小时自主执行落地](https://blog.csdn.net/2609_96793082/article/details/172418660)
+
++ [编码 Agent 的胜负手：Sakana Code 把 harness 也开源了](https://blog.csdn.net/2401_88139521/article/details/172506383)
+
