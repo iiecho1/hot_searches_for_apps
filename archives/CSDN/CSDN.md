@@ -101,3 +101,17 @@
 
 + [盟接之桥谈线束数字化-客户分级管理与价值挖掘——把好客户找出来、留下来](https://blog.csdn.net/mjarqa/article/details/172538791)
 
++ [Linux系统篇（三）：文件操作与文本处理命令汇总（man/cp/mv/echo/cat/less/head/tail/管道/date/cal）](https://blog.csdn.net/2603_95728536/article/details/172556659)
+
++ [MongoDB 数据同步换到金仓异构 CDC：一条链路搭起来要动哪些配置](https://blog.csdn.net/COLLINSXU/article/details/172538272)
+
++ [从服务发现到 RPC：网关子服务的具体实现方法](https://blog.csdn.net/hanwangyyds/article/details/172505577)
+
++ [AI 智能体记忆设计：哪些由智能体决定，哪些由你控制](https://blog.csdn.net/UbuntuTouch/article/details/172610739)
+
++ [〖AI编程工程化〗Vibe Coding 为什么越改越乱？用 SDD 串起需求拆解、代码实现、自动验收与回滚](https://blog.csdn.net/2403_86779341/article/details/172507278)
+
++ [【码动四季·冬】API 设计全年心得：REST、gRPC 与 GraphQL 的取舍](https://blog.csdn.net/u014727709/article/details/172262940)
+
++ [思维电脑桌面操作系统](https://blog.csdn.net/2602_96771609/article/details/172571364)
+

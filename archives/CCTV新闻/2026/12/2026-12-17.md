@@ -157,3 +157,11 @@
 
 + [哥伦比亚总统：4名嫌疑人因涉嫌参与恐袭被捕](https://news.cctv.com/2026/12/12/ARTI6qUZEGKHMm8Dl2pQvJjB261212.shtml)
 
++ [以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责](https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml)
+
++ [泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点](https://news.cctv.com/2026/12/17/ARTIsfIjRzPBmVPyON5xeZ8J261217.shtml)
+
++ [意大利通过新规 禁止15岁以下未成年人独立开设社媒账号](https://news.cctv.com/2026/12/17/ARTIambjedfk1IAsYc8s7a8M261217.shtml)
+
++ [即将卸任 古特雷斯肯定中国对多边主义和联合国的支持](https://news.cctv.com/2026/12/17/ARTI5chsIeykdvGBBUopu651261217.shtml)
+

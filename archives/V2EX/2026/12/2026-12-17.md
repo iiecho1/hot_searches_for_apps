@@ -21,3 +21,15 @@
 
 + [花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题](https://www.v2ex.com/t/1265152)
 
++ [Skydive 成功操作微信](https://www.v2ex.com/t/1265069)
+
++ [国内想付费 ChatGPT 怎么如此困难](https://www.v2ex.com/t/1265164)
+
++ [UnimeType: AI 免切换输入法， 彻底解决中英切换问题](https://www.v2ex.com/t/1265068)
+
++ [有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。](https://www.v2ex.com/t/1265085)
+
++ [农村自建房买沙发到哪买](https://www.v2ex.com/t/1265070)
+
++ [我发现我自己看不起工人和外卖员，或者说害怕成为他们。](https://www.v2ex.com/t/1265284)
+
