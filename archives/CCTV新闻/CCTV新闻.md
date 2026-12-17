@@ -1,5 +1,27 @@
 ## CCTV新闻 
-### 2026-12-17
+### 2026-12-18
+
++ [日本有识之士批评：高市政府试图将日本引向错误发展方向](https://news.cctv.com/2026/12/18/ARTIul0Ez6tV30zpHbNmCilw261218.shtml)
+
++ [阿根廷经济连续两季度萎缩](https://news.cctv.com/2026/12/17/ARTIfaMFDyIv5cvYH2kcmlWb261217.shtml)
+
++ [马术、高尔夫、现代五项等或被移出奥运会](https://news.cctv.com/2026/12/17/ARTI5jK2hBQWUpQFVl4NoaGU261217.shtml)
+
++ [印度东部矿难遇难人数升至33人](https://news.cctv.com/2026/12/17/ARTI6eA9xbwPQ7BBa2WWs5pf261217.shtml)
+
++ [菲律宾副总统莎拉·杜特尔特弹劾案今日裁决](https://news.cctv.com/2026/12/17/ARTIK1HJjr4XPInwLhg6bI3r261217.shtml)
+
++ [欧盟：明年1月再议对乌克兰额外援助问题](https://news.cctv.com/2026/12/17/ARTI9MWs233clzqX9lTbGVHl261217.shtml)
+
++ [以色列新政府首次批准在约旦河西岸扩建犹太人定居点](https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml)
+
++ [以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责](https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml)
+
++ [泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点](https://news.cctv.com/2026/12/17/ARTIsfIjRzPBmVPyON5xeZ8J261217.shtml)
+
++ [意大利通过新规 禁止15岁以下未成年人独立开设社媒账号](https://news.cctv.com/2026/12/17/ARTIambjedfk1IAsYc8s7a8M261217.shtml)
+
++ [即将卸任 古特雷斯肯定中国对多边主义和联合国的支持](https://news.cctv.com/2026/12/17/ARTI5chsIeykdvGBBUopu651261217.shtml)
 
 + [以军误击叙利亚南部联合国设施 造成维和人员伤亡](https://news.cctv.com/2026/12/17/ARTIsBuyDYv1IZ0Fm0QiIWYC261216.shtml)
 
@@ -134,46 +156,4 @@
 + [我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险](https://news.cctv.com/2026/12/13/ARTIMGxt5wRlfQb7kTNBGoTd261213.shtml)
 
 + [14名中国公民受塞尔维亚军工厂爆炸波及留院治疗](https://news.cctv.com/2026/12/12/ARTIunYr9QjyR3I2ucLwHpHy261212.shtml)
-
-+ [美军“乔治·华盛顿”号航母据称停靠日本横须贺基地](https://news.cctv.com/2026/12/12/ARTIh1OzpO1KiESZcic1QCqf261212.shtml)
-
-+ [日本大幅增加未来5年防卫预算](https://news.cctv.com/2026/12/12/ARTIQfwZg3BBYhjBeIpnbpud261212.shtml)
-
-+ [捷克内务部遭网络攻击 多个政务系统预防性下线](https://news.cctv.com/2026/12/12/ARTI1xkEImxDay6xoLq22NCX261212.shtml)
-
-+ [欧洲头条丨欧洲打造“军事申根”？一纸协议背后的三道考题](https://news.cctv.com/2026/12/12/ARTI0yZ6H4DqauRGmD1nNagw261212.shtml)
-
-+ [深观察 | 内塔尼亚胡“退场”之后能否卷土重来？](https://news.cctv.com/2026/12/12/ARTI0Z6EifW8yyBKMf1qGUKT261212.shtml)
-
-+ [美国参议院通过短期拨款法案以避免政府停摆](https://news.cctv.com/2026/12/12/ARTINIRWmDzh6ZxEiIL2zFKP261212.shtml)
-
-+ [中国古代青铜器展亮相意大利那不勒斯](https://photo.cctv.com/2026/12/12/PHOAmCjLYCZeOHv6dqnt7ZLx261212.shtml)
-
-+ [强行通过国家预算案 法国政府再次面临不信任动议](https://news.cctv.com/2026/12/12/ARTIWOJ0eCQlDhqFSv69zTlo261212.shtml)
-
-+ [爱尔兰瑞安航空部分数据泄露 涉及约50万名乘客](https://news.cctv.com/2026/12/12/ARTIc43mSEwTjsXbw3q9MmdR261212.shtml)
-
-+ [俄总统助理：普京提议在新年期间实施停火](https://news.cctv.com/2026/12/12/ARTIpyePDFNpLyWwQQ6Pv23M261212.shtml)
-
-+ [哥伦比亚总统：4名嫌疑人因涉嫌参与恐袭被捕](https://news.cctv.com/2026/12/12/ARTI6qUZEGKHMm8Dl2pQvJjB261212.shtml)
-
-+ [以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责](https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml)
-
-+ [泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点](https://news.cctv.com/2026/12/17/ARTIsfIjRzPBmVPyON5xeZ8J261217.shtml)
-
-+ [意大利通过新规 禁止15岁以下未成年人独立开设社媒账号](https://news.cctv.com/2026/12/17/ARTIambjedfk1IAsYc8s7a8M261217.shtml)
-
-+ [即将卸任 古特雷斯肯定中国对多边主义和联合国的支持](https://news.cctv.com/2026/12/17/ARTI5chsIeykdvGBBUopu651261217.shtml)
-
-+ [阿根廷经济连续两季度萎缩](https://news.cctv.com/2026/12/17/ARTIfaMFDyIv5cvYH2kcmlWb261217.shtml)
-
-+ [马术、高尔夫、现代五项等或被移出奥运会](https://news.cctv.com/2026/12/17/ARTI5jK2hBQWUpQFVl4NoaGU261217.shtml)
-
-+ [印度东部矿难遇难人数升至33人](https://news.cctv.com/2026/12/17/ARTI6eA9xbwPQ7BBa2WWs5pf261217.shtml)
-
-+ [菲律宾副总统莎拉·杜特尔特弹劾案今日裁决](https://news.cctv.com/2026/12/17/ARTIK1HJjr4XPInwLhg6bI3r261217.shtml)
-
-+ [欧盟：明年1月再议对乌克兰额外援助问题](https://news.cctv.com/2026/12/17/ARTI9MWs233clzqX9lTbGVHl261217.shtml)
-
-+ [以色列新政府首次批准在约旦河西岸扩建犹太人定居点](https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml)
 
