@@ -115,3 +115,37 @@
 
 + [思维电脑桌面操作系统](https://blog.csdn.net/2602_96771609/article/details/172571364)
 
++ [Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等](https://blog.csdn.net/zhouzhongyan/article/details/172435623)
+
++ [手机接蓝牙键盘鼠标远程办公，哪款远程控制软件好用？2027实测](https://blog.csdn.net/beautifulmemory/article/details/172439699)
+
++ [Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离](https://blog.csdn.net/2401_86112610/article/details/172609720)
+
++ [群晖NAS自建JmalCloud：Docker私有网盘、文件分享与内置博客发布](https://blog.csdn.net/EterNity_TiMe_/article/details/172559568)
+
++ [Spring Batch 进阶：Skip/Retry、分区与大规模数据处理](https://blog.csdn.net/vipxieliang/article/details/172475997)
+
++ [把 MOSS-Live 接进我的 Tiger AI Platform 视觉平台后，我再也不想用「对讲机式」语音 AI 了](https://blog.csdn.net/weixin_43025151/article/details/172474721)
+
++ [AI 电商作图怎么落地？自己研究的馒头AI：从商品素材到主图、详情页的一次工作流拆解](https://blog.csdn.net/weixin_44976692/article/details/172497736)
+
++ [【性能测试】概念篇](https://blog.csdn.net/2401_89899187/article/details/172575515)
+
++ [PaddleOCR-VL本地识图实战：印刷体、手写笔记与数学公式输出](https://blog.csdn.net/weixin_74888502/article/details/172618518)
+
++ [DeepSeek-V4.1-Flash-1214 评测与原理全解：CED 架构、890 字节 KV 缓存与后训练 Agent 跃迁](https://blog.csdn.net/nmdbbzcl/article/details/172568410)
+
++ [两个容器同时报错怎么判断先后？Dozzle把Docker日志放进同一页面进行比较](https://blog.csdn.net/LT15171009269/article/details/172444457)
+
++ [读懂 Hive 执行计划：EXPLAIN 关键字、AST 到 MapReduce 任务的逐层拆解](https://blog.csdn.net/2301_78967866/article/details/172487246)
+
++ [Vue 3 + Flowable 低代码表单设计：流程变量、独立数据表与版本管理](https://blog.csdn.net/ruoyioffice/article/details/172435479)
+
++ [在鸿蒙 PC 上用 Xarchiver 读 ZIP，先分清文件和目录](https://blog.csdn.net/knighthood2001/article/details/172619558)
+
++ [先删缓存还是先更新数据库：Redis 与 MySQL 不一致的 3 种时序复现](https://blog.csdn.net/weixin_71309014/article/details/172613376)
+
++ [把 TiXL 节点编辑器搬上鸿蒙 PC，选中时间节点时保持预览播放](https://blog.csdn.net/m0_52040370/article/details/172620279)
+
++ [前置理论篇：Flume 与 Kafka 集成，理解 Flume 的 Agent 数据流模型、组件：Kafka Sink（把数据写入 Kafka）、Kafka Source（从 Kafka 读取数据）](https://blog.csdn.net/Irene1991/article/details/172557959)
+

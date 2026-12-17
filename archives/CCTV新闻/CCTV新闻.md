@@ -165,3 +165,15 @@
 
 + [即将卸任 古特雷斯肯定中国对多边主义和联合国的支持](https://news.cctv.com/2026/12/17/ARTI5chsIeykdvGBBUopu651261217.shtml)
 
++ [阿根廷经济连续两季度萎缩](https://news.cctv.com/2026/12/17/ARTIfaMFDyIv5cvYH2kcmlWb261217.shtml)
+
++ [马术、高尔夫、现代五项等或被移出奥运会](https://news.cctv.com/2026/12/17/ARTI5jK2hBQWUpQFVl4NoaGU261217.shtml)
+
++ [印度东部矿难遇难人数升至33人](https://news.cctv.com/2026/12/17/ARTI6eA9xbwPQ7BBa2WWs5pf261217.shtml)
+
++ [菲律宾副总统莎拉·杜特尔特弹劾案今日裁决](https://news.cctv.com/2026/12/17/ARTIK1HJjr4XPInwLhg6bI3r261217.shtml)
+
++ [欧盟：明年1月再议对乌克兰额外援助问题](https://news.cctv.com/2026/12/17/ARTI9MWs233clzqX9lTbGVHl261217.shtml)
+
++ [以色列新政府首次批准在约旦河西岸扩建犹太人定居点](https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml)
+
