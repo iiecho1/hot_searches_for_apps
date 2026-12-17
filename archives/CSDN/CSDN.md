@@ -149,3 +149,25 @@
 
 + [前置理论篇：Flume 与 Kafka 集成，理解 Flume 的 Agent 数据流模型、组件：Kafka Sink（把数据写入 Kafka）、Kafka Source（从 Kafka 读取数据）](https://blog.csdn.net/Irene1991/article/details/172557959)
 
++ [2027年远程跑AI Agent不用开桌面：ToDesk终端多会话+AI CLI+端口映射](https://blog.csdn.net/2302_79376097/article/details/172624475)
+
++ [AI Agent 的 10 种架构模式：从哲学思想到马尔可夫决策过程](https://blog.csdn.net/philosophyatmath/article/details/172473977)
+
++ [Agent 落地制造业排程：多约束智能排产与动态重调度实战](https://blog.csdn.net/sinat_41617212/article/details/172625020)
+
++ [AI Agent操控Blender建模：MCP配置避坑与3D场景实战](https://blog.csdn.net/qq_46987323/article/details/172570582)
+
++ [别再一台台找设备了：ToDesk屏幕墙+安卓被控，多设备管理实测](https://blog.csdn.net/weixin_50171134/article/details/172561809)
+
++ [C++项目 从0实现基于LLM的微服务智能数据处理平台（四）：业务分析——从产品需求到后端业务接口](https://blog.csdn.net/Face_FeaR/article/details/172491599)
+
++ [Spring Boot 2与Vue 3联调实战：Vite Proxy、跨域请求与HTTPS演示](https://blog.csdn.net/2602_94956987/article/details/172631072)
+
++ [普通远程桌面连不上电视盒子？试试用玩客云One-KVM实现直接采集画面和控制](https://blog.csdn.net/2402_86350387/article/details/172622503)
+
++ [单体拆微服务实录：第一天全线报错，三个月后我们沉淀了这套拆分方法论](https://blog.csdn.net/AIRoses/article/details/172412227)
+
++ [GPT-6.3 Astra 技术解读：原生音视频理解、持续模式，以及它仍未解决的问题](https://blog.csdn.net/lsaaa2/article/details/172499062)
+
++ [K8s 高可用部署经验](https://blog.csdn.net/weixin_53695360/article/details/172624438)
+

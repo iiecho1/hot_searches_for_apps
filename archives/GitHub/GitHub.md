@@ -25,3 +25,9 @@
 
 + [gofiber/fiber](https://github.com/gofiber/fiber)
 
++ [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+
++ [commaai/openpilot](https://github.com/commaai/openpilot)
+
++ [obra/superpowers](https://github.com/obra/superpowers)
+

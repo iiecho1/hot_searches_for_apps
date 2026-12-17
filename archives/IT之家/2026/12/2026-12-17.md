@@ -49,3 +49,11 @@
 
 + [AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型](https://m.ithome.com/html/1042676.htm)
 
++ [139 元：小米推出米家强光手电筒，12 月 23 日开启众筹](https://m.ithome.com/html/1042958.htm)
+
++ [荣耀 Power3 手机高清外观图曝光：有望搭载 14000mAh 电池，1 月 14 日开启预约](https://m.ithome.com/html/1043081.htm)
+
++ [鸿蒙也有安卓模拟器：Ohdroid 登陆华为应用市场，microG 和 Magisk 开箱即用](https://m.ithome.com/html/1043156.htm)
+
++ [移动端全覆盖：QQ 音乐简洁版登陆华为鸿蒙 HarmonyOS 系统，绿钻权益互通](https://m.ithome.com/html/1043066.htm)
+
