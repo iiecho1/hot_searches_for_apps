@@ -1,5 +1,45 @@
 ## CCTV新闻 
-### 2026-12-18
+### 2026-12-19
+
++ [新“安保三文件”出炉 日本扩军备武威胁世界](https://news.cctv.com/2026/12/18/ARTIFllhhnI1LrWLkZvDpp3d261218.shtml)
+
++ [千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震](https://news.cctv.com/2026/12/18/ARTIuoNR9tZUb8OFjzPw4VgT261218.shtml)
+
++ [韩国国防部及外交部抗议日方对独岛主权主张](https://news.cctv.com/2026/12/18/ARTI8v6jtCXvXCxQ9MbdpB49261218.shtml)
+
++ [法国与丹麦签署意向书 拟在丹设立导弹组装和维修生产线](https://news.cctv.com/2026/12/18/ARTIj7mMaiRxVjtfAIRLetxV261218.shtml)
+
++ [克里米亚大桥恢复铁路通行](https://news.cctv.com/2026/12/18/ARTIIEJA4FycDbT2bghhyVCU261218.shtml)
+
++ [意大利兰佩杜萨岛附近一艘移民船触礁 已致14人死亡](https://news.cctv.com/2026/12/18/ARTI3rHDCDyWQfr1wJLlydS9261218.shtml)
+
++ [伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡](https://news.cctv.com/2026/12/18/ARTI1OJmFO1piXOjNzPDtpI5261218.shtml)
+
++ [菲前副总统莎拉：无计划参加2028年总统选举](https://news.cctv.com/2026/12/18/ARTIlWwB269YmIMtNzG2v4u6261218.shtml)
+
++ [日本通过新版“安保三文件”](https://news.cctv.com/2026/12/18/ARTISXwNpHksniq1meUFp7o3261218.shtml)
+
++ [韩国6名考生高考作弊被禁考10年](https://news.cctv.com/2026/12/18/ARTIbHtQrjjtWdSBYZw3fdz3261218.shtml)
+
++ [马杜罗再次主张享有司法豁免权 要求美方撤销起诉](https://news.cctv.com/2026/12/18/ARTIjB9USmeYtMtG8TuAlq2F261218.shtml)
+
++ [中方谴责以军炮击致联合国维和人员死亡](https://news.cctv.com/2026/12/18/ARTIjhOE7bmoj6l5TtzcbOHB261218.shtml)
+
++ [日本央行将政策利率上调至1.5%左右](https://news.cctv.com/2026/12/18/ARTIlBb30xv0br4VaOSMkiIs261218.shtml)
+
++ [中方呼吁巴勒斯坦问题政治解决尽快取得实质进展](https://news.cctv.com/2026/12/18/ARTIdRuf6CXRWhkTQIeFXHYn261218.shtml)
+
++ [欧盟与乌克兰签署协定加强国防工业合作](https://news.cctv.com/2026/12/18/ARTI6bcGq08jHWtrmRJBqfp6261218.shtml)
+
++ [北美观察｜美国防授权法案接连受阻 国会传统合作机制遭遇挑战](https://news.cctv.com/2026/12/18/ARTIa37hTgqIN4L6xfZWPBir261218.shtml)
+
++ [俄外交部：日本再军事化政策无助于俄日关系正常化](https://news.cctv.com/2026/12/18/ARTI1xP8IT1cPBbaqGnNVM0V261218.shtml)
+
++ [美国会推翻特朗普对“爱泼斯坦文件”法案的否决](https://news.cctv.com/2026/12/18/ARTIaKc8cDJOearZp36Fudda261218.shtml)
+
++ [以军调查称炮弹初速设置过高致联合国部队设施遭炮击](https://news.cctv.com/2026/12/18/ARTI8LWpG2RynGM9H9JJmqXd261218.shtml)
+
++ [卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”](https://news.cctv.com/2026/12/18/ARTIEcqn0BlJUped4jQF4M4O261218.shtml)
 
 + [日本有识之士批评：高市政府试图将日本引向错误发展方向](https://news.cctv.com/2026/12/18/ARTIul0Ez6tV30zpHbNmCilw261218.shtml)
 
@@ -118,72 +158,4 @@
 + [驳斥传言 伊拉克称无意退出欧佩克](https://news.cctv.com/2026/12/14/ARTI4hHdnB5r3KYesqhUCAmd261214.shtml)
 
 + [韩国前行政安全部长李祥敏涉紧急戒严案终审获刑9年](https://news.cctv.com/2026/12/14/ARTI2BPud1cSViyQcyQCBjLV261214.shtml)
-
-+ [联合国特使呼吁苏丹冲突方尽快达成人道主义停火](https://news.cctv.com/2026/12/14/ARTI7UiFZgRQw1z5GcFZFpAA261214.shtml)
-
-+ [涨军费还要减税 高市政权“既要又要”藏不住功利算计](https://news.cctv.com/2026/12/14/ARTISKUrdzzTIxhjpWdyrFjB261214.shtml)
-
-+ [大国外交进行时丨习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩](https://news.cctv.com/2026/12/14/ARTIGYA7YAY1XgMgHwM0m1oQ261214.shtml)
-
-+ [韩国涉毒犯罪年轻化 警方发起专项打击](https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml)
-
-+ [塞尔维亚军工厂爆炸事故已致14人遇难 现场趋稳 灭火仍在持续](https://news.cctv.com/2026/12/14/ARTI46XAsS2Gj0POcrgDJjo1261214.shtml)
-
-+ [伊朗称两艘油轮在霍尔木兹海峡触雷后起火爆炸](https://news.cctv.com/2026/12/14/ARTIFr3rRThqgTBTB8JnHbzv261214.shtml)
-
-+ [胡塞武装称沙特空袭也门扎马尔省致2死37伤](https://news.cctv.com/2026/12/14/ARTIKSvo1n7GTrwlEEnJBBcd261214.shtml)
-
-+ [菲律宾发生运钞车劫案](https://news.cctv.com/2026/12/13/ARTI73eQyDzUcnVhZ247pbEQ261213.shtml)
-
-+ [【让历史说话】那就是一场大屠杀，不容置疑！](https://news.cctv.com/2026/12/13/ARTIjgCsPwHm4MWzCJm0uRTt261213.shtml)
-
-+ [国际人士瞩目中央经济工作会议为世界发展注入稳定性](https://news.cctv.com/2026/12/13/ARTIqtHFYozwllV0meIpm1T7261213.shtml)
-
-+ [“由一代代美中青年接力守护的民间友谊”](https://news.cctv.com/2026/12/13/ARTIJmpvxA2nlU9tNczH4sQo261213.shtml)
-
-+ [抹不掉的侵略历史罪状，藏不住的再军事化野心](https://news.cctv.com/2026/12/13/ARTIbviiZrs1PzMVTkTGRJoR261213.shtml)
-
-+ [深观察 | 生效前夕生变数 美沙核协议面临搁浅](https://news.cctv.com/2026/12/13/ARTIh1MGNKRNmEKQZdLyRh2f261213.shtml)
-
-+ [俄罗斯副外长：欧洲若不改变 俄欧关系无法回到过去](https://news.cctv.com/2026/12/13/ARTI5RjXkjOKbxhm6GvYED2v261213.shtml)
-
-+ [也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡](https://news.cctv.com/2026/12/13/ARTICr9I5O1Ss584AjUVJRXf261213.shtml)
-
-+ [伊朗称一架美军MQ-9无人机在布什尔以南被击落](https://news.cctv.com/2026/12/13/ARTI5Nh6HBvrOGS0nG58qBct261213.shtml)
-
-+ [特朗普签署短期拨款法案 避免美国政府停摆](https://news.cctv.com/2026/12/13/ARTIcYBrpMh1HlJ6efU8ceiC261213.shtml)
-
-+ [我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险](https://news.cctv.com/2026/12/13/ARTIMGxt5wRlfQb7kTNBGoTd261213.shtml)
-
-+ [14名中国公民受塞尔维亚军工厂爆炸波及留院治疗](https://news.cctv.com/2026/12/12/ARTIunYr9QjyR3I2ucLwHpHy261212.shtml)
-
-+ [俄外交部：日本再军事化政策无助于俄日关系正常化](https://news.cctv.com/2026/12/18/ARTI1xP8IT1cPBbaqGnNVM0V261218.shtml)
-
-+ [美国会推翻特朗普对“爱泼斯坦文件”法案的否决](https://news.cctv.com/2026/12/18/ARTIaKc8cDJOearZp36Fudda261218.shtml)
-
-+ [以军调查称炮弹初速设置过高致联合国部队设施遭炮击](https://news.cctv.com/2026/12/18/ARTI8LWpG2RynGM9H9JJmqXd261218.shtml)
-
-+ [卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”](https://news.cctv.com/2026/12/18/ARTIEcqn0BlJUped4jQF4M4O261218.shtml)
-
-+ [韩国6名考生高考作弊被禁考10年](https://news.cctv.com/2026/12/18/ARTIbHtQrjjtWdSBYZw3fdz3261218.shtml)
-
-+ [马杜罗再次主张享有司法豁免权 要求美方撤销起诉](https://news.cctv.com/2026/12/18/ARTIjB9USmeYtMtG8TuAlq2F261218.shtml)
-
-+ [中方谴责以军炮击致联合国维和人员死亡](https://news.cctv.com/2026/12/18/ARTIjhOE7bmoj6l5TtzcbOHB261218.shtml)
-
-+ [日本央行将政策利率上调至1.5%左右](https://news.cctv.com/2026/12/18/ARTIlBb30xv0br4VaOSMkiIs261218.shtml)
-
-+ [中方呼吁巴勒斯坦问题政治解决尽快取得实质进展](https://news.cctv.com/2026/12/18/ARTIdRuf6CXRWhkTQIeFXHYn261218.shtml)
-
-+ [欧盟与乌克兰签署协定加强国防工业合作](https://news.cctv.com/2026/12/18/ARTI6bcGq08jHWtrmRJBqfp6261218.shtml)
-
-+ [北美观察｜美国防授权法案接连受阻 国会传统合作机制遭遇挑战](https://news.cctv.com/2026/12/18/ARTIa37hTgqIN4L6xfZWPBir261218.shtml)
-
-+ [意大利兰佩杜萨岛附近一艘移民船触礁 已致14人死亡](https://news.cctv.com/2026/12/18/ARTI3rHDCDyWQfr1wJLlydS9261218.shtml)
-
-+ [伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡](https://news.cctv.com/2026/12/18/ARTI1OJmFO1piXOjNzPDtpI5261218.shtml)
-
-+ [菲前副总统莎拉：无计划参加2028年总统选举](https://news.cctv.com/2026/12/18/ARTIlWwB269YmIMtNzG2v4u6261218.shtml)
-
-+ [日本通过新版“安保三文件”](https://news.cctv.com/2026/12/18/ARTISXwNpHksniq1meUFp7o3261218.shtml)
 
