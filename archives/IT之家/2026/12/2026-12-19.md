@@ -35,3 +35,27 @@
 
 + [黄仁勋绯闻女主“休假”后，英伟达提拔新副总接手](https://m.ithome.com/html/1043310.htm)
 
++ [苹果 iPhone Air 2 机模曝光：机身更厚、后置双摄](https://m.ithome.com/html/1043836.htm)
+
++ [时隔五年 HUAWEI 标回归：中国电信天翼终端麦芒 50 开售，麒麟 8020 加 8800mAh 电池，2599 元起](https://m.ithome.com/html/1043937.htm)
+
++ [上海市体育局通报 ChinaGT 上海站撞车起火事故：造成较大不良社会影响，承办方被罚 50 万元](https://m.ithome.com/html/1044163.htm)
+
++ [曝 2027 年 TOP6 全员上阔直板，有望带来双层 OLED、原生背屏、万级大电池等](https://m.ithome.com/html/1043974.htm)
+
++ [三个女儿之后扎克伯格迎来首个儿子，马斯克评论“可爱”](https://m.ithome.com/html/1043843.htm)
+
++ [特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快](https://m.ithome.com/html/1044070.htm)
+
++ [华为“阔家族”出货量曝光：Pura X View 阔直板上市百天破 200 万台，大小阔折叠累计约 360 万台](https://m.ithome.com/html/1044046.htm)
+
++ [终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮](https://m.ithome.com/html/1043833.htm)
+
++ [消息称追觅苏州总部“大片工位空置”：工厂少量产线维持运转、核心供应商称“货款一直拖”](https://m.ithome.com/html/1044001.htm)
+
++ [微软 Win11 原生应用团队成立不到 9 个月，灵魂人物宣布离职](https://m.ithome.com/html/1043811.htm)
+
++ [新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起](https://m.ithome.com/html/1044309.htm)
+
++ [比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书](https://m.ithome.com/html/1043939.htm)
+

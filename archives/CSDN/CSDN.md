@@ -101,3 +101,33 @@
 
 + [FDE 的瑞士军刀：AxisVela 如何支撑从架构调研到受治理 Agent 交付](https://blog.csdn.net/jiagoushipro/article/details/172634407)
 
++ [1280×800 的坑：DBeaver 鸿蒙 PC 版的窗口、编辑器与桌面交互](https://blog.csdn.net/ldsweet/article/details/172633485)
+
++ [鸿蒙 PC 上的 Flowblade：把 MLT 7.42 与 FFmpeg 6 编到 aarch64-ohos 的八个模块与六枚补丁](https://blog.csdn.net/ghi0001/article/details/172633551)
+
++ [AI Agent 远程开发实战：SSH 断线任务不丢，用 tmux + 端口转发跑通 CLI 与网页调试](https://blog.csdn.net/2403_86779341/article/details/172696969)
+
++ [鸿蒙 PC 上的 Flowblade：用 ArkUI 重写界面，三道判断题与一条跑通的主线](https://blog.csdn.net/2601_96464376/article/details/172633528)
+
++ [鸿蒙 PC 上的 Flowblade：36 个 NAPI 方法与两种载荷，ArkUI 与 MLT 内核的边界](https://blog.csdn.net/2601_96464677/article/details/172633537)
+
++ [什么时候不该用 Operator 接管有状态中间件？StatefulSet 故障切换与 PVC 清理的 5 条判断清单](https://blog.csdn.net/2501_92769340/article/details/172634887)
+
++ [【2026年SCI智能优化算法】一种高维优化和稳健VLSI设计的Karma-Dharma 因果-正法优化器（KDO）MATLAB实现包括CEC2017 CEC2022测试](https://blog.csdn.net/Matlab_dashi/article/details/172714453)
+
++ [PDF转Word免费工具PDFgear——电脑手机Word转PDF互转教程](https://blog.csdn.net/m1565855752/article/details/172696413)
+
++ [GPT‑6.3 Astra 视频制作能力实践教程指南与第三方平台 API 国产直接接入教程](https://blog.csdn.net/Copy2AI/article/details/172680439)
+
++ [【机器人】基于二次曲面参数化和 Gram 矩阵的多智能体目标定位可观测性研究附matlab代码](https://blog.csdn.net/m0_60703264/article/details/172714539)
+
++ [Flutter 在鸿蒙 PC 上识别设备型号和桌面类型：device_profile 适配](https://blog.csdn.net/2501_93814044/article/details/172695542)
+
++ [Tauri 2 + Rust 桌面应用：时序任务笔记 实战：本地优先任务系统的架构设计与任务视图组件化](https://blog.csdn.net/TimingTaskNote/article/details/172697223)
+
++ [Linux系统篇（三）：文件操作与文本处理命令汇总（man/cp/mv/echo/cat/less/head/tail/管道/date/cal）](https://blog.csdn.net/2603_95728536/article/details/172556659)
+
++ [Flutter 鸿蒙 PC 适配 device_time_format：读取系统十二小时制](https://blog.csdn.net/2501_94355209/article/details/172695653)
+
++ [Mistral 5 预览版发布：95B 单卡可跑，开源前沿只差 DeepSeek 0.2 分](https://blog.csdn.net/zhangchen124/article/details/172680054)
+
