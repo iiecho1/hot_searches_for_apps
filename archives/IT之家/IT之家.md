@@ -25,3 +25,27 @@
 
 + [AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型](https://m.ithome.com/html/1042676.htm)
 
++ [总台羊年春晚官宣，《2027 年春节联欢晚会》发布主题和主标识](https://m.ithome.com/html/1043235.htm)
+
++ [铺路最新进展？微软 Lumia 950 XL、诺基亚 Lumia 1520/930 吃上安卓 16、11](https://m.ithome.com/html/1043293.htm)
+
++ [特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片](https://m.ithome.com/html/1043365.htm)
+
++ [苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期](https://m.ithome.com/html/1043734.htm)
+
++ [OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”](https://m.ithome.com/html/1043225.htm)
+
++ [《复仇者联盟 5：毁灭之日》电影彩蛋确认“VIP 特供”，仅在 Infinity Vision 场次放映](https://m.ithome.com/html/1043334.htm)
+
++ [影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频](https://m.ithome.com/html/1043329.htm)
+
++ [联想首款 RTX Spark 游戏本：Legion 7n 渲染图曝光，1440p 超百帧畅玩 3A 游戏](https://m.ithome.com/html/1043189.htm)
+
++ [6 分 50 秒 964！比亚迪腾势 Z 官宣刷新全球超跑新纪录，拿下量产电车纽北圈速第一](https://m.ithome.com/html/1043529.htm)
+
++ [英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后](https://m.ithome.com/html/1043196.htm)
+
++ [黄仁勋绯闻女主“休假”后，英伟达提拔新副总接手](https://m.ithome.com/html/1043310.htm)
+
++ [消息称小米 18 标准版手机首周激活销量约 8.5 万台](https://m.ithome.com/html/1043739.htm)
+

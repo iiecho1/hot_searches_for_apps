@@ -101,3 +101,29 @@
 
 + [K8s 高可用部署经验](https://blog.csdn.net/weixin_53695360/article/details/172624438)
 
++ [FCA53｜五列生产全链路贯通：共享卷积加权节点与算术层完整闭包（Lean形式化证明实录 · Subset Sum 家族138）](https://blog.csdn.net/TunerT_TQ/article/details/172566073)
+
++ [myBuilder v2.7.32：AI 从“设计“走到“开发“，四类日志让生成过程可回滚](https://blog.csdn.net/hunkcai/article/details/172610555)
+
++ [跟我学C++中级篇—翻译单元](https://blog.csdn.net/fpcc/article/details/172619892)
+
++ [Hive - Hive 与 HBase 的集成：数据读写实操](https://blog.csdn.net/qq_41187124/article/details/157659944)
+
++ [Vue 3 + Flowable 低代码表单设计：流程变量、独立数据表与版本管理](https://blog.csdn.net/ruoyioffice/article/details/172435479)
+
++ [DeepSeek把你在用的模型换了：价格一分没涨，训练用上了昇腾](https://blog.csdn.net/wodekouwei/article/details/172547101)
+
++ [【DIY系列：自己动手写分布式搜索引擎】第77篇：Solr 模块小结：从单机到云的原力](https://blog.csdn.net/xyghehehehe/article/details/172611998)
+
++ [先删缓存还是先更新数据库：Redis 与 MySQL 不一致的 3 种时序复现](https://blog.csdn.net/weixin_71309014/article/details/172613376)
+
++ [Flutter学习day26--redirect登录守卫与底部导航](https://blog.csdn.net/qq_63223749/article/details/172632640)
+
++ [前置理论篇：Flume 与 Kafka 集成，理解 Flume 的 Agent 数据流模型、组件：Kafka Sink（把数据写入 Kafka）、Kafka Source（从 Kafka 读取数据）](https://blog.csdn.net/Irene1991/article/details/172557959)
+
++ [【Guake 下拉终端的鸿蒙 PC 适配，关掉窗口以后文件存在哪】](https://blog.csdn.net/zhaochen1127/article/details/172624026)
+
++ [AI Agent操控Blender建模：MCP配置避坑与3D场景实战](https://blog.csdn.net/qq_46987323/article/details/172570582)
+
++ [用 AI 提取自然语言数据，Bright Data 采集实战解析](https://blog.csdn.net/qq_44273429/article/details/172494967)
+

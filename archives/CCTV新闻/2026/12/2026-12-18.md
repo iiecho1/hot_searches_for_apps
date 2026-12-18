@@ -157,3 +157,11 @@
 
 + [14名中国公民受塞尔维亚军工厂爆炸波及留院治疗](https://news.cctv.com/2026/12/12/ARTIunYr9QjyR3I2ucLwHpHy261212.shtml)
 
++ [俄外交部：日本再军事化政策无助于俄日关系正常化](https://news.cctv.com/2026/12/18/ARTI1xP8IT1cPBbaqGnNVM0V261218.shtml)
+
++ [美国会推翻特朗普对“爱泼斯坦文件”法案的否决](https://news.cctv.com/2026/12/18/ARTIaKc8cDJOearZp36Fudda261218.shtml)
+
++ [以军调查称炮弹初速设置过高致联合国部队设施遭炮击](https://news.cctv.com/2026/12/18/ARTI8LWpG2RynGM9H9JJmqXd261218.shtml)
+
++ [卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”](https://news.cctv.com/2026/12/18/ARTIEcqn0BlJUped4jQF4M4O261218.shtml)
+
