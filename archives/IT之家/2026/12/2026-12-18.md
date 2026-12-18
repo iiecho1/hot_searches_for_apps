@@ -49,3 +49,13 @@
 
 + [消息称小米 18 标准版手机首周激活销量约 8.5 万台](https://m.ithome.com/html/1043739.htm)
 
++ [可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线](https://m.ithome.com/html/1043783.htm)
+
++ [打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息](https://m.ithome.com/html/1043767.htm)
+
++ [支持全国补贴：华为 Mate80 Pro Max 风驰版 16+512G 京东 5501 元](https://m.ithome.com/html/1043723.htm)
+
++ [一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起](https://m.ithome.com/html/1043720.htm)
+
++ [曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押](https://m.ithome.com/html/1043784.htm)
+

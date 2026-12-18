@@ -127,3 +127,37 @@
 
 + [用 AI 提取自然语言数据，Bright Data 采集实战解析](https://blog.csdn.net/qq_44273429/article/details/172494967)
 
++ [AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件](https://blog.csdn.net/2401_87629362/article/details/172624397)
+
++ [UU远程收费后远控软件哪个好？ToDesk、RustDesk等四条路线成本一次算清](https://blog.csdn.net/weixin_43151418/article/details/172632616)
+
++ [C++项目 从0实现基于LLM的微服务智能数据处理平台（六）：接口设计——HTTP API与微服务RPC通信协议](https://blog.csdn.net/Face_FeaR/article/details/172624342)
+
++ [LeNet钢材缺陷分类](https://blog.csdn.net/2503_94076563/article/details/172632455)
+
++ [Geejing WebBuilder 制造业 ERP 能不能私有化落地：企业级快速开发平台从多数据源到工单台账事务入库的实测指南](https://blog.csdn.net/m0_60539919/article/details/172665769)
+
++ [花雕动手做｜螺蛳壳里做道场：ESP-Mosaico 分形艺术屏效开发与 Prompt 设计全指南](https://blog.csdn.net/weixin_41659040/article/details/171311548)
+
++ [ai-daily-2026-12-17](https://blog.csdn.net/qq_35583325/article/details/172615827)
+
++ [Hive - Hive 在大数据数仓中的最佳实践和架构设计](https://blog.csdn.net/qq_41187124/article/details/157660026)
+
++ [把李连杰演过的角色全丢给Seedance 2.6，五个他自己打起来了](https://blog.csdn.net/Rqaqedamancy/article/details/172570222)
+
++ [ValidX 在事件驱动架构中的消息验证](https://blog.csdn.net/vipxieliang/article/details/172616419)
+
++ [Hive 与 HBase 集成实操：外部表映射、数据读写与性能边界](https://blog.csdn.net/2402_83344867/article/details/172627453)
+
++ [Kibana 仪表盘搭建](https://blog.csdn.net/qq_37633855/article/details/172482965)
+
++ [OpenModelica 上鸿蒙 PC：SimulationRuntimeC 移植与仿真曲线适配实录](https://blog.csdn.net/IRpickstars/article/details/172634598)
+
++ [rustfs源码解读-第5章第12节-io-core缓冲池四层内存复用与背压](https://blog.csdn.net/jrckkyy/article/details/167266414)
+
++ [Rust性能分析与优化](https://blog.csdn.net/canfeit/article/details/172665759)
+
++ [智能硬件复杂排障工单流转：多轮分支排查与 Solveadesk 服务台协同机制](https://blog.csdn.net/Shulex/article/details/172671526)
+
++ [Seed3D 3.0 图生 3D 指南：4K 级几何、8K PBR 贴图与部件拆分](https://blog.csdn.net/2401_82648291/article/details/172620588)
+

@@ -165,3 +165,17 @@
 
 + [卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”](https://news.cctv.com/2026/12/18/ARTIEcqn0BlJUped4jQF4M4O261218.shtml)
 
++ [韩国6名考生高考作弊被禁考10年](https://news.cctv.com/2026/12/18/ARTIbHtQrjjtWdSBYZw3fdz3261218.shtml)
+
++ [马杜罗再次主张享有司法豁免权 要求美方撤销起诉](https://news.cctv.com/2026/12/18/ARTIjB9USmeYtMtG8TuAlq2F261218.shtml)
+
++ [中方谴责以军炮击致联合国维和人员死亡](https://news.cctv.com/2026/12/18/ARTIjhOE7bmoj6l5TtzcbOHB261218.shtml)
+
++ [日本央行将政策利率上调至1.5%左右](https://news.cctv.com/2026/12/18/ARTIlBb30xv0br4VaOSMkiIs261218.shtml)
+
++ [中方呼吁巴勒斯坦问题政治解决尽快取得实质进展](https://news.cctv.com/2026/12/18/ARTIdRuf6CXRWhkTQIeFXHYn261218.shtml)
+
++ [欧盟与乌克兰签署协定加强国防工业合作](https://news.cctv.com/2026/12/18/ARTI6bcGq08jHWtrmRJBqfp6261218.shtml)
+
++ [北美观察｜美国防授权法案接连受阻 国会传统合作机制遭遇挑战](https://news.cctv.com/2026/12/18/ARTIa37hTgqIN4L6xfZWPBir261218.shtml)
+
