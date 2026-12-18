@@ -25,3 +25,13 @@
 
 + [曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押](https://m.ithome.com/html/1043784.htm)
 
++ [总台羊年春晚官宣，《2027 年春节联欢晚会》发布主题和主标识](https://m.ithome.com/html/1043235.htm)
+
++ [OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”](https://m.ithome.com/html/1043225.htm)
+
++ [联想首款 RTX Spark 游戏本：Legion 7n 渲染图曝光，1440p 超百帧畅玩 3A 游戏](https://m.ithome.com/html/1043189.htm)
+
++ [英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后](https://m.ithome.com/html/1043196.htm)
+
++ [黄仁勋绯闻女主“休假”后，英伟达提拔新副总接手](https://m.ithome.com/html/1043310.htm)
+
