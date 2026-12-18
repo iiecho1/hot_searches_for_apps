@@ -23,3 +23,15 @@
 
 + [obra/superpowers](https://github.com/obra/superpowers)
 
++ [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+
++ [php/php-src](https://github.com/php/php-src)
+
++ [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
+
++ [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+
++ [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
+
++ [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)
+

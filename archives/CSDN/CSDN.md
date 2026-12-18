@@ -161,3 +161,39 @@
 
 + [Seed3D 3.0 图生 3D 指南：4K 级几何、8K PBR 贴图与部件拆分](https://blog.csdn.net/2401_82648291/article/details/172620588)
 
++ [持续学习：新任务学会了，旧任务还剩多少](https://blog.csdn.net/weixin_74809706/article/details/172375895)
+
++ [400万亿Token、500亿ARR与500家万亿俱乐部：2026冬季FORCE大会算清了AI商业化这笔硬账](https://blog.csdn.net/2401_87629362/article/details/172570490)
+
++ [【人工智能驱动的电催化研究-20】训练/验证/测试与材料、文献分组](https://blog.csdn.net/2402_84593233/article/details/172686435)
+
++ [云原生成本优化：FinOps 在工程团队的落地](https://blog.csdn.net/vipxieliang/article/details/172670325)
+
++ [EasyNode服务器管理实战：极空间Docker部署、实例接入与网页控制台](https://blog.csdn.net/2302_79177254/article/details/172686367)
+
++ [【无人机控制】面向交叉穿越与编队伴飞任务的多无人机分布式模型预测控制方法Matlab实现](https://blog.csdn.net/m0_57702748/article/details/172679290)
+
++ [Docker Compose 部署运维脚本技术实现：制品备份、容器重启重建、日志查询与 SQL 单文件执行](https://blog.csdn.net/BADAO_LIUMANG_QIZHI/article/details/172689976)
+
++ [鸿蒙PC ArkUI 开发网络诊断工具实战：从 TaskPool 并发到实时进度](https://blog.csdn.net/weixin_63497613/article/details/172570597)
+
++ [Apache IoTDB 选型评测，工业场景的时序数据库怎么选](https://blog.csdn.net/qq_57761637/article/details/172681009)
+
++ [Vue 3 AI 编程最佳实践：读懂 vuejs-ai/skills v19 的组件边界规则](https://blog.csdn.net/mss359681091/article/details/172676050)
+
++ [建表、开资源组、改脚本、带依赖、写回宽表、建向量索引，云原生多模数据库 Lindorm 六步接住标注批处理](https://blog.csdn.net/Database_Cool_/article/details/172687894)
+
++ [FFI——Rust与 C/C++ 互操作](https://blog.csdn.net/canfeit/article/details/172665941)
+
++ [Android 图片资源优化：像素一样，就能替换 PNG 吗？——无损 WebP 与 Bitmap.hasAlpha() 实测](https://blog.csdn.net/m0_68978636/article/details/172674986)
+
++ [在本地用源码跑通 WeBASE 1.5.5：从起链到一笔交易上链，四个服务怎么串起来](https://blog.csdn.net/u010479989/article/details/172499133)
+
++ [10. 软件设计&架构-架构设计-分布式系统-18.分布式数据库中间件Mycat](https://blog.csdn.net/princemilo/article/details/172553245)
+
++ [量子实验 AWG 选型指南：NV 色心、量子纠缠与、QKD 测试、冷原子实验的关键参数及产品推荐](https://blog.csdn.net/hongke_weixin/article/details/172684820)
+
++ [CVE-2026-142748 Microsoft IIS ASP.NET RCE复现](https://blog.csdn.net/2401_88644935/article/details/172505261)
+
++ [存储芯片价格开始分化，硬件团队的 BOM 该怎么跟？](https://blog.csdn.net/yummy_o/article/details/172669217)
+

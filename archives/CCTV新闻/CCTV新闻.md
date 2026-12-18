@@ -179,3 +179,11 @@
 
 + [北美观察｜美国防授权法案接连受阻 国会传统合作机制遭遇挑战](https://news.cctv.com/2026/12/18/ARTIa37hTgqIN4L6xfZWPBir261218.shtml)
 
++ [意大利兰佩杜萨岛附近一艘移民船触礁 已致14人死亡](https://news.cctv.com/2026/12/18/ARTI3rHDCDyWQfr1wJLlydS9261218.shtml)
+
++ [伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡](https://news.cctv.com/2026/12/18/ARTI1OJmFO1piXOjNzPDtpI5261218.shtml)
+
++ [菲前副总统莎拉：无计划参加2028年总统选举](https://news.cctv.com/2026/12/18/ARTIlWwB269YmIMtNzG2v4u6261218.shtml)
+
++ [日本通过新版“安保三文件”](https://news.cctv.com/2026/12/18/ARTISXwNpHksniq1meUFp7o3261218.shtml)
+
