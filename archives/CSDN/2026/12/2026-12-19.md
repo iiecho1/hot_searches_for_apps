@@ -179,3 +179,33 @@
 
 + [三套协议，一个接口：DBeaver 鸿蒙 PC 版的 NAPI 桥](https://blog.csdn.net/2601_96191042/article/details/172633426)
 
++ [远程桌面连接软件哪家好？ToDesk、向日葵远程、UU远程、TeamViewer、RustDesk 同环境实测](https://blog.csdn.net/lrq13965748542/article/details/172697184)
+
++ [鸿蒙 PC × ArkUI｜bat（Rust 内核）迁移（一）：需求分析、Tier 3 交叉编译与语法高亮内核构建](https://blog.csdn.net/ghi0001/article/details/172569765)
+
++ [【ScPP】规范精讲[1]：连接建立后，手机先写的那4个字节——扫描参数托管全流程](https://blog.csdn.net/weixin_37800531/article/details/172747420)
+
++ [鸿蒙 PC × ArkUI｜CivetWeb（NDK 内核）迁移（二）：请求处理、静态文件服务与 ArkWeb 回环验证](https://blog.csdn.net/2601_96464677/article/details/172569757)
+
++ [鸿蒙 PC × ArkUI｜Android-PickerView 迁移（一）：迁移背景、架构映射与 WheelView 滚轮核心实现](https://blog.csdn.net/ldsweet/article/details/172569627)
+
++ [单体到K8s迁移复盘：Docker Compose跑了1年半，资源利用率21%到63%只用了6周](https://blog.csdn.net/AIRoses/article/details/172413969)
+
++ [鸿蒙 PC × ArkUI｜microprofile（C/C++ 内核）迁移（一）：需求分析、单文件剖析内核与 NAPI 桥构建](https://blog.csdn.net/2601_96464376/article/details/172633528)
+
++ [鸿蒙 PC × ArkUI｜把 Android 图片裁剪库 uCrop 搬到鸿蒙 PC（一）：迁移背景、架构映射与裁剪核心算法](https://blog.csdn.net/2504_93706598/article/details/172569342)
+
++ [个人快了，团队为什么没快？拆解火山引擎从个人提效到组织提效的五步](https://blog.csdn.net/Xixi0864/article/details/172686716)
+
++ [轻音分轨上鸿蒙 PC：Ultimate Vocal Remover 人声/伴奏分离的移植与真机验证](https://blog.csdn.net/hanwangyyds/article/details/172634980)
+
++ [Kalque —— Rust 编写的 2MB 无头 Photoshop：让 AI Agent 像人类画师一样逐笔作画](https://blog.csdn.net/RayJinStudio/article/details/172744858)
+
++ [长列表滚动白闪，声屿在鸿蒙PC上开发 Electron 时复用节点池](https://blog.csdn.net/2601_94957586/article/details/172745723)
+
++ [【DIY系列：自己动手写分布式搜索引擎】第81篇：查询、高亮与分页](https://blog.csdn.net/xyghehehehe/article/details/172728692)
+
++ [论文阅读17：AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild](https://blog.csdn.net/zzzzzyw1/article/details/172693989)
+
++ [Flutter 鸿蒙 PC 适配 uptime：启动时长的单位与连续读数](https://blog.csdn.net/2502_93915572/article/details/172695796)
+

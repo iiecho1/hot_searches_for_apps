@@ -179,3 +179,15 @@
 
 + [委内瑞拉公布大规模特赦法令](https://news.cctv.com/2026/12/19/ARTIPK9DAdqO6a1fPn2POIMU261219.shtml)
 
++ [7名军人在俄军方医院火灾中死亡](https://news.cctv.com/2026/12/19/ARTIgo5m7P8aTRR3oL6rhb84261219.shtml)
+
++ [苏林：永远铭记中国对越南抗法战争的宝贵支持](https://news.cctv.com/2026/12/19/ARTIdUxonva4E9gVmgS3wR2W261219.shtml)
+
++ [德国一列车与汽车相撞 造成2人死亡](https://news.cctv.com/2026/12/19/ARTIEUBO5C4KVt5zacpJ4REx261219.shtml)
+
++ [乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测](https://news.cctv.com/2026/12/19/ARTIhHRZBuIrshBBy6I1cNjI261219.shtml)
+
++ [世界人工智能合作组织进入实体化运行新阶段](https://news.cctv.com/2026/12/19/ARTIXs4z6wHKcIOHmeAgeQo3261219.shtml)
+
++ [心相近｜跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml)
+
