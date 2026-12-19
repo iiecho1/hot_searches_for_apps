@@ -101,3 +101,23 @@
 
 + [长列表滚动白闪，声屿在鸿蒙PC上开发 Electron 时复用节点池](https://blog.csdn.net/2601_94957586/article/details/172745723)
 
++ [Agent 落地制造业排程：多约束智能排产与动态重调度实战](https://blog.csdn.net/sinat_41617212/article/details/172625020)
+
++ [当李连杰在 AI 里「自己打自己」，火山引擎 GenMedia 正在把 AI 变成普通人的生产工具](https://blog.csdn.net/2401_87629362/article/details/172633324)
+
++ [Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离](https://blog.csdn.net/2401_86112610/article/details/172609720)
+
++ [ValidX 在事件驱动架构中的消息验证](https://blog.csdn.net/vipxieliang/article/details/172616419)
+
++ [从 Rust 到形式化验证：Rust、Ada SPARK、Rattle 与 C++29 的安全路线](https://blog.csdn.net/philosophyatmath/article/details/172747443)
+
++ [多模态视觉编码器 ViT 流水线解耦：独立扩缩容与图像特征缓存](https://blog.csdn.net/LeoWei047717/article/details/172634271)
+
++ [下游一慢，整个服务就被拖垮：HTTP 超时没配好引发的连锁雪崩](https://blog.csdn.net/xdsfsadfas/article/details/172616783)
+
++ [Flutter 在鸿蒙 PC 上写入图片剪贴板：PNG 字节与文件路径双入口适配](https://blog.csdn.net/2501_93814044/article/details/172695569)
+
++ [盟接之桥谈线束数字化-快速反应能力全面提升：线束企业应对市场变化的核心竞争力](https://blog.csdn.net/mjarqa/article/details/172731086)
+
++ [ubuntu24 使用docker运行minIO/Silo](https://blog.csdn.net/robinfoxnan/article/details/172742932)
+
