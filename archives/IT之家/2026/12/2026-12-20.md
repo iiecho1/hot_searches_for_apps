@@ -25,3 +25,13 @@
 
 + [Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元](https://m.ithome.com/html/1044149.htm)
 
++ [苹果 iPhone Air 2 机模曝光：机身更厚、后置双摄](https://m.ithome.com/html/1043836.htm)
+
++ [三个女儿之后扎克伯格迎来首个儿子，马斯克评论“可爱”](https://m.ithome.com/html/1043843.htm)
+
++ [终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮](https://m.ithome.com/html/1043833.htm)
+
++ [微软 Win11 原生应用团队成立不到 9 个月，灵魂人物宣布离职](https://m.ithome.com/html/1043811.htm)
+
++ [比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书](https://m.ithome.com/html/1043939.htm)
+
