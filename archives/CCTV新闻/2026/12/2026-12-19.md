@@ -177,3 +177,5 @@
 
 + [法国文化部：将推动非法所获文物归还相关法律实施](https://news.cctv.com/2026/12/19/ARTIzdEbuUekHOeAW1jLjEwr261219.shtml)
 
++ [委内瑞拉公布大规模特赦法令](https://news.cctv.com/2026/12/19/ARTIPK9DAdqO6a1fPn2POIMU261219.shtml)
+

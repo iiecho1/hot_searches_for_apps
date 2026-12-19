@@ -59,3 +59,13 @@
 
 + [比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书](https://m.ithome.com/html/1043939.htm)
 
++ [尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布：结构强度设计存在问题](https://m.ithome.com/html/1044376.htm)
+
++ [尊界 V800 调查结果公布，江淮汽车将履行召回法定义务](https://m.ithome.com/html/1044379.htm)
+
++ [尊界 V800 刹车踏板总成支架断裂调查结果公布，江汽集团发表声明致歉](https://m.ithome.com/html/1044387.htm)
+
++ [迄今最大小米金沙江电池：REDMI Note 18 Pro Max 手机官宣搭载 10080mAh 电池](https://m.ithome.com/html/1044172.htm)
+
++ [Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元](https://m.ithome.com/html/1044149.htm)
+

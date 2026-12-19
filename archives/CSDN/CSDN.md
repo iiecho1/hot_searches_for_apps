@@ -131,3 +131,51 @@
 
 + [Mistral 5 预览版发布：95B 单卡可跑，开源前沿只差 DeepSeek 0.2 分](https://blog.csdn.net/zhangchen124/article/details/172680054)
 
++ [Hindsight 静态取证评测｜hindsightai/hindsight：面向 Agent 的可学习长期记忆系统 L3 开源综述](https://blog.csdn.net/TunerT_TQ/article/details/172619536)
+
++ [群晖NAS共享目录远程映射：WebDAV套件、RaiDrive与Windows网络盘应用方法](https://blog.csdn.net/2302_78391795/article/details/172682349)
+
++ [Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离](https://blog.csdn.net/2401_86112610/article/details/172609720)
+
++ [鸿蒙远控卡在「被控」这一步？ToDesk原生版 vs UU远程内测版实测](https://blog.csdn.net/stqer/article/details/172679665)
+
++ [从 AI 绘画到 AI 视频：Seedance 2.6 三大升级，给个人开发者和内容创作者带来了什么？](https://blog.csdn.net/qq_44273429/article/details/172564314)
+
++ [【码动四季·冬】数据库年度学习沉淀：索引、事务与慢查询治理](https://blog.csdn.net/u014727709/article/details/172263003)
+
++ [从0实现基于LLM的微服务智能数据处理平台（七）：数据库设计——MySQL业务数据建模与Redis缓存设计](https://blog.csdn.net/Face_FeaR/article/details/172664475)
+
++ [主从复制延迟飙到 30 秒：MySQL 生产排障的 4 步路径与 3 条停手条件](https://blog.csdn.net/2501_92769340/article/details/172634896)
+
++ [鸿蒙 PC × bsdiff｜异步与取消（五）：Node-API、TSFN 与 OutputGuard](https://blog.csdn.net/2601_96464677/article/details/172569757)
+
++ [鸿蒙 PC × bsdiff｜算法内核（四）：后缀数组、扫描打分与三段输出](https://blog.csdn.net/2601_96464376/article/details/172569738)
+
++ [Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等](https://blog.csdn.net/zhouzhongyan/article/details/172435623)
+
++ [Adobe应用程序未获授权无法继续使用?Win/Mac弹窗处理工具3步教程](https://blog.csdn.net/weixin_41961749/article/details/172692099)
+
++ [用鸿蒙 PC 上的 gFTP 下载 27 字节，对照双栏和传输队列](https://blog.csdn.net/qq_53317005/article/details/172632808)
+
++ [【AI智能体】Codex 基于SDD实现智能问数平台项目实战详解](https://blog.csdn.net/zhangcongyi420/article/details/171668423)
+
++ [多模态视觉编码器 ViT 流水线解耦：独立扩缩容与图像特征缓存](https://blog.csdn.net/LeoWei047717/article/details/172634271)
+
++ [Kallipolis：构建 C++/Qt Agent - Agent Skills SKILL.md 正文](https://blog.csdn.net/flyfish1986/article/details/172693428)
+
++ [80GB+ 波形 CSV 也能丝滑缩放：开源离线示波器查看器（TSX + Rust，动图演示）](https://blog.csdn.net/m0_51206855/article/details/172743874)
+
++ [AGI 的定义、分级与判别标准技术方案与系统设计](https://blog.csdn.net/universsky2015/article/details/172634525)
+
++ [精简前端国际化方案用构建期类型检查替代臃肿运行时依赖](https://blog.csdn.net/qq_34803115/article/details/172679202)
+
++ [Hive 与 HBase 集成读写实战指南从原理、映射、读写到性能优化与故障排查 ](https://blog.csdn.net/xiaoxingkongyuxi/article/details/172694122)
+
++ [Neo4j 图建模实战：订单到底该建成节点，还是一条关系？](https://blog.csdn.net/YYDSGX/article/details/172743613)
+
++ [缓存加了却没进 Redis：@Cacheable 不生效的 3 个真因](https://blog.csdn.net/weixin_71309014/article/details/172728114)
+
++ [Skydive 开源平替 Opensky 跨平台部署实战（接 Gemini Live 与本地 Ollama）](https://blog.csdn.net/aidoudoulong/article/details/172620268)
+
++ [三套协议，一个接口：DBeaver 鸿蒙 PC 版的 NAPI 桥](https://blog.csdn.net/2601_96191042/article/details/172633426)
+
