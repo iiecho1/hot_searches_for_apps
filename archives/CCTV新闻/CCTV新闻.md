@@ -1,7 +1,43 @@
 ## CCTV新闻 
-### 2026-12-19
+### 2026-12-20
 
-+ [新“安保三文件”出炉 日本扩军备武威胁世界](https://news.cctv.com/2026/12/18/ARTIFllhhnI1LrWLkZvDpp3d261218.shtml)
++ [东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？](https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml)
+
++ [7名军人在俄军方医院火灾中死亡](https://news.cctv.com/2026/12/19/ARTIgo5m7P8aTRR3oL6rhb84261219.shtml)
+
++ [苏林：永远铭记中国对越南抗法战争的宝贵支持](https://news.cctv.com/2026/12/19/ARTIdUxonva4E9gVmgS3wR2W261219.shtml)
+
++ [德国一列车与汽车相撞 造成2人死亡](https://news.cctv.com/2026/12/19/ARTIEUBO5C4KVt5zacpJ4REx261219.shtml)
+
++ [乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测](https://news.cctv.com/2026/12/19/ARTIhHRZBuIrshBBy6I1cNjI261219.shtml)
+
++ [世界人工智能合作组织进入实体化运行新阶段](https://news.cctv.com/2026/12/19/ARTIXs4z6wHKcIOHmeAgeQo3261219.shtml)
+
++ [新“安保三文件”出炉 日本扩军备武威胁世界](https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml)
+
++ [心相近｜跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml)
+
++ [委内瑞拉公布大规模特赦法令](https://news.cctv.com/2026/12/19/ARTIPK9DAdqO6a1fPn2POIMU261219.shtml)
+
++ [世卫组织呼吁刚果（金）冲突地区停火以遏制埃博拉](https://news.cctv.com/2026/12/19/ARTIV29PgH8WAV0Qu5ckWOaR261219.shtml)
+
++ [加拿大立法推动国防投资局转型为国有公司](https://news.cctv.com/2026/12/19/ARTIfwzj7tFxtttpgWAfYCUA261219.shtml)
+
++ [帮派暴力持续升级 海地政府宣布三省延长紧急状态](https://news.cctv.com/2026/12/19/ARTIfHwNPi0bjxD9nM8qLyVV261219.shtml)
+
++ [意大利一艘移民船触礁已致15人死亡 搜救工作仍在继续](https://news.cctv.com/2026/12/19/ARTIUlat3nION4kI049JYGsg261219.shtml)
+
++ [有不法分子冒充使馆人员实施电信诈骗 中国驻比利时使馆紧急提醒](https://news.cctv.com/2026/12/19/ARTIeK8nGahtnl65V43xCQEs261219.shtml)
+
++ [中国驻新潟总领馆提醒领区中国公民注意防范地震](https://news.cctv.com/2026/12/19/ARTIaRjiXmoP8U511SM2Xqby261219.shtml)
+
++ [俄称日本军事化进程是显而易见的](https://news.cctv.com/2026/12/19/ARTIMOrSBPySZZx6ZD3fLAUj261219.shtml)
+
++ [法国文化部：将推动非法所获文物归还相关法律实施](https://news.cctv.com/2026/12/19/ARTIzdEbuUekHOeAW1jLjEwr261219.shtml)
+
++ [以媒称艾森科特将给哈马斯四个月时间解除武装](https://news.cctv.com/2026/12/19/ARTIUB28rfbz1MLm4hCbKpZG261219.shtml)
+
++ [伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡](https://news.cctv.com/2026/12/19/ARTIqDZhWkv4DVeJYu0qtD41261219.shtml)
 
 + [千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震](https://news.cctv.com/2026/12/18/ARTIuoNR9tZUb8OFjzPw4VgT261218.shtml)
 
@@ -12,8 +48,6 @@
 + [克里米亚大桥恢复铁路通行](https://news.cctv.com/2026/12/18/ARTIIEJA4FycDbT2bghhyVCU261218.shtml)
 
 + [意大利兰佩杜萨岛附近一艘移民船触礁 已致14人死亡](https://news.cctv.com/2026/12/18/ARTI3rHDCDyWQfr1wJLlydS9261218.shtml)
-
-+ [伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡](https://news.cctv.com/2026/12/18/ARTI1OJmFO1piXOjNzPDtpI5261218.shtml)
 
 + [菲前副总统莎拉：无计划参加2028年总统选举](https://news.cctv.com/2026/12/18/ARTIlWwB269YmIMtNzG2v4u6261218.shtml)
 
@@ -118,76 +152,4 @@
 + [欧盟机构：2026年全球森林火灾碳排放量创24年来新低](https://news.cctv.com/2026/12/15/ARTIO4bfv7efS1ZkPbRemXp6261215.shtml)
 
 + [旅韩双胞胎大熊猫今日启程回国 爱宝乐园举行欢送仪式](https://news.cctv.com/2026/12/15/ARTI0bskojJsmuLOmbWkoaQj261215.shtml)
-
-+ [哥伦比亚宣布与古巴和尼加拉瓜断绝外交关系](https://news.cctv.com/2026/12/15/ARTI0Fr1zn7xuOBKpunTZrts261215.shtml)
-
-+ [古特雷斯告别演说：以沉重心情离开联合国](https://news.cctv.com/2026/12/15/ARTIFfPvqgQAjRmYSR8zcPRU261215.shtml)
-
-+ [中国公民在美遇袭案三名嫌犯出庭 17岁嫌犯按成人起诉最高或面临终身监禁](https://news.cctv.com/2026/12/15/ARTItjLXb4wfPYtjoFhbLZC5261215.shtml)
-
-+ [建设合作伙伴关系，促进世界经济增长！习近平提出这些重要主张](https://news.cctv.com/2026/12/15/ARTISEo1Zj0Qr0rAyXgpnF9L261215.shtml)
-
-+ [沙特主导联军称挫败胡塞武装针对利雅得的袭击企图](https://news.cctv.com/2026/12/15/ARTIJqvnaAuK671n68Npv0oi261215.shtml)
-
-+ [沙特首都利雅得传出爆炸声 费萨利亚塔遭袭](https://news.cctv.com/2026/12/15/ARTIH8WuS9GDuPqTxsHVnn4j261215.shtml)
-
-+ [欧盟以网络攻击为由制裁伊朗3名个人和1个实体](https://news.cctv.com/2026/12/14/ARTI4ponh7Ft8yYWM96moLS3261214.shtml)
-
-+ [俄国防部宣布将在年末及年初传统节日及新年期间临时停火](https://news.cctv.com/2026/12/14/ARTIPPdJpZdXWNB4gJT322hZ261214.shtml)
-
-+ [法国限制15岁以下未成年人使用社交媒体计划获欧委会放行](https://news.cctv.com/2026/12/14/ARTI9jJQTY9fkdXYN45ypSqy261214.shtml)
-
-+ [泽连斯基称防空拦截弹供应再延迟 敦促美方兑现承诺](https://news.cctv.com/2026/12/14/ARTIcbD7p5itTqFnVbtjVDdW261214.shtml)
-
-+ [伊朗军队称第四艘油轮在霍尔木兹海峡以东起火](https://news.cctv.com/2026/12/14/ARTIyYWoBTDNx6xsgbOFtVn9261214.shtml)
-
-+ [以色列政府批准设立2023年10月7日袭击事件国家调查委员会](https://news.cctv.com/2026/12/14/ARTIQZ3JGYWSSLAZXQdtQ2my261214.shtml)
-
-+ [伊朗警方称捣毁一个从事军用级武器运输与非法销售的团伙](https://news.cctv.com/2026/12/14/ARTIHvUTsPz9EgqD8AIVA5Ok261214.shtml)
-
-+ [科威特谴责伊朗无人机袭击 警告局势“危险升级”](https://news.cctv.com/2026/12/14/ARTIfsPyKufV2xxoTKHHJVFc261214.shtml)
-
-+ [伊朗称摧毁美军在科威特一处无人机通信中心](https://news.cctv.com/2026/12/14/ARTIfQG6BKTL3HSK5kpVQGPQ261214.shtml)
-
-+ [胡塞武装称沙特主导联军空袭也门一医院 致6死9伤](https://news.cctv.com/2026/12/14/ARTIRMY7u7sxkQas6Zf2k8jW261214.shtml)
-
-+ [印度西孟加拉邦一煤矿发生爆炸 2人死亡50余人被困](https://news.cctv.com/2026/12/14/ARTIRPRV6CQmTawQG33Guw62261214.shtml)
-
-+ [哈马斯：以色列新外长涉加沙言论意在“洗白”罪行](https://news.cctv.com/2026/12/14/ARTIG5iAiPJ7iiv4RnGxN6e9261214.shtml)
-
-+ [驳斥传言 伊拉克称无意退出欧佩克](https://news.cctv.com/2026/12/14/ARTI4hHdnB5r3KYesqhUCAmd261214.shtml)
-
-+ [韩国前行政安全部长李祥敏涉紧急戒严案终审获刑9年](https://news.cctv.com/2026/12/14/ARTI2BPud1cSViyQcyQCBjLV261214.shtml)
-
-+ [以媒称艾森科特将给哈马斯四个月时间解除武装](https://news.cctv.com/2026/12/19/ARTIUB28rfbz1MLm4hCbKpZG261219.shtml)
-
-+ [世卫组织呼吁刚果（金）冲突地区停火以遏制埃博拉](https://news.cctv.com/2026/12/19/ARTIV29PgH8WAV0Qu5ckWOaR261219.shtml)
-
-+ [加拿大立法推动国防投资局转型为国有公司](https://news.cctv.com/2026/12/19/ARTIfwzj7tFxtttpgWAfYCUA261219.shtml)
-
-+ [帮派暴力持续升级 海地政府宣布三省延长紧急状态](https://news.cctv.com/2026/12/19/ARTIfHwNPi0bjxD9nM8qLyVV261219.shtml)
-
-+ [意大利一艘移民船触礁已致15人死亡 搜救工作仍在继续](https://news.cctv.com/2026/12/19/ARTIUlat3nION4kI049JYGsg261219.shtml)
-
-+ [有不法分子冒充使馆人员实施电信诈骗 中国驻比利时使馆紧急提醒](https://news.cctv.com/2026/12/19/ARTIeK8nGahtnl65V43xCQEs261219.shtml)
-
-+ [中国驻新潟总领馆提醒领区中国公民注意防范地震](https://news.cctv.com/2026/12/19/ARTIaRjiXmoP8U511SM2Xqby261219.shtml)
-
-+ [俄称日本军事化进程是显而易见的](https://news.cctv.com/2026/12/19/ARTIMOrSBPySZZx6ZD3fLAUj261219.shtml)
-
-+ [法国文化部：将推动非法所获文物归还相关法律实施](https://news.cctv.com/2026/12/19/ARTIzdEbuUekHOeAW1jLjEwr261219.shtml)
-
-+ [委内瑞拉公布大规模特赦法令](https://news.cctv.com/2026/12/19/ARTIPK9DAdqO6a1fPn2POIMU261219.shtml)
-
-+ [7名军人在俄军方医院火灾中死亡](https://news.cctv.com/2026/12/19/ARTIgo5m7P8aTRR3oL6rhb84261219.shtml)
-
-+ [苏林：永远铭记中国对越南抗法战争的宝贵支持](https://news.cctv.com/2026/12/19/ARTIdUxonva4E9gVmgS3wR2W261219.shtml)
-
-+ [德国一列车与汽车相撞 造成2人死亡](https://news.cctv.com/2026/12/19/ARTIEUBO5C4KVt5zacpJ4REx261219.shtml)
-
-+ [乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测](https://news.cctv.com/2026/12/19/ARTIhHRZBuIrshBBy6I1cNjI261219.shtml)
-
-+ [世界人工智能合作组织进入实体化运行新阶段](https://news.cctv.com/2026/12/19/ARTIXs4z6wHKcIOHmeAgeQo3261219.shtml)
-
-+ [心相近｜跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml)
 
