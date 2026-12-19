@@ -161,3 +161,19 @@
 
 + [以媒称艾森科特将给哈马斯四个月时间解除武装](https://news.cctv.com/2026/12/19/ARTIUB28rfbz1MLm4hCbKpZG261219.shtml)
 
++ [世卫组织呼吁刚果（金）冲突地区停火以遏制埃博拉](https://news.cctv.com/2026/12/19/ARTIV29PgH8WAV0Qu5ckWOaR261219.shtml)
+
++ [加拿大立法推动国防投资局转型为国有公司](https://news.cctv.com/2026/12/19/ARTIfwzj7tFxtttpgWAfYCUA261219.shtml)
+
++ [帮派暴力持续升级 海地政府宣布三省延长紧急状态](https://news.cctv.com/2026/12/19/ARTIfHwNPi0bjxD9nM8qLyVV261219.shtml)
+
++ [意大利一艘移民船触礁已致15人死亡 搜救工作仍在继续](https://news.cctv.com/2026/12/19/ARTIUlat3nION4kI049JYGsg261219.shtml)
+
++ [有不法分子冒充使馆人员实施电信诈骗 中国驻比利时使馆紧急提醒](https://news.cctv.com/2026/12/19/ARTIeK8nGahtnl65V43xCQEs261219.shtml)
+
++ [中国驻新潟总领馆提醒领区中国公民注意防范地震](https://news.cctv.com/2026/12/19/ARTIaRjiXmoP8U511SM2Xqby261219.shtml)
+
++ [俄称日本军事化进程是显而易见的](https://news.cctv.com/2026/12/19/ARTIMOrSBPySZZx6ZD3fLAUj261219.shtml)
+
++ [法国文化部：将推动非法所获文物归还相关法律实施](https://news.cctv.com/2026/12/19/ARTIzdEbuUekHOeAW1jLjEwr261219.shtml)
+
