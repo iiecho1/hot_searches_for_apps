@@ -35,3 +35,21 @@
 
 + [比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书](https://m.ithome.com/html/1043939.htm)
 
++ [“尊界 V800 事件”调查结果发布，央视详解如何明确断裂原因是在结构强度设计上](https://m.ithome.com/html/1044392.htm)
+
++ [检验全过程留痕：央视披露尊界 V800 调查细节，启用“一南一北”两大检验机构](https://m.ithome.com/html/1044385.htm)
+
++ [“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警](https://m.ithome.com/html/1044531.htm)
+
++ [尊界汽车召回计划公布：支持免费上门取送车、制动系统终身质保等](https://m.ithome.com/html/1044398.htm)
+
++ [极端情况可能造成制动踏板功能失效：江淮召回 25321 辆尊界汽车，涉 S800、V800、V680](https://m.ithome.com/html/1044381.htm)
+
++ [全新蔚来 ET5T 正式发布：租电 17.08 万元、整车购买 27.88 万元起，2027 年 4 月交付](https://m.ithome.com/html/1044602.htm)
+
++ [中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障](https://m.ithome.com/html/1044383.htm)
+
++ [顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回](https://m.ithome.com/html/1044503.htm)
+
++ [江淮汽车：经初步评估，召回尊界车辆对公司当期经营业绩不产生重大影响](https://m.ithome.com/html/1044406.htm)
+
