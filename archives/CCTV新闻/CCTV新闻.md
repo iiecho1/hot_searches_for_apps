@@ -155,3 +155,5 @@
 
 + [大国外交进行时丨英国接棒成为二十国集团新一任轮值主席国](https://news.cctv.com/2026/12/16/ARTIlJluhkFO9bHTaDuQJEMA261216.shtml)
 
++ [法国确定戴高乐机场旅客附加税额 用于还贷](https://news.cctv.com/2026/12/21/ARTIfmp5YGkdvMl9j0KQC5Zn261220.shtml)
+

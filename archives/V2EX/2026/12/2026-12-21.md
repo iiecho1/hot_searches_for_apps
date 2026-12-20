@@ -21,3 +21,5 @@
 
 + [我的 claude 还有救吗](https://www.v2ex.com/t/1266000)
 
++ [Claude 封号已经丧心病狂了](https://www.v2ex.com/t/1266022)
+
