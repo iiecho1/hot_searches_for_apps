@@ -39,3 +39,17 @@
 
 + [astra6.3 是我见过最有人味的模型](https://www.v2ex.com/t/1265933)
 
++ [大陆的网络能流畅的看 Apple TV 影片吗？](https://www.v2ex.com/t/1265981)
+
++ [Mac book 硬盘盒有啥推荐买的吗？](https://www.v2ex.com/t/1265974)
+
++ [Codex 重置之后，GPT-6.3 Astra 被降智了...](https://www.v2ex.com/t/1266069)
+
++ [自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局](https://www.v2ex.com/t/1266033)
+
++ [90 年老登程序员，有个产品想法未经市场检验，各位是否可给建议听听看？](https://www.v2ex.com/t/1266045)
+
++ [我的 claude 还有救吗](https://www.v2ex.com/t/1266000)
+
++ [招商业务换私人号码一直骚扰](https://www.v2ex.com/t/1266051)
+

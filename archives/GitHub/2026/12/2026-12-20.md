@@ -29,3 +29,17 @@
 
 + [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
++ [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+
++ [1jehuang/jcode](https://github.com/1jehuang/jcode)
+
++ [google-research/harness2](https://github.com/google-research/harness2)
+
++ [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
+
++ [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+
++ [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)
+
++ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+

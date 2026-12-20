@@ -165,3 +165,21 @@
 
 + [美军在东太平洋打击所谓“贩毒船” 三名幸存者获救](https://news.cctv.com/2026/12/20/ARTIRVtfUrnROpWGDuEZUnIj261220.shtml)
 
++ [日本新版“安保三文件”引发国际社会坚决反对和强烈抗议](https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml)
+
++ [日本多地民众集会反对政府借新版“安保三文件”扩军](https://news.cctv.com/2026/12/20/ARTIhO1DDTQm5Gr4K6DlIjZI261220.shtml)
+
++ [心相近丨跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/20/ARTIxmqtlphG8r6iAplQrcol261220.shtml)
+
++ [中国为推动包容性全球发展贡献重要力量（国际论坛）](https://news.cctv.com/2026/12/20/ARTIQLemKARKARtyqaGthOh4261220.shtml)
+
++ [国际随笔丨日本新“安保三文件”暴露“再军事化”野心](https://news.cctv.com/2026/12/20/ARTIoVsebOyYFSIbDLhrCQeo261220.shtml)
+
++ [日本自卫队员遭霸凌死亡事件更多细节曝光](https://news.cctv.com/2026/12/20/ARTIq3iSdAUx0rsEDsPrAcrq261220.shtml)
+
++ [美国国防授权法案未在参议院通过](https://news.cctv.com/2026/12/20/ARTI7LoPzsQwHONlBb0RScsO261220.shtml)
+
++ [俄方拘捕两名涉克里米亚破坏活动人员](https://news.cctv.com/2026/12/20/ARTIGOtN9dIoMDdS6p7qvE7j261220.shtml)
+
++ [日本爱媛县发生列车与汽车相撞事故 致1人死亡](https://news.cctv.com/2026/12/20/ARTIDzJc7Q0Uwb2dwODAMXx2261220.shtml)
+
