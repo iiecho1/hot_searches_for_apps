@@ -129,3 +129,11 @@
 
 + [盘点初代奥特曼的经典音乐(一)](https://m.acfun.cn/v/?ac=49103118)
 
++ [【东方/AI/爵士】东方地灵殿 爵士Arrange串烧](https://m.acfun.cn/v/?ac=49098277)
+
++ [没有一个人醒着嘛qwq](https://m.acfun.cn/v/?ac=49105376)
+
++ [要抱抱](https://m.acfun.cn/v/?ac=49105371)
+
++ [【竖屏舞蹈纯享版】アイドル (偶像)](https://m.acfun.cn/v/?ac=49105507)
+

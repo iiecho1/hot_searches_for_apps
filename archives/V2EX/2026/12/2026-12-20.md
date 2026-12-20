@@ -53,3 +53,7 @@
 
 + [招商业务换私人号码一直骚扰](https://www.v2ex.com/t/1266051)
 
++ [做 FDE 精力消耗过大太疲劳怎么缓解？](https://www.v2ex.com/t/1266075)
+
++ [Claude 封号已经丧心病狂了](https://www.v2ex.com/t/1266022)
+
