@@ -23,3 +23,19 @@
 
 + [AlDente 限制充电上限，在 2026 是否仍然有使用价值](https://www.v2ex.com/t/1265912)
 
++ [各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？](https://www.v2ex.com/t/1265999)
+
++ [Anthropic 一出事，站里都静悄悄？](https://www.v2ex.com/t/1266041)
+
++ [无人检票电影院，是否会成为趋势？](https://www.v2ex.com/t/1265919)
+
++ [向抖音投诉都失败了，下一步工信部还是报警？](https://www.v2ex.com/t/1266044)
+
++ [自建低倍率 AI 中转站 Loomex + 自研桌面 Coding Agent（客户端享 88 折，每日签到/臻享礼遇抽奖）](https://www.v2ex.com/t/1265915)
+
++ [各位明早 GPT 重置了，你蹬完了吗？](https://www.v2ex.com/t/1265931)
+
++ [现在还有人使用 vim 吗？](https://www.v2ex.com/t/1266006)
+
++ [astra6.3 是我见过最有人味的模型](https://www.v2ex.com/t/1265933)
+

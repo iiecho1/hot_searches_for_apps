@@ -159,3 +159,9 @@
 
 + [土耳其东部发生5.7级地震　已展开大规模搜救](https://news.cctv.com/2026/12/20/ARTILtSUPvACrWDYMJTuzvOt261220.shtml)
 
++ [日本高滨核电站1号机组暂停运行 启动定期检修](https://news.cctv.com/2026/12/20/ARTIrQZq5zVhbaMo20ZWxUqY261220.shtml)
+
++ [北美观察丨美国会拟追查对伊开战决策 战争权力之争再起](https://news.cctv.com/2026/12/20/ARTIqrJJObbPqHqWIFUU9LKe261220.shtml)
+
++ [美军在东太平洋打击所谓“贩毒船” 三名幸存者获救](https://news.cctv.com/2026/12/20/ARTIRVtfUrnROpWGDuEZUnIj261220.shtml)
+
