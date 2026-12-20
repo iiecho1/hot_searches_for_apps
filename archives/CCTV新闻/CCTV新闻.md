@@ -1,5 +1,35 @@
 ## CCTV新闻 
-### 2026-12-20
+### 2026-12-21
+
++ [日本新版“安保三文件”引发国际社会坚决反对和强烈抗议](https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml)
+
++ [日本多地民众集会反对政府借新版“安保三文件”扩军](https://news.cctv.com/2026/12/20/ARTIhO1DDTQm5Gr4K6DlIjZI261220.shtml)
+
++ [心相近丨跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/20/ARTIxmqtlphG8r6iAplQrcol261220.shtml)
+
++ [中国为推动包容性全球发展贡献重要力量（国际论坛）](https://news.cctv.com/2026/12/20/ARTIQLemKARKARtyqaGthOh4261220.shtml)
+
++ [国际随笔丨日本新“安保三文件”暴露“再军事化”野心](https://news.cctv.com/2026/12/20/ARTIoVsebOyYFSIbDLhrCQeo261220.shtml)
+
++ [日本自卫队员遭霸凌死亡事件更多细节曝光](https://news.cctv.com/2026/12/20/ARTIq3iSdAUx0rsEDsPrAcrq261220.shtml)
+
++ [美国国防授权法案未在参议院通过](https://news.cctv.com/2026/12/20/ARTI7LoPzsQwHONlBb0RScsO261220.shtml)
+
++ [俄方拘捕两名涉克里米亚破坏活动人员](https://news.cctv.com/2026/12/20/ARTIGOtN9dIoMDdS6p7qvE7j261220.shtml)
+
++ [日本爱媛县发生列车与汽车相撞事故 致1人死亡](https://news.cctv.com/2026/12/20/ARTIDzJc7Q0Uwb2dwODAMXx2261220.shtml)
+
++ [日本高滨核电站1号机组暂停运行 启动定期检修](https://news.cctv.com/2026/12/20/ARTIrQZq5zVhbaMo20ZWxUqY261220.shtml)
+
++ [北美观察丨美国会拟追查对伊开战决策 战争权力之争再起](https://news.cctv.com/2026/12/20/ARTIqrJJObbPqHqWIFUU9LKe261220.shtml)
+
++ [美军在东太平洋打击所谓“贩毒船” 三名幸存者获救](https://news.cctv.com/2026/12/20/ARTIRVtfUrnROpWGDuEZUnIj261220.shtml)
+
++ [被指行为不端 剑桥大学校长暂停履行部分职责](https://news.cctv.com/2026/12/20/ARTIGdLGWdECeQ5n8C94ltHI261220.shtml)
+
++ [土耳其东部发生5.7级地震　已展开大规模搜救](https://news.cctv.com/2026/12/20/ARTILtSUPvACrWDYMJTuzvOt261220.shtml)
+
++ [孟加拉国安全部队与前总理哈西娜支持者冲突致5死](https://news.cctv.com/2026/12/20/ARTIodiunEFonqy2ZId7Bu2j261220.shtml)
 
 + [东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？](https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml)
 
@@ -124,62 +154,4 @@
 + [也门胡塞武装称打击沙特多个目标](https://news.cctv.com/2026/12/16/ARTI1VtUOxvx9qBjhyi6FeQO261216.shtml)
 
 + [大国外交进行时丨英国接棒成为二十国集团新一任轮值主席国](https://news.cctv.com/2026/12/16/ARTIlJluhkFO9bHTaDuQJEMA261216.shtml)
-
-+ [以色列新任总理埃森科特计划近期访美](https://news.cctv.com/2026/12/15/ARTIcaoDURmDVkrSwlMo1s37261215.shtml)
-
-+ [哥伦比亚西南部发生爆炸袭击 至少50人受伤](https://news.cctv.com/2026/12/15/ARTIuYMcFIijB5eepuXfKvnC261215.shtml)
-
-+ [旅韩双胞胎大熊猫幼崽“睿宝”和“辉宝”平安接返回国](https://news.cctv.com/2026/12/15/ARTIFetLtJ9uUX5QOl4cZPrI261215.shtml)
-
-+ [古特雷斯发表告别演说 用联合国六种语言致谢](https://news.cctv.com/2026/12/15/ARTIZ2OBv9xM4YqPckkJv8tG261215.shtml)
-
-+ [泰国政府将向外国游客收取旅游入境费](https://news.cctv.com/2026/12/15/ARTIe9suUlI0LUV65888cVeM261215.shtml)
-
-+ [美国立法解禁超音速民航](https://news.cctv.com/2026/12/15/ARTIFoI5ZFglNWtWfVBMvjc7261215.shtml)
-
-+ [俄罗斯学者：让“全球南方”成为全球经济治理的重要力量](https://news.cctv.com/2026/12/15/ARTIUA5RVcs43sdbLjeHhNA9261215.shtml)
-
-+ [白俄罗斯称俄乌计划15日至16日进行大规模战俘交换](https://news.cctv.com/2026/12/15/ARTIJoQF2D5pZlJoA6yLy0z5261215.shtml)
-
-+ [多名中国公民因涉嫌违法携带管制品被拘留 驻马达加斯加使馆发布提醒](https://news.cctv.com/2026/12/15/ARTIkU5HPANVh5VVLVmGCLSb261215.shtml)
-
-+ [美国战略石油储备降至40多年来最低水平](https://news.cctv.com/2026/12/15/ARTIqZETIySKWPt5winSg7Oq261215.shtml)
-
-+ [“铭记历史 珍爱和平”二战历史图片展在菲律宾举行](https://news.cctv.com/2026/12/15/ARTIV0llv3533YVC1G7rROax261215.shtml)
-
-+ [日本东京都一动物园发生狼逃脱事件](https://news.cctv.com/2026/12/15/ARTICZb16ZkeakzgW4JnHDdX261215.shtml)
-
-+ [欧盟机构：2026年全球森林火灾碳排放量创24年来新低](https://news.cctv.com/2026/12/15/ARTIO4bfv7efS1ZkPbRemXp6261215.shtml)
-
-+ [旅韩双胞胎大熊猫今日启程回国 爱宝乐园举行欢送仪式](https://news.cctv.com/2026/12/15/ARTI0bskojJsmuLOmbWkoaQj261215.shtml)
-
-+ [孟加拉国安全部队与前总理哈西娜支持者冲突致5死](https://news.cctv.com/2026/12/20/ARTIodiunEFonqy2ZId7Bu2j261220.shtml)
-
-+ [被指行为不端 剑桥大学校长暂停履行部分职责](https://news.cctv.com/2026/12/20/ARTIGdLGWdECeQ5n8C94ltHI261220.shtml)
-
-+ [土耳其东部发生5.7级地震　已展开大规模搜救](https://news.cctv.com/2026/12/20/ARTILtSUPvACrWDYMJTuzvOt261220.shtml)
-
-+ [日本高滨核电站1号机组暂停运行 启动定期检修](https://news.cctv.com/2026/12/20/ARTIrQZq5zVhbaMo20ZWxUqY261220.shtml)
-
-+ [北美观察丨美国会拟追查对伊开战决策 战争权力之争再起](https://news.cctv.com/2026/12/20/ARTIqrJJObbPqHqWIFUU9LKe261220.shtml)
-
-+ [美军在东太平洋打击所谓“贩毒船” 三名幸存者获救](https://news.cctv.com/2026/12/20/ARTIRVtfUrnROpWGDuEZUnIj261220.shtml)
-
-+ [日本新版“安保三文件”引发国际社会坚决反对和强烈抗议](https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml)
-
-+ [日本多地民众集会反对政府借新版“安保三文件”扩军](https://news.cctv.com/2026/12/20/ARTIhO1DDTQm5Gr4K6DlIjZI261220.shtml)
-
-+ [心相近丨跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/20/ARTIxmqtlphG8r6iAplQrcol261220.shtml)
-
-+ [中国为推动包容性全球发展贡献重要力量（国际论坛）](https://news.cctv.com/2026/12/20/ARTIQLemKARKARtyqaGthOh4261220.shtml)
-
-+ [国际随笔丨日本新“安保三文件”暴露“再军事化”野心](https://news.cctv.com/2026/12/20/ARTIoVsebOyYFSIbDLhrCQeo261220.shtml)
-
-+ [日本自卫队员遭霸凌死亡事件更多细节曝光](https://news.cctv.com/2026/12/20/ARTIq3iSdAUx0rsEDsPrAcrq261220.shtml)
-
-+ [美国国防授权法案未在参议院通过](https://news.cctv.com/2026/12/20/ARTI7LoPzsQwHONlBb0RScsO261220.shtml)
-
-+ [俄方拘捕两名涉克里米亚破坏活动人员](https://news.cctv.com/2026/12/20/ARTIGOtN9dIoMDdS6p7qvE7j261220.shtml)
-
-+ [日本爱媛县发生列车与汽车相撞事故 致1人死亡](https://news.cctv.com/2026/12/20/ARTIDzJc7Q0Uwb2dwODAMXx2261220.shtml)
 
