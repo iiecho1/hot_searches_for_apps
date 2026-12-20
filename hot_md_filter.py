@@ -6,7 +6,7 @@ from urllib.parse import quote
 
 MAX_RETRIES = 3
 RETRY_DELAY = 3  # 秒
-REQUEST_TIMEOUT = 30  # 秒
+REQUEST_TIMEOUT = 60  # 秒
 
 def get_api_data(url, retries=MAX_RETRIES):
     """从 API 获取数据，带重试"""
