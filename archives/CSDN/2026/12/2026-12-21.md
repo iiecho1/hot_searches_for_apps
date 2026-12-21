@@ -169,3 +169,25 @@
 
 + [推荐一款离线Excel转TXT工具，支持批量处理](https://blog.csdn.net/2601_96801975/article/details/172697704)
 
++ [【人工智能驱动的电催化研究-21】描述符、标准化与数据泄漏](https://blog.csdn.net/2402_84593233/article/details/172825764)
+
++ [【AI应用】.NET Core 6 接入机器翻译接口实战：HMAC 签名、长文分片与配置加密](https://blog.csdn.net/lmy_520/article/details/172784638)
+
++ [避开海外代理价格陷阱，Bright Data选型与压测指南](https://blog.csdn.net/qq_35230125/article/details/172795035)
+
++ [索引的本质：让数据库少翻几页](https://blog.csdn.net/Codiggerworld/article/details/172830806)
+
++ [DeepSeek Harness 接入 GPT‑6.3 Astra 全链路实战：从模型标识校验到 OpenAI Responses 协议落地](https://blog.csdn.net/Copy2AI/article/details/172747182)
+
++ [四大CV任务实测：GPT-6.3 Astra 封神还是翻车？](https://blog.csdn.net/m0_63774211/article/details/172564824)
+
++ [夏普比率与最大回撤的计算要点](https://blog.csdn.net/2503_92624912/article/details/172792628)
+
++ [鸿蒙 PC Flutter 开发：screen_capturer 系统截屏授权与 PNG 文件生成](https://blog.csdn.net/2501_94163896/article/details/172836485)
+
++ [SQLite FTS5 中文搜索实测，为什么「签收单」能搜到，删掉一个字却是零条？](https://blog.csdn.net/mmsllcom/article/details/172827579)
+
++ [盟接之桥谈线束数字化-WMS系统如何帮助线束企业管好仓库：从人工管理到数字化仓储的转型](https://blog.csdn.net/mjarqa/article/details/172824475)
+
++ [Lucene 范围索引](https://blog.csdn.net/yong8502/article/details/172824933)
+

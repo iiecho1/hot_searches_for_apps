@@ -29,3 +29,19 @@
 
 + [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
++ [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+
++ [NVIDIA/garak](https://github.com/NVIDIA/garak)
+
++ [scenario-labs/skills](https://github.com/scenario-labs/skills)
+
++ [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
++ [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
+
++ [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+
++ [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
+
++ [MengTo/Skills](https://github.com/MengTo/Skills)
+

@@ -179,3 +179,7 @@
 
 + [厄瓜多尔强降雨已致85人死亡 逾30万人受影响](https://news.cctv.com/2026/12/21/ARTIryqszN0AaZh5vTpFcF6D261221.shtml)
 
++ [马来西亚总理宣布内阁改组 扎希德辞去副总理职务](https://news.cctv.com/2026/12/21/ARTIUXKaDp6IjvizZ6bl3bZD261221.shtml)
+
++ [塞尔维亚前总理武切维奇被捕](https://news.cctv.com/2026/12/21/ARTIKsWHpaeYM8P1ffhYq6gp261221.shtml)
+
