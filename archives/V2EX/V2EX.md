@@ -23,3 +23,9 @@
 
 + [Claude 封号已经丧心病狂了](https://www.v2ex.com/t/1266022)
 
++ [让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？](https://www.v2ex.com/t/1266111)
+
++ [做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了](https://www.v2ex.com/t/1266141)
+
++ [正版不如盗版好，有感而发](https://www.v2ex.com/t/1266143)
+

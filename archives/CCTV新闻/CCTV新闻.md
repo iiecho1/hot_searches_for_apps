@@ -157,3 +157,11 @@
 
 + [法国确定戴高乐机场旅客附加税额 用于还贷](https://news.cctv.com/2026/12/21/ARTIfmp5YGkdvMl9j0KQC5Zn261220.shtml)
 
++ [伊朗称一艘油轮在霍尔木兹海峡以东触雷起火](https://news.cctv.com/2026/12/21/ARTIOg23fDvYtLbNEiHy3DJI261221.shtml)
+
++ [伊朗政府机构将暂停办公一天以节约能源](https://news.cctv.com/2026/12/21/ARTIhqjbnTArFzKSyGUNDEI4261221.shtml)
+
++ [布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？](https://news.cctv.com/2026/12/21/ARTIYR23m52Blxqd8cK45lGk261221.shtml)
+
++ [黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使](https://news.cctv.com/2026/12/21/ARTIA8h7Ox5tGL7sLxq9p47Y261221.shtml)
+

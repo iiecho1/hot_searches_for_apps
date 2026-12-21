@@ -25,3 +25,25 @@
 
 + [月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文](https://m.ithome.com/html/1044543.htm)
 
++ [尊界 V800 调查结果发布：网友留言“沉冤得雪”，懂车帝测试负责人东门健男回应一个字“唉”](https://m.ithome.com/html/1044676.htm)
+
++ [特朗普说芯片不卖中国很荒唐](https://m.ithome.com/html/1044680.htm)
+
++ [华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台](https://m.ithome.com/html/1044613.htm)
+
++ [连续一个月 GPS 小数点后 14 位丝毫不差：员工虚拟定位打卡被辞退，法院判公司不构成违法解除劳动合同](https://m.ithome.com/html/1044678.htm)
+
++ [再传尚界将退出鸿蒙智行，微博 CEO 王高飞在线吃瓜](https://m.ithome.com/html/1044688.htm)
+
++ [华为星芒刘赫：只要不攻击其他消费者，不违反平台要求，大家说啥我都会看](https://m.ithome.com/html/1044692.htm)
+
++ [OpenAI GPT-6.3 Astra 学会汽修了，听声就能修](https://m.ithome.com/html/1044632.htm)
+
++ [全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾](https://m.ithome.com/html/1044598.htm)
+
++ [小米 SU7 Ultra Extreme 现身北京通州亦庄经开区，消息称纽北赛道成绩明年公布](https://m.ithome.com/html/1044707.htm)
+
++ [为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示](https://m.ithome.com/html/1044636.htm)
+
++ [再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣”](https://m.ithome.com/html/1044700.htm)
+
