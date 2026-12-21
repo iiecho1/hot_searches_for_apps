@@ -1,5 +1,41 @@
 ## CCTV新闻 
-### 2026-12-21
+### 2026-12-22
+
++ [闪评丨欧洲被曝对美隐瞒乌军行动情报 跨大西洋裂痕加深](https://news.cctv.com/2026/12/22/ARTIDwInAbTBbRRmn1JnmUFD261221.shtml)
+
++ [闪评丨国防授权法案65年来或将首次受阻 美国两党在争什么？](https://news.cctv.com/2026/12/22/ARTI4XRIZk1fxPC9qD2dLJO8261221.shtml)
+
++ [记者手记丨从“中国游”到“中国购”——韩国人的消费新选项](https://news.cctv.com/2026/12/21/ARTIm2IIyo9CW3VX48km9Z5F261221.shtml)
+
++ [记者手记丨日本“安保三文件”落地 历史警钟再次敲响](https://news.cctv.com/2026/12/21/ARTIStGYGMS4gRpx82l1xipy261221.shtml)
+
++ [马来西亚总理宣布内阁改组 扎希德辞去副总理职务](https://news.cctv.com/2026/12/21/ARTIUXKaDp6IjvizZ6bl3bZD261221.shtml)
+
++ [塞尔维亚前总理武切维奇被捕](https://news.cctv.com/2026/12/21/ARTIKsWHpaeYM8P1ffhYq6gp261221.shtml)
+
++ [欧洲被曝对美国隐瞒涉乌克兰作战计划情报](https://news.cctv.com/2026/12/21/ARTIDdjxUtxHm8GZkY1BN132261221.shtml)
+
++ [换届在即 美国会共和党人“批量”批准人事提名](https://news.cctv.com/2026/12/21/ARTIpA3f3BV9q1tiVJ7NMQcq261221.shtml)
+
++ [美“星舰”因地面推进剂系统泄漏推迟第16次试飞](https://news.cctv.com/2026/12/21/ARTI2wwaBuvNiboamycmKT52261221.shtml)
+
++ [韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题](https://news.cctv.com/2026/12/21/ARTI4EN8I2Ck1GbEzY2eStvu261221.shtml)
+
++ [菲律宾总统马科斯提名参议员索托担任副总统](https://news.cctv.com/2026/12/21/ARTIbSLkQuvvhWPwTCW7Pund261221.shtml)
+
++ [世行上调2026年中国经济增速预期](https://news.cctv.com/2026/12/21/ARTINYFMIrUOnG8TjbU2u9gL261221.shtml)
+
++ [厄瓜多尔强降雨已致85人死亡 逾30万人受影响](https://news.cctv.com/2026/12/21/ARTIryqszN0AaZh5vTpFcF6D261221.shtml)
+
++ [伊朗称一艘油轮在霍尔木兹海峡以东触雷起火](https://news.cctv.com/2026/12/21/ARTIOg23fDvYtLbNEiHy3DJI261221.shtml)
+
++ [伊朗政府机构将暂停办公一天以节约能源](https://news.cctv.com/2026/12/21/ARTIhqjbnTArFzKSyGUNDEI4261221.shtml)
+
++ [布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？](https://news.cctv.com/2026/12/21/ARTIYR23m52Blxqd8cK45lGk261221.shtml)
+
++ [黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使](https://news.cctv.com/2026/12/21/ARTIA8h7Ox5tGL7sLxq9p47Y261221.shtml)
+
++ [法国确定戴高乐机场旅客附加税额 用于还贷](https://news.cctv.com/2026/12/21/ARTIfmp5YGkdvMl9j0KQC5Zn261220.shtml)
 
 + [日本新版“安保三文件”引发国际社会坚决反对和强烈抗议](https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml)
 
@@ -118,68 +154,4 @@
 + [欧盟：明年1月再议对乌克兰额外援助问题](https://news.cctv.com/2026/12/17/ARTI9MWs233clzqX9lTbGVHl261217.shtml)
 
 + [以色列新政府首次批准在约旦河西岸扩建犹太人定居点](https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml)
-
-+ [以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责](https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml)
-
-+ [泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点](https://news.cctv.com/2026/12/17/ARTIsfIjRzPBmVPyON5xeZ8J261217.shtml)
-
-+ [意大利通过新规 禁止15岁以下未成年人独立开设社媒账号](https://news.cctv.com/2026/12/17/ARTIambjedfk1IAsYc8s7a8M261217.shtml)
-
-+ [即将卸任 古特雷斯肯定中国对多边主义和联合国的支持](https://news.cctv.com/2026/12/17/ARTI5chsIeykdvGBBUopu651261217.shtml)
-
-+ [以军误击叙利亚南部联合国设施 造成维和人员伤亡](https://news.cctv.com/2026/12/17/ARTIsBuyDYv1IZ0Fm0QiIWYC261216.shtml)
-
-+ [哥本哈根、曼彻斯特成为2029年国际奥委会全会候选举办地](https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml)
-
-+ [沙特主导联军称拦截并摧毁一枚胡塞武装向利雅得发射的导弹](https://news.cctv.com/2026/12/16/ARTIhU5jjpxW52z7wlokHQF8261216.shtml)
-
-+ [伊朗称一油轮在霍尔木兹海峡以东海域起火](https://news.cctv.com/2026/12/16/ARTIVw3Dwm6JUjhscIEtgb3C261216.shtml)
-
-+ [欧洲人士表示习主席为中欧关系指引方向](https://news.cctv.com/2026/12/16/ARTIBEEvTHosyZzTOdkSsZSh261216.shtml)
-
-+ [推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话](https://news.cctv.com/2026/12/16/ARTIFAx8S3amnZgAyojaIe7E261216.shtml)
-
-+ [法国通过法案以加强抵御网络攻击能力](https://news.cctv.com/2026/12/16/ARTINUB2LRDyrrqUlB0LZ4UW261216.shtml)
-
-+ [尼日利亚拉沙热疫情已致283人死亡](https://news.cctv.com/2026/12/16/ARTIXGyiI3mEYCoIIYAHlDNs261216.shtml)
-
-+ [英媒：泽连斯基称如能停战愿下台且不再参选](https://news.cctv.com/2026/12/16/ARTI64wWYyazMUUWin5hy4Wc261216.shtml)
-
-+ [高尔夫、马术、现代五项等面临2032年布里斯班奥运会出局风险](https://news.cctv.com/2026/12/16/ARTIcBIGUEIzHT09cUVr7VCu261216.shtml)
-
-+ [乌克兰首都基辅遭弹道导弹袭击 7人死亡](https://news.cctv.com/2026/12/16/ARTI8hI1lCg0UkY6XiJsPmDO261216.shtml)
-
-+ [巴基斯坦俾路支省发生恐怖袭击事件 致多人死亡](https://news.cctv.com/2026/12/16/ARTISkbrFU3G2ygQR6DzbXD8261216.shtml)
-
-+ [也门胡塞武装称打击沙特多个目标](https://news.cctv.com/2026/12/16/ARTI1VtUOxvx9qBjhyi6FeQO261216.shtml)
-
-+ [大国外交进行时丨英国接棒成为二十国集团新一任轮值主席国](https://news.cctv.com/2026/12/16/ARTIlJluhkFO9bHTaDuQJEMA261216.shtml)
-
-+ [法国确定戴高乐机场旅客附加税额 用于还贷](https://news.cctv.com/2026/12/21/ARTIfmp5YGkdvMl9j0KQC5Zn261220.shtml)
-
-+ [伊朗称一艘油轮在霍尔木兹海峡以东触雷起火](https://news.cctv.com/2026/12/21/ARTIOg23fDvYtLbNEiHy3DJI261221.shtml)
-
-+ [伊朗政府机构将暂停办公一天以节约能源](https://news.cctv.com/2026/12/21/ARTIhqjbnTArFzKSyGUNDEI4261221.shtml)
-
-+ [布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？](https://news.cctv.com/2026/12/21/ARTIYR23m52Blxqd8cK45lGk261221.shtml)
-
-+ [黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使](https://news.cctv.com/2026/12/21/ARTIA8h7Ox5tGL7sLxq9p47Y261221.shtml)
-
-+ [欧洲被曝对美国隐瞒涉乌克兰作战计划情报](https://news.cctv.com/2026/12/21/ARTIDdjxUtxHm8GZkY1BN132261221.shtml)
-
-+ [换届在即 美国会共和党人“批量”批准人事提名](https://news.cctv.com/2026/12/21/ARTIpA3f3BV9q1tiVJ7NMQcq261221.shtml)
-
-+ [美“星舰”因地面推进剂系统泄漏推迟第16次试飞](https://news.cctv.com/2026/12/21/ARTI2wwaBuvNiboamycmKT52261221.shtml)
-
-+ [韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题](https://news.cctv.com/2026/12/21/ARTI4EN8I2Ck1GbEzY2eStvu261221.shtml)
-
-+ [菲律宾总统马科斯提名参议员索托担任副总统](https://news.cctv.com/2026/12/21/ARTIbSLkQuvvhWPwTCW7Pund261221.shtml)
-
-+ [世行上调2026年中国经济增速预期](https://news.cctv.com/2026/12/21/ARTINYFMIrUOnG8TjbU2u9gL261221.shtml)
-
-+ [厄瓜多尔强降雨已致85人死亡 逾30万人受影响](https://news.cctv.com/2026/12/21/ARTIryqszN0AaZh5vTpFcF6D261221.shtml)
-
-+ [马来西亚总理宣布内阁改组 扎希德辞去副总理职务](https://news.cctv.com/2026/12/21/ARTIUXKaDp6IjvizZ6bl3bZD261221.shtml)
-
-+ [塞尔维亚前总理武切维奇被捕](https://news.cctv.com/2026/12/21/ARTIKsWHpaeYM8P1ffhYq6gp261221.shtml)
 
