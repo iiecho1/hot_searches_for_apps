@@ -165,3 +165,17 @@
 
 + [黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使](https://news.cctv.com/2026/12/21/ARTIA8h7Ox5tGL7sLxq9p47Y261221.shtml)
 
++ [欧洲被曝对美国隐瞒涉乌克兰作战计划情报](https://news.cctv.com/2026/12/21/ARTIDdjxUtxHm8GZkY1BN132261221.shtml)
+
++ [换届在即 美国会共和党人“批量”批准人事提名](https://news.cctv.com/2026/12/21/ARTIpA3f3BV9q1tiVJ7NMQcq261221.shtml)
+
++ [美“星舰”因地面推进剂系统泄漏推迟第16次试飞](https://news.cctv.com/2026/12/21/ARTI2wwaBuvNiboamycmKT52261221.shtml)
+
++ [韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题](https://news.cctv.com/2026/12/21/ARTI4EN8I2Ck1GbEzY2eStvu261221.shtml)
+
++ [菲律宾总统马科斯提名参议员索托担任副总统](https://news.cctv.com/2026/12/21/ARTIbSLkQuvvhWPwTCW7Pund261221.shtml)
+
++ [世行上调2026年中国经济增速预期](https://news.cctv.com/2026/12/21/ARTINYFMIrUOnG8TjbU2u9gL261221.shtml)
+
++ [厄瓜多尔强降雨已致85人死亡 逾30万人受影响](https://news.cctv.com/2026/12/21/ARTIryqszN0AaZh5vTpFcF6D261221.shtml)
+

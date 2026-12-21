@@ -47,3 +47,19 @@
 
 + [再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣”](https://m.ithome.com/html/1044700.htm)
 
++ [央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检](https://m.ithome.com/html/1044731.htm)
+
++ [全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达](https://m.ithome.com/html/1044816.htm)
+
++ [消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款](https://m.ithome.com/html/1044814.htm)
+
++ [新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW](https://m.ithome.com/html/1044838.htm)
+
++ [华为 Mate X8 折叠屏手机 16GB+2TB 典藏版开售，20999 元](https://m.ithome.com/html/1044697.htm)
+
++ [央视解读“充电宝新规”：过渡期内乘坐境内航班仍可正常随身携带](https://m.ithome.com/html/1044818.htm)
+
++ [蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货](https://m.ithome.com/html/1044829.htm)
+
++ [蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入](https://m.ithome.com/html/1044757.htm)
+
