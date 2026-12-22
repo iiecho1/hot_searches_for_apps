@@ -129,3 +129,49 @@
 
 + [Playwright CLI 与 Cline 实战：从人肉命令行到自然语言驱动的浏览器自动化](https://blog.csdn.net/dj_798/article/details/172832163)
 
++ [从正则匹配到智能抽取：TextIn xParse如何破解医疗单据解析难题？](https://blog.csdn.net/INTSIG/article/details/172830943)
+
++ [Java 团队用低代码做企业系统，哪些能生成，哪些还得自己写？](https://blog.csdn.net/zhouzhongyan/article/details/172815325)
+
++ [【C++ 基于微服务的即时通讯系统】消息转发子服务实现（一）：数据层验证与服务框架搭建](https://blog.csdn.net/2503_91389547/article/details/172829615)
+
++ [Meilisearch全文检索实战：Docker部署后实现索引导入与错别字容错搜索](https://blog.csdn.net/qq_54796785/article/details/172880867)
+
++ [2026 远程办公远控横评：从叫醒电脑到收工锁屏，三大远控 逐项对比](https://blog.csdn.net/Rqaqedamancy/article/details/172848669)
+
++ [Codex 记忆机制：记忆生成、更新与快捷命令](https://blog.csdn.net/2401_86112610/article/details/172847853)
+
++ [AI 日报（2026年12月21日）](https://blog.csdn.net/u130130/article/details/172833405)
+
++ [从 Seedance 到 Seed3D，火山引擎 GenMedia 如何让 AI 创作走进真实生产？](https://blog.csdn.net/lrq13965748542/article/details/172844829)
+
++ [AI数据库上手笔记：数据不出库，AI到底怎么用](https://blog.csdn.net/2302_78391795/article/details/172825991)
+
++ [LabVIEW Scan 报 85：扫描串和仪器返回格式对不上](https://blog.csdn.net/bjcyck/article/details/172780864)
+
++ [路由器配置保存与重启命令详解：write/copy/run vs startup 核心机制深度解析](https://blog.csdn.net/qq_41840843/article/details/172846685)
+
++ [Transformer残差连接：浅层特征还能读回来吗](https://blog.csdn.net/weixin_74809706/article/details/172375986)
+
++ [【Python极客项目编程】(用数学画出无限繁花:用Python和万花尺方程打造会动的几何艺术)](https://blog.csdn.net/2401_87629362/article/details/172839932)
+
++ [鸿蒙 PC × bsdiff｜补丁格式（三）：ENDSLEY/BSDIFF43 的 24 字节头与 offtout](https://blog.csdn.net/2601_96191042/article/details/172843700)
+
++ [在鸿蒙 PC 反复切换爱心选中态：react-native-shine-button 的鸿蒙 PC React Native 适配](https://blog.csdn.net/2501_93573294/article/details/172840263)
+
++ [【知识讲解】Linux jsoncpp序列化反序列化与TCP协议粘包拆包-守护进程与信号处理](https://blog.csdn.net/2501_93971468/article/details/172790872)
+
++ [vue 甘特图组件 vxe-gantt 拖拽自动排期怎么实现？依赖线、同步重算与关键路径配置指南](https://blog.csdn.net/honkun6/article/details/172885803)
+
++ [【鸿蒙心迹】ohpm 私有仓库搭建与供应链安全实战：从 Nexus 部署到 SBOM 生成的全链路治理](https://blog.csdn.net/qq_35366330/article/details/172308305)
+
++ [GPT-6.3 Astra、Kimi K3.1、GLM-5.4、DeepSeek1214四大主力横评【2026首发】](https://blog.csdn.net/2601_96207100/article/details/172841645)
+
++ [【电流】采用节点分析与电磁电路建模方法PCB地平面电流分布数值建模Matlab实现](https://blog.csdn.net/qq_59747472/article/details/172840144)
+
++ [Yacht轻量Docker管理面板：极空间部署、资源统计与容器配置查看](https://blog.csdn.net/weixin_62765017/article/details/172824351)
+
++ [Agent 犯错后，如何从反馈中积累经验？—LangChainRust 的经验闭环](https://blog.csdn.net/m0_54140879/article/details/172885839)
+
++ [【YiFeiWebApi】ERP 开口说话：用 MCP 把易飞 WebApi 接进 AI Agent（WorkBuddy 实测）](https://blog.csdn.net/david_520042/article/details/172879777)
+

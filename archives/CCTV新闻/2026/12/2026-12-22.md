@@ -161,3 +161,21 @@
 
 + [资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？](https://news.cctv.com/2026/12/22/ARTIViaSLcI4Gs051vjZAv1D261221.shtml)
 
++ [俄称挫败乌特工部门在莫斯科州火车站制造爆炸的企图](https://news.cctv.com/2026/12/22/ARTITLEWud5GsT5bRlZVctLB261222.shtml)
+
++ [伊朗高官：针对敌人仓促暗杀行径的报复即将来临](https://news.cctv.com/2026/12/22/ARTIc27lEwWpZj4WzkKx7FDc261222.shtml)
+
++ [报告显示厄尔尼诺现象正持续增强并接近顶峰](https://news.cctv.com/2026/12/22/ARTIbEmURTEU3qDAz0N5RTyP261222.shtml)
+
++ [驻宋卡总领馆提醒领区中国公民注意防范登革热](https://news.cctv.com/2026/12/22/ARTIrYjBjPJVQLWMxMrnTC87261222.shtml)
+
++ [厄瓜多尔马纳维省泥石流灾害死亡人数升至20人](https://news.cctv.com/2026/12/22/ARTIt5YXie5o8VnlVGgCdLZD261222.shtml)
+
++ [近四千无人陪伴未成年偷渡客滞留西班牙北非“飞地”](https://news.cctv.com/2026/12/22/ARTItoNdvVjnFlLJqLsAlSFA261222.shtml)
+
++ [日本多方反对新版“安保三文件”：朝危险方向越走越远](https://news.cctv.com/2026/12/22/ARTIhbmrcRcouEKa7dez0Ai0261222.shtml)
+
++ [美国务院批准近135亿美元对沙特、加拿大和英国军售](https://news.cctv.com/2026/12/22/ARTIK0xtI1HMzheclwUEk5G4261222.shtml)
+
++ [中方呼吁停火止暴 加大对苏丹援助力度](https://news.cctv.com/2026/12/22/ARTI74yVyo6qtabtKvMFIen9261222.shtml)
+

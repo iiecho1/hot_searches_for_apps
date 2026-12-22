@@ -31,3 +31,7 @@
 
 + [MengTo/Skills](https://github.com/MengTo/Skills)
 
++ [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+
++ [anomalyco/rune](https://github.com/anomalyco/rune)
+
