@@ -1,37 +1,45 @@
 ## GitHub 
-### 2026-12-22
+### 2026-12-23
 
-+ [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
++ [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 
 + [google/GNM](https://github.com/google/GNM)
 
-+ [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
++ [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
-+ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
++ [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 
-+ [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
++ [google/skills](https://github.com/google/skills)
+
++ [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
 + [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 + [NVIDIA/garak](https://github.com/NVIDIA/garak)
 
-+ [scenario-labs/skills](https://github.com/scenario-labs/skills)
++ [google-research/harness2](https://github.com/google-research/harness2)
 
-+ [affaan-m/ECC](https://github.com/affaan-m/ECC)
++ [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
-+ [1jehuang/jcode](https://github.com/1jehuang/jcode)
-
-+ [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
-
-+ [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
-
-+ [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
-
-+ [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
++ [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
 + [MengTo/Skills](https://github.com/MengTo/Skills)
 
-+ [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
++ [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
-+ [anomalyco/rune](https://github.com/anomalyco/rune)
++ [twbs/bootstrap](https://github.com/twbs/bootstrap)
+
++ [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
++ [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+
++ [earendil-works/pi](https://github.com/earendil-works/pi)
+
++ [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
+
++ [vitejs/vite](https://github.com/vitejs/vite)
+
++ [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+
++ [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 

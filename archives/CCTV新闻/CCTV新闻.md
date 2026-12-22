@@ -1,5 +1,37 @@
 ## CCTV新闻 
-### 2026-12-22
+### 2026-12-23
+
++ [消息称日本防卫预算将连续第15年创新高](https://news.cctv.com/2026/12/22/ARTIpPRZKa39czPhxK0obTf0261222.shtml)
+
++ [美国“数字游民”为何把中国排第一？](https://news.cctv.com/2026/12/22/ARTIDhfk7x9A57a2nUZ6YtcS261222.shtml)
+
++ [从学语言到知文化——中文课堂扎根澳洲](https://news.cctv.com/2026/12/22/ARTIJKdWISHISXSpnSz9X0Va261222.shtml)
+
++ [西班牙交通总局遭网络攻击 暂停部分服务](https://news.cctv.com/2026/12/22/ARTIVg47sNfRZrULhhKKWPlm261222.shtml)
+
++ [俄称挫败乌特工部门在莫斯科州火车站制造爆炸的企图](https://news.cctv.com/2026/12/22/ARTITLEWud5GsT5bRlZVctLB261222.shtml)
+
++ [伊朗高官：针对敌人仓促暗杀行径的报复即将来临](https://news.cctv.com/2026/12/22/ARTIc27lEwWpZj4WzkKx7FDc261222.shtml)
+
++ [报告显示厄尔尼诺现象正持续增强并接近顶峰](https://news.cctv.com/2026/12/22/ARTIbEmURTEU3qDAz0N5RTyP261222.shtml)
+
++ [驻宋卡总领馆提醒领区中国公民注意防范登革热](https://news.cctv.com/2026/12/22/ARTIrYjBjPJVQLWMxMrnTC87261222.shtml)
+
++ [厄瓜多尔马纳维省泥石流灾害死亡人数升至20人](https://news.cctv.com/2026/12/22/ARTIt5YXie5o8VnlVGgCdLZD261222.shtml)
+
++ [近四千无人陪伴未成年偷渡客滞留西班牙北非“飞地”](https://news.cctv.com/2026/12/22/ARTItoNdvVjnFlLJqLsAlSFA261222.shtml)
+
++ [日本多方反对新版“安保三文件”：朝危险方向越走越远](https://news.cctv.com/2026/12/22/ARTIhbmrcRcouEKa7dez0Ai0261222.shtml)
+
++ [美国务院批准近135亿美元对沙特、加拿大和英国军售](https://news.cctv.com/2026/12/22/ARTIK0xtI1HMzheclwUEk5G4261222.shtml)
+
++ [中方呼吁停火止暴 加大对苏丹援助力度](https://news.cctv.com/2026/12/22/ARTI74yVyo6qtabtKvMFIen9261222.shtml)
+
++ [美“星舰”再次尝试发射塔捕获回收助推器和飞船](https://news.cctv.com/2026/12/22/ARTIg3PkYqHQ9PwiiUxe6CIm261222.shtml)
+
++ [安理会通过决议 推荐波拉德担任联合国代理秘书长](https://news.cctv.com/2026/12/22/ARTIB9TCd35StzWBLq7vVcbw261222.shtml)
+
++ [资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？](https://news.cctv.com/2026/12/22/ARTIViaSLcI4Gs051vjZAv1D261221.shtml)
 
 + [闪评丨欧洲被曝对美隐瞒乌军行动情报 跨大西洋裂痕加深](https://news.cctv.com/2026/12/22/ARTIDwInAbTBbRRmn1JnmUFD261221.shtml)
 
@@ -122,60 +154,4 @@
 + [韩国6名考生高考作弊被禁考10年](https://news.cctv.com/2026/12/18/ARTIbHtQrjjtWdSBYZw3fdz3261218.shtml)
 
 + [马杜罗再次主张享有司法豁免权 要求美方撤销起诉](https://news.cctv.com/2026/12/18/ARTIjB9USmeYtMtG8TuAlq2F261218.shtml)
-
-+ [中方谴责以军炮击致联合国维和人员死亡](https://news.cctv.com/2026/12/18/ARTIjhOE7bmoj6l5TtzcbOHB261218.shtml)
-
-+ [日本央行将政策利率上调至1.5%左右](https://news.cctv.com/2026/12/18/ARTIlBb30xv0br4VaOSMkiIs261218.shtml)
-
-+ [中方呼吁巴勒斯坦问题政治解决尽快取得实质进展](https://news.cctv.com/2026/12/18/ARTIdRuf6CXRWhkTQIeFXHYn261218.shtml)
-
-+ [欧盟与乌克兰签署协定加强国防工业合作](https://news.cctv.com/2026/12/18/ARTI6bcGq08jHWtrmRJBqfp6261218.shtml)
-
-+ [北美观察｜美国防授权法案接连受阻 国会传统合作机制遭遇挑战](https://news.cctv.com/2026/12/18/ARTIa37hTgqIN4L6xfZWPBir261218.shtml)
-
-+ [俄外交部：日本再军事化政策无助于俄日关系正常化](https://news.cctv.com/2026/12/18/ARTI1xP8IT1cPBbaqGnNVM0V261218.shtml)
-
-+ [美国会推翻特朗普对“爱泼斯坦文件”法案的否决](https://news.cctv.com/2026/12/18/ARTIaKc8cDJOearZp36Fudda261218.shtml)
-
-+ [以军调查称炮弹初速设置过高致联合国部队设施遭炮击](https://news.cctv.com/2026/12/18/ARTI8LWpG2RynGM9H9JJmqXd261218.shtml)
-
-+ [卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”](https://news.cctv.com/2026/12/18/ARTIEcqn0BlJUped4jQF4M4O261218.shtml)
-
-+ [日本有识之士批评：高市政府试图将日本引向错误发展方向](https://news.cctv.com/2026/12/18/ARTIul0Ez6tV30zpHbNmCilw261218.shtml)
-
-+ [阿根廷经济连续两季度萎缩](https://news.cctv.com/2026/12/17/ARTIfaMFDyIv5cvYH2kcmlWb261217.shtml)
-
-+ [马术、高尔夫、现代五项等或被移出奥运会](https://news.cctv.com/2026/12/17/ARTI5jK2hBQWUpQFVl4NoaGU261217.shtml)
-
-+ [印度东部矿难遇难人数升至33人](https://news.cctv.com/2026/12/17/ARTI6eA9xbwPQ7BBa2WWs5pf261217.shtml)
-
-+ [菲律宾副总统莎拉·杜特尔特弹劾案今日裁决](https://news.cctv.com/2026/12/17/ARTIK1HJjr4XPInwLhg6bI3r261217.shtml)
-
-+ [欧盟：明年1月再议对乌克兰额外援助问题](https://news.cctv.com/2026/12/17/ARTI9MWs233clzqX9lTbGVHl261217.shtml)
-
-+ [以色列新政府首次批准在约旦河西岸扩建犹太人定居点](https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml)
-
-+ [美“星舰”再次尝试发射塔捕获回收助推器和飞船](https://news.cctv.com/2026/12/22/ARTIg3PkYqHQ9PwiiUxe6CIm261222.shtml)
-
-+ [安理会通过决议 推荐波拉德担任联合国代理秘书长](https://news.cctv.com/2026/12/22/ARTIB9TCd35StzWBLq7vVcbw261222.shtml)
-
-+ [资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？](https://news.cctv.com/2026/12/22/ARTIViaSLcI4Gs051vjZAv1D261221.shtml)
-
-+ [俄称挫败乌特工部门在莫斯科州火车站制造爆炸的企图](https://news.cctv.com/2026/12/22/ARTITLEWud5GsT5bRlZVctLB261222.shtml)
-
-+ [伊朗高官：针对敌人仓促暗杀行径的报复即将来临](https://news.cctv.com/2026/12/22/ARTIc27lEwWpZj4WzkKx7FDc261222.shtml)
-
-+ [报告显示厄尔尼诺现象正持续增强并接近顶峰](https://news.cctv.com/2026/12/22/ARTIbEmURTEU3qDAz0N5RTyP261222.shtml)
-
-+ [驻宋卡总领馆提醒领区中国公民注意防范登革热](https://news.cctv.com/2026/12/22/ARTIrYjBjPJVQLWMxMrnTC87261222.shtml)
-
-+ [厄瓜多尔马纳维省泥石流灾害死亡人数升至20人](https://news.cctv.com/2026/12/22/ARTIt5YXie5o8VnlVGgCdLZD261222.shtml)
-
-+ [近四千无人陪伴未成年偷渡客滞留西班牙北非“飞地”](https://news.cctv.com/2026/12/22/ARTItoNdvVjnFlLJqLsAlSFA261222.shtml)
-
-+ [日本多方反对新版“安保三文件”：朝危险方向越走越远](https://news.cctv.com/2026/12/22/ARTIhbmrcRcouEKa7dez0Ai0261222.shtml)
-
-+ [美国务院批准近135亿美元对沙特、加拿大和英国军售](https://news.cctv.com/2026/12/22/ARTIK0xtI1HMzheclwUEk5G4261222.shtml)
-
-+ [中方呼吁停火止暴 加大对苏丹援助力度](https://news.cctv.com/2026/12/22/ARTI74yVyo6qtabtKvMFIen9261222.shtml)
 
