@@ -101,3 +101,31 @@
 
 + [千路以上 GB28181 监控怎么扛？多 ZLMediaKit 媒体节点负载均衡、单端口收流与断流自愈架构拆解](https://blog.csdn.net/Uvp28181/article/details/172828038)
 
++ [K8S部署kube-state-metrics + CAdvisor 并使用 Prometheus 监控 Kubernetes 指标（适用于k8s1.37.2版本）](https://blog.csdn.net/liu_chen_yang/article/details/172790452)
+
++ [【Python编程快速上手—让繁琐工作自动化】(让Python接手键盘和鼠标:从画一条螺旋线到自动填表)](https://blog.csdn.net/2401_87629362/article/details/172792908)
+
++ [AI数据库这事儿，我是从一句“活跃用户有多少“开始想明白的](https://blog.csdn.net/weixin_43151418/article/details/172828923)
+
++ [LitePan多网盘聚合：Docker Compose部署、WebDAV与STRM输出](https://blog.csdn.net/Dovis5884/article/details/172833661)
+
++ [手机远程电脑接蓝牙键鼠：三家远控软件谁最有性价比？](https://blog.csdn.net/qq_46987323/article/details/172843128)
+
++ [RabbitMQ 慢任务该给多少预取窗口？从报表导出算起](https://blog.csdn.net/2501_92769340/article/details/172795550)
+
++ [MPU6050 驱动从 Datasheet 到代码：寄存器逐行解析与 DMP 姿态解算](https://blog.csdn.net/sghtgjfhv/article/details/172789649)
+
++ [Chat2DB数据库客户端实战：Docker部署、自然语言生成SQL与查询验证的方法](https://blog.csdn.net/yunjianyue1314/article/details/172734096)
+
++ [本地 HTTPS 实践：mkcert + Nginx/OpenResty/Traefik 本地可信 HTTPS 方案](https://blog.csdn.net/sinat_15906013/article/details/172789180)
+
++ [HTTP 与 HTTPS 协议详解：从通信原理到安全机制，深入理解 Web 网络通信](https://blog.csdn.net/2201_75791683/article/details/172787757)
+
++ [Java Spring Boot 一套规范、健壮的统一 API 返回体封装方案 ResultData](https://blog.csdn.net/qq_44757034/article/details/172844115)
+
++ [让分组菜单回传行号和组号：react-native-popover-menu 的鸿蒙 PC React Native 适配](https://blog.csdn.net/2501_93573294/article/details/172840349)
+
++ [鸿蒙 PC Flutter 开发：system_state系统状态聚合与字段可用性](https://blog.csdn.net/2501_94163896/article/details/172836730)
+
++ [Playwright CLI 与 Cline 实战：从人肉命令行到自然语言驱动的浏览器自动化](https://blog.csdn.net/dj_798/article/details/172832163)
+

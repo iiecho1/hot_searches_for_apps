@@ -155,3 +155,9 @@
 
 + [以色列新政府首次批准在约旦河西岸扩建犹太人定居点](https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml)
 
++ [美“星舰”再次尝试发射塔捕获回收助推器和飞船](https://news.cctv.com/2026/12/22/ARTIg3PkYqHQ9PwiiUxe6CIm261222.shtml)
+
++ [安理会通过决议 推荐波拉德担任联合国代理秘书长](https://news.cctv.com/2026/12/22/ARTIB9TCd35StzWBLq7vVcbw261222.shtml)
+
++ [资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？](https://news.cctv.com/2026/12/22/ARTIViaSLcI4Gs051vjZAv1D261221.shtml)
+
