@@ -25,3 +25,25 @@
 
 + [耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业](https://m.ithome.com/html/1044927.htm)
 
++ [京东集团宣布向追觅科技注资](https://m.ithome.com/html/1045808.htm)
+
++ [12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token](https://m.ithome.com/html/1045534.htm)
+
++ [月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配](https://m.ithome.com/html/1045486.htm)
+
++ [不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网](https://m.ithome.com/html/1045449.htm)
+
++ [曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化](https://m.ithome.com/html/1045411.htm)
+
++ [阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员](https://m.ithome.com/html/1045545.htm)
+
++ [微软晒 Win11 今年改进：8GB 内存 PC 多任务提速 40%、任务栏支持四边贴靠等](https://m.ithome.com/html/1045425.htm)
+
++ [Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令](https://m.ithome.com/html/1045443.htm)
+
++ [Epic 喜加一：《我地麻》游戏免费领取](https://m.ithome.com/html/1045416.htm)
+
++ [(更新：活动已结束) 苹果 Apple 账户充值立享 10% 额外奖励，最高可充 1000 元](https://m.ithome.com/html/1045557.htm)
+
++ [顶流科技博主 MKBHD 停更 CEO 专访：点名苹果库克是“打太极终极高手”](https://m.ithome.com/html/1045551.htm)
+

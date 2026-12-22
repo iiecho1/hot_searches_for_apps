@@ -101,3 +101,27 @@
 
 + [从 26T 到 160T：一次 Elasticsearch 冷热分层扩容实战](https://blog.csdn.net/qq_46194511/article/details/172883448)
 
++ [【Linux网络】路由器凭什么知道数据包往哪发？从私有 IP、NAT 地址转换到路由选择机制深度解析](https://blog.csdn.net/2402_87731470/article/details/172436618)
+
++ [在鸿蒙 PC 上用 React Native 跨平台框架运行 expo-drag-drop-content-view（二）：真机运行与能力边界](https://blog.csdn.net/ldsweet/article/details/172794419)
+
++ [【AI应用】.NET Core 6 接入机器翻译接口实战：HMAC 签名、长文分片与配置加密](https://blog.csdn.net/lmy_520/article/details/172784638)
+
++ [【Python编程快速上手—让繁琐工作自动化】(让Python接手键盘和鼠标:从画一条螺旋线到自动填表)](https://blog.csdn.net/2401_87629362/article/details/172792908)
+
++ [Linux网络（加餐一）：为什么我们需要 HTTPS？搞懂对称加密、非对称加密与数据摘要](https://blog.csdn.net/Z2314246476/article/details/172623907)
+
++ [〖鸿蒙PC适配实战〗已有 C++ 库如何接入 ArkTS？Node-API 封装、CMake 构建与 HAP 调用验证](https://blog.csdn.net/2403_86779341/article/details/172885249)
+
++ [Laravel/rust-framework 工程评测｜Laravel for Rust 框架核心，Feature 开关与应用接入边界 L3 静态取证](https://blog.csdn.net/TunerT_TQ/article/details/172833278)
+
++ [Mistral 5 Nano（NemoChonk 95B-A7B）开源：95B 激活 6.7B，单卡 H100、1M 上下文](https://blog.csdn.net/qq616491978/article/details/172885228)
+
++ [工业级引擎与中间件全景图](https://blog.csdn.net/2503_92624912/article/details/172882601)
+
++ [mediamtx v1.23.0发布：集成 Web UI、支持 Debian 与 Ubuntu、MoQ draft 23、RTSP 隧道转发全面升级](https://blog.csdn.net/weixin_48502062/article/details/172893111)
+
++ [Windows 11 上 Codex 报 CreateProcessWithLogonW failed: 3，切换 MXC 后恢复](https://blog.csdn.net/x123355667/article/details/172883018)
+
++ [TDengine 流计算系列— 15 SESSION 会话窗口](https://blog.csdn.net/ticktick999/article/details/172892593)
+

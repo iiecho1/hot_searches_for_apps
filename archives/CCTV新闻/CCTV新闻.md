@@ -155,3 +155,15 @@
 
 + [马杜罗再次主张享有司法豁免权 要求美方撤销起诉](https://news.cctv.com/2026/12/18/ARTIjB9USmeYtMtG8TuAlq2F261218.shtml)
 
++ [俄方：有关俄参与制造塞军工厂爆炸的指控毫无依据](https://news.cctv.com/2026/12/23/ARTIK3pRUkRHc1tikuttHHKY261222.shtml)
+
++ [日本自卫队员疑被虐致死背后的旧日军“魅影”](https://news.cctv.com/2026/12/23/ARTInZxogNDW0W5P1gqYd3iL261222.shtml)
+
++ [内塔尼亚胡称离任前曾下令打伊朗](https://news.cctv.com/2026/12/23/ARTIyAiDZb8JIHNKsLOjHaHi261222.shtml)
+
++ [巴西就1964年军政府时期迫害9名中国公民正式道歉](https://news.cctv.com/2026/12/23/ARTIzokLATO2Zu3NhKe5Bva2261223.shtml)
+
++ [泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换](https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml)
+
++ [日本防卫大臣：会正视辞职呼声](https://news.cctv.com/2026/12/23/ARTIkaWsHnyG0kNMChQH8ECn261223.shtml)
+
