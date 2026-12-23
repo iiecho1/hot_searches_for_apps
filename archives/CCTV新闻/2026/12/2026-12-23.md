@@ -167,3 +167,11 @@
 
 + [日本防卫大臣：会正视辞职呼声](https://news.cctv.com/2026/12/23/ARTIkaWsHnyG0kNMChQH8ECn261223.shtml)
 
++ [日本东京一铁路线路发生列车脱轨事故 致4人受伤](https://news.cctv.com/2026/12/23/ARTIL1P8tatb79eJYHvFkkPT261223.shtml)
+
++ [国际空间站冷却系统发生故障 宇航员将紧急出舱维修](https://news.cctv.com/2026/12/23/ARTIszVQmEdEdRSORUthhXRT261223.shtml)
+
++ [俄外交部：日本积极向乌“输血”是公然不友好举措](https://news.cctv.com/2026/12/23/ARTIa7EXtpDqqXlnAcXxWpK0261223.shtml)
+
++ [塞尔维亚法院决定对前总理武切维奇实施最长30天羁押](https://news.cctv.com/2026/12/23/ARTIEUiEFOSedMmqrgsdJwYx261223.shtml)
+

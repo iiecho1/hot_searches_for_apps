@@ -21,3 +21,15 @@
 
 + [2026 年快结束了，大家今年买到最值的东西是什么？](https://www.v2ex.com/t/1266615)
 
++ [黑五订购的 Google AI Pro 突然被退款了](https://www.v2ex.com/t/1266707)
+
++ [你们真的分得清 ai 的强弱吗?](https://www.v2ex.com/t/1266813)
+
++ [看看大家的 gpt 都是什么时候注册的](https://www.v2ex.com/t/1266526)
+
++ [请问各位：冬天骑车怎么解决戴眼镜起雾的问题](https://www.v2ex.com/t/1266534)
+
++ [$99 年付 google pro 居然被退款了](https://www.v2ex.com/t/1266705)
+
++ [中专报志愿求建议，200 多分的成绩，到底该怎么选专业？](https://www.v2ex.com/t/1266530)
+
