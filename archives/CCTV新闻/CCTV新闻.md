@@ -189,3 +189,15 @@
 
 + [联合国拟筹集46亿美元满足巴勒斯坦人道需求](https://news.cctv.com/2026/12/23/ARTI7tuNKh4nVFWfWGGpsvgf261223.shtml)
 
++ [以总理：美若停止对以军援会有“严重问题”](https://news.cctv.com/2026/12/23/ARTI71P9fTgBGweInZ8ejL8O261223.shtml)
+
++ [吉尔吉斯斯坦总统选举竞选活动启动 9人获参选资格](https://news.cctv.com/2026/12/23/ARTIn5odicGT3Gs5Kskr1TkE261223.shtml)
+
++ [迈入2027年，中欧经贸如何开辟“向上向优”新局？](https://news.cctv.com/2026/12/23/ARTI4vETuyRFIybHroIxHT12261223.shtml)
+
++ [巴基斯坦称打死阿富汗境内19名“恐怖分子”](https://news.cctv.com/2026/12/23/ARTIYCb1635BHMdwsvAHJvCN261223.shtml)
+
++ [肯尼亚宣布本轮埃博拉疫情结束](https://news.cctv.com/2026/12/23/ARTIS7wZ0j3hXaYIZJAh5Fz8261223.shtml)
+
++ [限期两月离境 美国拟驱逐无绿卡索马里难民](https://news.cctv.com/2026/12/23/ARTIqTgj3r7vo7Up5VmmYe7k261223.shtml)
+

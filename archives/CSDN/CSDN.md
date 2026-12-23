@@ -161,3 +161,23 @@
 
 + [Proxmox VE异地管理实战：Windows同网段部署cpolar与固定HTTPS入口教程](https://blog.csdn.net/user340/article/details/172885063)
 
++ [服务全球 2 亿用户，SNOW 的千卡 GPU 集群如何接住 7 倍流量？](https://blog.csdn.net/m0_67392010/article/details/172892425)
+
++ [AI+金融：从智能客服到风险管理全链条](https://blog.csdn.net/vipxieliang/article/details/172829399)
+
++ [华为云 Go SDK v3 工程评测：`shouldRetry` 与 endpoint failover 的架构真相——重试循环存在，不等于写操作安全](https://blog.csdn.net/TunerT_TQ/article/details/172842377)
+
++ [多 Agent 记忆共享与上下文一致性：HLC 混合逻辑时钟、OR-Set 墓碑回收与 CAS 乐观锁持久化的 Spring Boot 生产级实战](https://blog.csdn.net/BADAO_LIUMANG_QIZHI/article/details/172889784)
+
++ [LingBot-Navi论文：从 3D Visual Token 到结构化空间记忆](https://blog.csdn.net/2301_79591615/article/details/171774005)
+
++ [09 | Langfuse v4 的 Prompt 怎么管才不会漂移：版本、label、缓存回退与 trace 关联](https://blog.csdn.net/u012470019/article/details/172654119)
+
++ [机器人什么时候该再问一次大模型？从宇树 G1 的抓取实验看 RUA](https://blog.csdn.net/LIUMAO99/article/details/172890467)
+
++ [HarmonyOS 7 底层原理溯源 09：分布式数据对象——像操作本地变量一样跨设备同步](https://blog.csdn.net/finally_vince/article/details/172499604)
+
++ [深入生产环境：HBase 四大核心特性如何支撑海量稀疏数据存储与高并发读写](https://blog.csdn.net/2402_83344867/article/details/172889103)
+
++ [Pandas 脚本不用推倒重写，云原生多模数据库 Lindorm 的计算引擎按 PySpark 接过去就能分布跑](https://blog.csdn.net/Database_Cool_/article/details/172890646)
+

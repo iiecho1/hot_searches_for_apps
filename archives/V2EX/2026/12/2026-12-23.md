@@ -47,3 +47,9 @@
 
 + [这次 115 只需 1800 就能开通长期高级会员](https://www.v2ex.com/t/1266830)
 
++ [A6API：每天可领 1000 万 token，万家商家比价，留言 ID 再加 1000 万](https://www.v2ex.com/t/1266936)
+
++ [[HyperAPI 中转站]的老友们来领鸡蛋了，评论留 ID，送$15 体验额度](https://www.v2ex.com/t/1266858)
+
++ [再一次被学历卡了](https://www.v2ex.com/t/1266890)
+

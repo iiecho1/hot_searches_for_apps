@@ -63,3 +63,27 @@
 
 + [华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止](https://m.ithome.com/html/1045919.htm)
 
++ [京东上线追觅清仓专题页，宣传“历史最低”](https://m.ithome.com/html/1046147.htm)
+
++ [微博 CEO 王高飞公开吐槽：Claude 这家公司真是太坏了](https://m.ithome.com/html/1046087.htm)
+
++ [《复仇者联盟 6》电影确认成漫威电影宇宙第二叙事终章，2028 回归单一宇宙](https://m.ithome.com/html/1046032.htm)
+
++ [无需刷机，外媒实测三星 Galaxy S26 Ultra 运行苹果 iOS 27](https://m.ithome.com/html/1046027.htm)
+
++ [今日宜休王腾谈“京东声明注资追觅”：雪中送炭相比锦上添花要难一万倍，创业后才深知资金、现金流的重要性](https://m.ithome.com/html/1045947.htm)
+
++ [人类航天史首次！SpaceX 星舰成功实现“双回收”，马斯克摘下“火箭技术的圣杯”](https://m.ithome.com/html/1046006.htm)
+
++ [支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App](https://m.ithome.com/html/1045994.htm)
+
++ [QQ 邮箱：微信里的重要资料，转发即可永久保存](https://m.ithome.com/html/1046374.htm)
+
++ [中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想](https://m.ithome.com/html/1045957.htm)
+
++ [实属罕见：苹果在韩国官网发布公告，承认 App Store 存在违法行为](https://m.ithome.com/html/1045985.htm)
+
++ [华为 nova 17 系列手机处理器信息曝光，View 阔直板有望首发麒麟 9015S 芯片](https://m.ithome.com/html/1046216.htm)
+
++ [英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了](https://m.ithome.com/html/1046012.htm)
+
