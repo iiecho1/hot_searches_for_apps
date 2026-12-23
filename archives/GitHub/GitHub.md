@@ -1,5 +1,5 @@
 ## GitHub 
-### 2026-12-23
+### 2026-12-24
 
 + [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 
@@ -7,11 +7,7 @@
 
 + [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
-+ [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-
 + [google/skills](https://github.com/google/skills)
-
-+ [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
 + [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 

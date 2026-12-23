@@ -1,5 +1,53 @@
 ## CCTV新闻 
-### 2026-12-23
+### 2026-12-24
+
++ [列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘](https://news.cctv.com/2026/12/24/ARTI2tO28DheSRsMa8T10QiW261223.shtml)
+
++ [以总理：美若停止对以军援会有“严重问题”](https://news.cctv.com/2026/12/23/ARTI71P9fTgBGweInZ8ejL8O261223.shtml)
+
++ [吉尔吉斯斯坦总统选举竞选活动启动 9人获参选资格](https://news.cctv.com/2026/12/23/ARTIn5odicGT3Gs5Kskr1TkE261223.shtml)
+
++ [迈入2027年，中欧经贸如何开辟“向上向优”新局？](https://news.cctv.com/2026/12/23/ARTI4vETuyRFIybHroIxHT12261223.shtml)
+
++ [巴基斯坦称打死阿富汗境内19名“恐怖分子”](https://news.cctv.com/2026/12/23/ARTIYCb1635BHMdwsvAHJvCN261223.shtml)
+
++ [肯尼亚宣布本轮埃博拉疫情结束](https://news.cctv.com/2026/12/23/ARTIS7wZ0j3hXaYIZJAh5Fz8261223.shtml)
+
++ [限期两月离境 美国拟驱逐无绿卡索马里难民](https://news.cctv.com/2026/12/23/ARTIqTgj3r7vo7Up5VmmYe7k261223.shtml)
+
++ [查获可卡因创纪录 法国面临毒品“危机”](https://news.cctv.com/2026/12/23/ARTIUytevncstQkZQYi3s2Xg261223.shtml)
+
++ [秘鲁泥石流冲击公路已造成至少28人死亡](https://news.cctv.com/2026/12/23/ARTIxzkxP94SdKmBFmPvH7WV261223.shtml)
+
++ [韩国计划将央行等174家机构迁离首尔](https://news.cctv.com/2026/12/23/ARTI1I4P05dUN9zfaY93XZ5M261223.shtml)
+
++ [夏季用电激增 秘鲁将宣布电网紧急状态](https://news.cctv.com/2026/12/23/ARTIqV6Cqt6RW3Ry4JRrpsk6261223.shtml)
+
++ [莫斯科：流光溢彩迎新年](https://photo.cctv.com/2026/12/23/PHOAoWDp01ex4gBydXgrNQCs261223.shtml)
+
++ [特朗普：以色列今后不再需要美国援助](https://news.cctv.com/2026/12/23/ARTIkxnbeV7USUHYWo1QQI0A261223.shtml)
+
++ [联合国拟筹集46亿美元满足巴勒斯坦人道需求](https://news.cctv.com/2026/12/23/ARTI7tuNKh4nVFWfWGGpsvgf261223.shtml)
+
++ [日本东京一铁路线路发生列车脱轨事故 致4人受伤](https://news.cctv.com/2026/12/23/ARTIL1P8tatb79eJYHvFkkPT261223.shtml)
+
++ [国际空间站冷却系统发生故障 宇航员将紧急出舱维修](https://news.cctv.com/2026/12/23/ARTIszVQmEdEdRSORUthhXRT261223.shtml)
+
++ [俄外交部：日本积极向乌“输血”是公然不友好举措](https://news.cctv.com/2026/12/23/ARTIa7EXtpDqqXlnAcXxWpK0261223.shtml)
+
++ [塞尔维亚法院决定对前总理武切维奇实施最长30天羁押](https://news.cctv.com/2026/12/23/ARTIEUiEFOSedMmqrgsdJwYx261223.shtml)
+
++ [俄方：有关俄参与制造塞军工厂爆炸的指控毫无依据](https://news.cctv.com/2026/12/23/ARTIK3pRUkRHc1tikuttHHKY261222.shtml)
+
++ [日本自卫队员疑被虐致死背后的旧日军“魅影”](https://news.cctv.com/2026/12/23/ARTInZxogNDW0W5P1gqYd3iL261222.shtml)
+
++ [内塔尼亚胡称离任前曾下令打伊朗](https://news.cctv.com/2026/12/23/ARTIyAiDZb8JIHNKsLOjHaHi261222.shtml)
+
++ [巴西就1964年军政府时期迫害9名中国公民正式道歉](https://news.cctv.com/2026/12/23/ARTIzokLATO2Zu3NhKe5Bva2261223.shtml)
+
++ [泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换](https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml)
+
++ [日本防卫大臣：会正视辞职呼声](https://news.cctv.com/2026/12/23/ARTIkaWsHnyG0kNMChQH8ECn261223.shtml)
 
 + [消息称日本防卫预算将连续第15年创新高](https://news.cctv.com/2026/12/22/ARTIpPRZKa39czPhxK0obTf0261222.shtml)
 
@@ -112,92 +160,4 @@
 + [世界人工智能合作组织进入实体化运行新阶段](https://news.cctv.com/2026/12/19/ARTIXs4z6wHKcIOHmeAgeQo3261219.shtml)
 
 + [新“安保三文件”出炉 日本扩军备武威胁世界](https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml)
-
-+ [心相近｜跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml)
-
-+ [委内瑞拉公布大规模特赦法令](https://news.cctv.com/2026/12/19/ARTIPK9DAdqO6a1fPn2POIMU261219.shtml)
-
-+ [世卫组织呼吁刚果（金）冲突地区停火以遏制埃博拉](https://news.cctv.com/2026/12/19/ARTIV29PgH8WAV0Qu5ckWOaR261219.shtml)
-
-+ [加拿大立法推动国防投资局转型为国有公司](https://news.cctv.com/2026/12/19/ARTIfwzj7tFxtttpgWAfYCUA261219.shtml)
-
-+ [帮派暴力持续升级 海地政府宣布三省延长紧急状态](https://news.cctv.com/2026/12/19/ARTIfHwNPi0bjxD9nM8qLyVV261219.shtml)
-
-+ [意大利一艘移民船触礁已致15人死亡 搜救工作仍在继续](https://news.cctv.com/2026/12/19/ARTIUlat3nION4kI049JYGsg261219.shtml)
-
-+ [有不法分子冒充使馆人员实施电信诈骗 中国驻比利时使馆紧急提醒](https://news.cctv.com/2026/12/19/ARTIeK8nGahtnl65V43xCQEs261219.shtml)
-
-+ [中国驻新潟总领馆提醒领区中国公民注意防范地震](https://news.cctv.com/2026/12/19/ARTIaRjiXmoP8U511SM2Xqby261219.shtml)
-
-+ [俄称日本军事化进程是显而易见的](https://news.cctv.com/2026/12/19/ARTIMOrSBPySZZx6ZD3fLAUj261219.shtml)
-
-+ [法国文化部：将推动非法所获文物归还相关法律实施](https://news.cctv.com/2026/12/19/ARTIzdEbuUekHOeAW1jLjEwr261219.shtml)
-
-+ [以媒称艾森科特将给哈马斯四个月时间解除武装](https://news.cctv.com/2026/12/19/ARTIUB28rfbz1MLm4hCbKpZG261219.shtml)
-
-+ [伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡](https://news.cctv.com/2026/12/19/ARTIqDZhWkv4DVeJYu0qtD41261219.shtml)
-
-+ [千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震](https://news.cctv.com/2026/12/18/ARTIuoNR9tZUb8OFjzPw4VgT261218.shtml)
-
-+ [韩国国防部及外交部抗议日方对独岛主权主张](https://news.cctv.com/2026/12/18/ARTI8v6jtCXvXCxQ9MbdpB49261218.shtml)
-
-+ [法国与丹麦签署意向书 拟在丹设立导弹组装和维修生产线](https://news.cctv.com/2026/12/18/ARTIj7mMaiRxVjtfAIRLetxV261218.shtml)
-
-+ [克里米亚大桥恢复铁路通行](https://news.cctv.com/2026/12/18/ARTIIEJA4FycDbT2bghhyVCU261218.shtml)
-
-+ [意大利兰佩杜萨岛附近一艘移民船触礁 已致14人死亡](https://news.cctv.com/2026/12/18/ARTI3rHDCDyWQfr1wJLlydS9261218.shtml)
-
-+ [菲前副总统莎拉：无计划参加2028年总统选举](https://news.cctv.com/2026/12/18/ARTIlWwB269YmIMtNzG2v4u6261218.shtml)
-
-+ [日本通过新版“安保三文件”](https://news.cctv.com/2026/12/18/ARTISXwNpHksniq1meUFp7o3261218.shtml)
-
-+ [韩国6名考生高考作弊被禁考10年](https://news.cctv.com/2026/12/18/ARTIbHtQrjjtWdSBYZw3fdz3261218.shtml)
-
-+ [马杜罗再次主张享有司法豁免权 要求美方撤销起诉](https://news.cctv.com/2026/12/18/ARTIjB9USmeYtMtG8TuAlq2F261218.shtml)
-
-+ [俄方：有关俄参与制造塞军工厂爆炸的指控毫无依据](https://news.cctv.com/2026/12/23/ARTIK3pRUkRHc1tikuttHHKY261222.shtml)
-
-+ [日本自卫队员疑被虐致死背后的旧日军“魅影”](https://news.cctv.com/2026/12/23/ARTInZxogNDW0W5P1gqYd3iL261222.shtml)
-
-+ [内塔尼亚胡称离任前曾下令打伊朗](https://news.cctv.com/2026/12/23/ARTIyAiDZb8JIHNKsLOjHaHi261222.shtml)
-
-+ [巴西就1964年军政府时期迫害9名中国公民正式道歉](https://news.cctv.com/2026/12/23/ARTIzokLATO2Zu3NhKe5Bva2261223.shtml)
-
-+ [泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换](https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml)
-
-+ [日本防卫大臣：会正视辞职呼声](https://news.cctv.com/2026/12/23/ARTIkaWsHnyG0kNMChQH8ECn261223.shtml)
-
-+ [日本东京一铁路线路发生列车脱轨事故 致4人受伤](https://news.cctv.com/2026/12/23/ARTIL1P8tatb79eJYHvFkkPT261223.shtml)
-
-+ [国际空间站冷却系统发生故障 宇航员将紧急出舱维修](https://news.cctv.com/2026/12/23/ARTIszVQmEdEdRSORUthhXRT261223.shtml)
-
-+ [俄外交部：日本积极向乌“输血”是公然不友好举措](https://news.cctv.com/2026/12/23/ARTIa7EXtpDqqXlnAcXxWpK0261223.shtml)
-
-+ [塞尔维亚法院决定对前总理武切维奇实施最长30天羁押](https://news.cctv.com/2026/12/23/ARTIEUiEFOSedMmqrgsdJwYx261223.shtml)
-
-+ [查获可卡因创纪录 法国面临毒品“危机”](https://news.cctv.com/2026/12/23/ARTIUytevncstQkZQYi3s2Xg261223.shtml)
-
-+ [秘鲁泥石流冲击公路已造成至少28人死亡](https://news.cctv.com/2026/12/23/ARTIxzkxP94SdKmBFmPvH7WV261223.shtml)
-
-+ [韩国计划将央行等174家机构迁离首尔](https://news.cctv.com/2026/12/23/ARTI1I4P05dUN9zfaY93XZ5M261223.shtml)
-
-+ [夏季用电激增 秘鲁将宣布电网紧急状态](https://news.cctv.com/2026/12/23/ARTIqV6Cqt6RW3Ry4JRrpsk6261223.shtml)
-
-+ [莫斯科：流光溢彩迎新年](https://photo.cctv.com/2026/12/23/PHOAoWDp01ex4gBydXgrNQCs261223.shtml)
-
-+ [特朗普：以色列今后不再需要美国援助](https://news.cctv.com/2026/12/23/ARTIkxnbeV7USUHYWo1QQI0A261223.shtml)
-
-+ [联合国拟筹集46亿美元满足巴勒斯坦人道需求](https://news.cctv.com/2026/12/23/ARTI7tuNKh4nVFWfWGGpsvgf261223.shtml)
-
-+ [以总理：美若停止对以军援会有“严重问题”](https://news.cctv.com/2026/12/23/ARTI71P9fTgBGweInZ8ejL8O261223.shtml)
-
-+ [吉尔吉斯斯坦总统选举竞选活动启动 9人获参选资格](https://news.cctv.com/2026/12/23/ARTIn5odicGT3Gs5Kskr1TkE261223.shtml)
-
-+ [迈入2027年，中欧经贸如何开辟“向上向优”新局？](https://news.cctv.com/2026/12/23/ARTI4vETuyRFIybHroIxHT12261223.shtml)
-
-+ [巴基斯坦称打死阿富汗境内19名“恐怖分子”](https://news.cctv.com/2026/12/23/ARTIYCb1635BHMdwsvAHJvCN261223.shtml)
-
-+ [肯尼亚宣布本轮埃博拉疫情结束](https://news.cctv.com/2026/12/23/ARTIS7wZ0j3hXaYIZJAh5Fz8261223.shtml)
-
-+ [限期两月离境 美国拟驱逐无绿卡索马里难民](https://news.cctv.com/2026/12/23/ARTIqTgj3r7vo7Up5VmmYe7k261223.shtml)
 
