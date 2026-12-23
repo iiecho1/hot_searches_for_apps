@@ -135,3 +135,29 @@
 
 + [让分组菜单回传行号和组号：react-native-popover-menu 的鸿蒙 PC React Native 适配](https://blog.csdn.net/2501_93573294/article/details/172840349)
 
++ [实时数据同步实操：用 KFS 连起两个金仓数据库，从部署到追平延迟](https://blog.csdn.net/qq_57761637/article/details/172795686)
+
++ [深入理解 OpenAI 的三代 API：从 Completions 到 Responses 的演进之路](https://blog.csdn.net/allway2/article/details/172920023)
+
++ [【LLM+ML复古】风险分类特征设计Agent](https://blog.csdn.net/qq_35812205/article/details/171438346)
+
++ [基于Docker + Nginx的网站部署含微信/支付宝支付接入](https://blog.csdn.net/2501_93361798/article/details/172932788)
+
++ [单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？](https://blog.csdn.net/Haozhongqing/article/details/172937608)
+
++ [ [爬虫实战] 爬取 Reddit 数据，为什么换了 IP 还是被封](https://blog.csdn.net/m0_73367097/article/details/172925805)
+
++ [Sentinel 第二篇｜流量控制：微服务的第一道流量防线](https://blog.csdn.net/2502_93799892/article/details/172795583)
+
++ [【C++ 基于微服务的即时通讯系统】消息转发子服务设计思想与会话成员数据层实现](https://blog.csdn.net/2503_91389547/article/details/172829417)
+
++ [电力系统——基于10机39节点的电力系统仿真（Matlab、Simulink仿真）](https://blog.csdn.net/2201_75454341/article/details/172941697)
+
++ [Docker从零到熟练的详细使用手册](https://blog.csdn.net/xiaoyi971520_3/article/details/161914973)
+
++ [基于无刷直流电机的电子机械制动执行器MATLAB模型（Simulink仿真实现）](https://blog.csdn.net/2301_77414277/article/details/172939706)
+
++ [Spring Boot 虚拟线程不生效排查：5 个配置点加一行启动参数验证](https://blog.csdn.net/weixin_71309014/article/details/172890234)
+
++ [Proxmox VE异地管理实战：Windows同网段部署cpolar与固定HTTPS入口教程](https://blog.csdn.net/user340/article/details/172885063)
+

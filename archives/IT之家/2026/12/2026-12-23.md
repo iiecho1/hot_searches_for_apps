@@ -47,3 +47,19 @@
 
 + [顶流科技博主 MKBHD 停更 CEO 专访：点名苹果库克是“打太极终极高手”](https://m.ithome.com/html/1045551.htm)
 
++ [小米 REDMI Note 18 Pro Max 手机发布：天玑 7550-Ultra 处理器、10080mAh 电池，国补 1784.15 元起](https://m.ithome.com/html/1045913.htm)
+
++ [华为第三款阔直板将至：nova 新机外观预测图曝光，有望采用三摄 + 长焦方案](https://m.ithome.com/html/1045854.htm)
+
++ [追觅俞浩回应注资：感谢东哥和京东，深刻反思、决不辜负每一份信任](https://m.ithome.com/html/1045926.htm)
+
++ [华为第三款阔直板手机来了，nova 17 View 命名确认](https://m.ithome.com/html/1045898.htm)
+
++ [国补到手价 1529.15 元起：小米 REDMI Note 18 Pro 手机发布，天玑 7300e-Ultra 芯片](https://m.ithome.com/html/1045915.htm)
+
++ [消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内库存”](https://m.ithome.com/html/1045866.htm)
+
++ [国补后到手价 1274.15 元起：小米 REDMI Note 18 标准版发布，8888mAh 大电池、7 英寸大屏](https://m.ithome.com/html/1045920.htm)
+
++ [华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止](https://m.ithome.com/html/1045919.htm)
+

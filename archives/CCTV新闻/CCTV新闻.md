@@ -175,3 +175,17 @@
 
 + [塞尔维亚法院决定对前总理武切维奇实施最长30天羁押](https://news.cctv.com/2026/12/23/ARTIEUiEFOSedMmqrgsdJwYx261223.shtml)
 
++ [查获可卡因创纪录 法国面临毒品“危机”](https://news.cctv.com/2026/12/23/ARTIUytevncstQkZQYi3s2Xg261223.shtml)
+
++ [秘鲁泥石流冲击公路已造成至少28人死亡](https://news.cctv.com/2026/12/23/ARTIxzkxP94SdKmBFmPvH7WV261223.shtml)
+
++ [韩国计划将央行等174家机构迁离首尔](https://news.cctv.com/2026/12/23/ARTI1I4P05dUN9zfaY93XZ5M261223.shtml)
+
++ [夏季用电激增 秘鲁将宣布电网紧急状态](https://news.cctv.com/2026/12/23/ARTIqV6Cqt6RW3Ry4JRrpsk6261223.shtml)
+
++ [莫斯科：流光溢彩迎新年](https://photo.cctv.com/2026/12/23/PHOAoWDp01ex4gBydXgrNQCs261223.shtml)
+
++ [特朗普：以色列今后不再需要美国援助](https://news.cctv.com/2026/12/23/ARTIkxnbeV7USUHYWo1QQI0A261223.shtml)
+
++ [联合国拟筹集46亿美元满足巴勒斯坦人道需求](https://news.cctv.com/2026/12/23/ARTI7tuNKh4nVFWfWGGpsvgf261223.shtml)
+
