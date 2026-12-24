@@ -1,5 +1,47 @@
 ## CCTV新闻 
-### 2026-12-24
+### 2026-12-25
+
++ [中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员](https://military.cctv.com/2026/12/25/ARTIwBioXsrWRX3PXtgJJFWP261224.shtml)
+
++ [朝鲜发布备忘录揭露日本加速转向战争国家罪行](https://news.cctv.com/2026/12/24/ARTIYqTnQfjA6GnP5L5bgoyC261224.shtml)
+
++ [从三重坐标，瞩望金砖“中国年”（望海楼）](https://news.cctv.com/2026/12/24/ARTIjcyY0MXUUnYspmHjqVOx261224.shtml)
+
++ [记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村](https://news.cctv.com/2026/12/24/ARTI7x9bVZIOUZHgKCfrjj4v261224.shtml)
+
++ [美收紧芯片出口管制得不偿失](https://news.cctv.com/2026/12/24/ARTIYcGNyr5mU7icy2lxk7yy261224.shtml)
+
++ [乌称美国启动停火监督机制 俄称对此不知情](https://news.cctv.com/2026/12/24/ARTIFWXhEA8oT9ddM3ht7h18261224.shtml)
+
++ [为回应欧盟制裁 俄罗斯禁止146名欧盟机构代表入境](https://news.cctv.com/2026/12/24/ARTIOeP7GvZeZgDe3QbotCQG261224.shtml)
+
++ [中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议](https://news.cctv.com/2026/12/24/ARTIeyd4AWi5bHTeVXKhQqfq261224.shtml)
+
++ [巴基斯坦否认阿富汗对巴境内目标实施空袭](https://news.cctv.com/2026/12/24/ARTIc8jqFfocREoD26Vpw0mJ261224.shtml)
+
++ [韩国“统一教”头目韩鹤子二审获刑2年4个月](https://news.cctv.com/2026/12/24/ARTIbKPePO2qBcggLJsflSVT261224.shtml)
+
++ [我驻墨尔本总领馆再次提醒中国公民节假日期间注意出行安全](https://news.cctv.com/2026/12/24/ARTII56ZMQnr47FQExN7rtGg261224.shtml)
+
++ [维森特·索托宣誓就任菲律宾副总统](https://news.cctv.com/2026/12/24/ARTIet8xKyiv3mCz5FlH8vvw261224.shtml)
+
++ [韩国前总统尹锡悦涉嫌违反《政治资金法》案终审被判无罪](https://news.cctv.com/2026/12/24/ARTIUVzVHM5R08b88ASGtFFk261224.shtml)
+
++ [持刀侵闯中国驻日使馆凶犯被判18个月监禁 缓刑4年](https://news.cctv.com/2026/12/24/ARTI4g9faLHCB00Nz0N202lP261224.shtml)
+
++ [俄国防部宣布24日至26日特别军事行动全线临时停火](https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml)
+
++ [尼泊尔新增认定541名泥石流灾害失联者死亡](https://news.cctv.com/2026/12/24/ARTIjqQDiZneAMykD9mnpDNC261224.shtml)
+
++ [乌拉圭宣布明年1月1日起对中国公民实施免签政策](https://news.cctv.com/2026/12/24/ARTIO3j8F1lJJEPHKAi2LeHn261224.shtml)
+
++ [南非发生一起枪击事件 至少9人死亡](https://news.cctv.com/2026/12/24/ARTI2Rh4AcuJD9Cg316P8320261224.shtml)
+
++ [泽连斯基：俄军对乌克兰发动大规模袭击](https://news.cctv.com/2026/12/24/ARTI5avqnZhZhiBNruhGOx8g261224.shtml)
+
++ [古特雷斯呼吁国际社会推动和平 加大人道主义援助力度](https://news.cctv.com/2026/12/24/ARTIzK2uSIF5NtdQAohFFRSG261223.shtml)
+
++ [俄方：若乌方违反节日停火 俄将作“大规模回应”](https://news.cctv.com/2026/12/24/ARTI6l4Latd8n8pkrNs9OAfs261223.shtml)
 
 + [列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘](https://news.cctv.com/2026/12/24/ARTI2tO28DheSRsMa8T10QiW261223.shtml)
 
@@ -118,86 +160,4 @@
 + [法国确定戴高乐机场旅客附加税额 用于还贷](https://news.cctv.com/2026/12/21/ARTIfmp5YGkdvMl9j0KQC5Zn261220.shtml)
 
 + [日本新版“安保三文件”引发国际社会坚决反对和强烈抗议](https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml)
-
-+ [日本多地民众集会反对政府借新版“安保三文件”扩军](https://news.cctv.com/2026/12/20/ARTIhO1DDTQm5Gr4K6DlIjZI261220.shtml)
-
-+ [心相近丨跨越大洋，感受中美青春之约的暖流](https://news.cctv.com/2026/12/20/ARTIxmqtlphG8r6iAplQrcol261220.shtml)
-
-+ [中国为推动包容性全球发展贡献重要力量（国际论坛）](https://news.cctv.com/2026/12/20/ARTIQLemKARKARtyqaGthOh4261220.shtml)
-
-+ [国际随笔丨日本新“安保三文件”暴露“再军事化”野心](https://news.cctv.com/2026/12/20/ARTIoVsebOyYFSIbDLhrCQeo261220.shtml)
-
-+ [日本自卫队员遭霸凌死亡事件更多细节曝光](https://news.cctv.com/2026/12/20/ARTIq3iSdAUx0rsEDsPrAcrq261220.shtml)
-
-+ [美国国防授权法案未在参议院通过](https://news.cctv.com/2026/12/20/ARTI7LoPzsQwHONlBb0RScsO261220.shtml)
-
-+ [俄方拘捕两名涉克里米亚破坏活动人员](https://news.cctv.com/2026/12/20/ARTIGOtN9dIoMDdS6p7qvE7j261220.shtml)
-
-+ [日本爱媛县发生列车与汽车相撞事故 致1人死亡](https://news.cctv.com/2026/12/20/ARTIDzJc7Q0Uwb2dwODAMXx2261220.shtml)
-
-+ [日本高滨核电站1号机组暂停运行 启动定期检修](https://news.cctv.com/2026/12/20/ARTIrQZq5zVhbaMo20ZWxUqY261220.shtml)
-
-+ [北美观察丨美国会拟追查对伊开战决策 战争权力之争再起](https://news.cctv.com/2026/12/20/ARTIqrJJObbPqHqWIFUU9LKe261220.shtml)
-
-+ [美军在东太平洋打击所谓“贩毒船” 三名幸存者获救](https://news.cctv.com/2026/12/20/ARTIRVtfUrnROpWGDuEZUnIj261220.shtml)
-
-+ [被指行为不端 剑桥大学校长暂停履行部分职责](https://news.cctv.com/2026/12/20/ARTIGdLGWdECeQ5n8C94ltHI261220.shtml)
-
-+ [土耳其东部发生5.7级地震　已展开大规模搜救](https://news.cctv.com/2026/12/20/ARTILtSUPvACrWDYMJTuzvOt261220.shtml)
-
-+ [孟加拉国安全部队与前总理哈西娜支持者冲突致5死](https://news.cctv.com/2026/12/20/ARTIodiunEFonqy2ZId7Bu2j261220.shtml)
-
-+ [东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？](https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml)
-
-+ [7名军人在俄军方医院火灾中死亡](https://news.cctv.com/2026/12/19/ARTIgo5m7P8aTRR3oL6rhb84261219.shtml)
-
-+ [苏林：永远铭记中国对越南抗法战争的宝贵支持](https://news.cctv.com/2026/12/19/ARTIdUxonva4E9gVmgS3wR2W261219.shtml)
-
-+ [德国一列车与汽车相撞 造成2人死亡](https://news.cctv.com/2026/12/19/ARTIEUBO5C4KVt5zacpJ4REx261219.shtml)
-
-+ [乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测](https://news.cctv.com/2026/12/19/ARTIhHRZBuIrshBBy6I1cNjI261219.shtml)
-
-+ [世界人工智能合作组织进入实体化运行新阶段](https://news.cctv.com/2026/12/19/ARTIXs4z6wHKcIOHmeAgeQo3261219.shtml)
-
-+ [新“安保三文件”出炉 日本扩军备武威胁世界](https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml)
-
-+ [俄国防部宣布24日至26日特别军事行动全线临时停火](https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml)
-
-+ [尼泊尔新增认定541名泥石流灾害失联者死亡](https://news.cctv.com/2026/12/24/ARTIjqQDiZneAMykD9mnpDNC261224.shtml)
-
-+ [乌拉圭宣布明年1月1日起对中国公民实施免签政策](https://news.cctv.com/2026/12/24/ARTIO3j8F1lJJEPHKAi2LeHn261224.shtml)
-
-+ [南非发生一起枪击事件 至少9人死亡](https://news.cctv.com/2026/12/24/ARTI2Rh4AcuJD9Cg316P8320261224.shtml)
-
-+ [泽连斯基：俄军对乌克兰发动大规模袭击](https://news.cctv.com/2026/12/24/ARTI5avqnZhZhiBNruhGOx8g261224.shtml)
-
-+ [古特雷斯呼吁国际社会推动和平 加大人道主义援助力度](https://news.cctv.com/2026/12/24/ARTIzK2uSIF5NtdQAohFFRSG261223.shtml)
-
-+ [俄方：若乌方违反节日停火 俄将作“大规模回应”](https://news.cctv.com/2026/12/24/ARTI6l4Latd8n8pkrNs9OAfs261223.shtml)
-
-+ [我驻墨尔本总领馆再次提醒中国公民节假日期间注意出行安全](https://news.cctv.com/2026/12/24/ARTII56ZMQnr47FQExN7rtGg261224.shtml)
-
-+ [维森特·索托宣誓就任菲律宾副总统](https://news.cctv.com/2026/12/24/ARTIet8xKyiv3mCz5FlH8vvw261224.shtml)
-
-+ [韩国前总统尹锡悦涉嫌违反《政治资金法》案终审被判无罪](https://news.cctv.com/2026/12/24/ARTIUVzVHM5R08b88ASGtFFk261224.shtml)
-
-+ [持刀侵闯中国驻日使馆凶犯被判18个月监禁 缓刑4年](https://news.cctv.com/2026/12/24/ARTI4g9faLHCB00Nz0N202lP261224.shtml)
-
-+ [朝鲜发布备忘录揭露日本加速转向战争国家罪行](https://news.cctv.com/2026/12/24/ARTIYqTnQfjA6GnP5L5bgoyC261224.shtml)
-
-+ [从三重坐标，瞩望金砖“中国年”（望海楼）](https://news.cctv.com/2026/12/24/ARTIjcyY0MXUUnYspmHjqVOx261224.shtml)
-
-+ [记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村](https://news.cctv.com/2026/12/24/ARTI7x9bVZIOUZHgKCfrjj4v261224.shtml)
-
-+ [美收紧芯片出口管制得不偿失](https://news.cctv.com/2026/12/24/ARTIYcGNyr5mU7icy2lxk7yy261224.shtml)
-
-+ [乌称美国启动停火监督机制 俄称对此不知情](https://news.cctv.com/2026/12/24/ARTIFWXhEA8oT9ddM3ht7h18261224.shtml)
-
-+ [为回应欧盟制裁 俄罗斯禁止146名欧盟机构代表入境](https://news.cctv.com/2026/12/24/ARTIOeP7GvZeZgDe3QbotCQG261224.shtml)
-
-+ [中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议](https://news.cctv.com/2026/12/24/ARTIeyd4AWi5bHTeVXKhQqfq261224.shtml)
-
-+ [巴基斯坦否认阿富汗对巴境内目标实施空袭](https://news.cctv.com/2026/12/24/ARTIc8jqFfocREoD26Vpw0mJ261224.shtml)
-
-+ [韩国“统一教”头目韩鹤子二审获刑2年4个月](https://news.cctv.com/2026/12/24/ARTIbKPePO2qBcggLJsflSVT261224.shtml)
 
