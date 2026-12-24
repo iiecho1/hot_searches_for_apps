@@ -49,3 +49,21 @@
 
 + [英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了](https://m.ithome.com/html/1046012.htm)
 
++ [小米雷军称中国手机市场“最离谱”，竞争复杂度和难度远超汽车行业](https://m.ithome.com/html/1046601.htm)
+
++ [全球限量「蝙蝠战车」正式亮相：极氪 001 蝙蝠侠套装外观公布，全系可选](https://m.ithome.com/html/1046300.htm)
+
++ [商务部回应 2 家在华日企被罚：擅自大量出口金属镓，共罚款超 5 亿元](https://m.ithome.com/html/1046184.htm)
+
++ [腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运](https://m.ithome.com/html/1046607.htm)
+
++ [理想高管谈追觅：现金流一断，什么故事都编不下去了，苟住才有机会](https://m.ithome.com/html/1046348.htm)
+
++ [蔚来李斌谈折叠方向盘：折叠起来干嘛，反对发布会表演型产品功能](https://m.ithome.com/html/1046389.htm)
+
++ [消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过](https://m.ithome.com/html/1046357.htm)
+
++ [华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情](https://m.ithome.com/html/1046606.htm)
+
++ [劳力士向中国用户发出数据泄露通知：姓名、身份证件、腕围等信息或受影响](https://m.ithome.com/html/1046458.htm)
+

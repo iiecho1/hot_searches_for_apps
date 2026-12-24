@@ -183,3 +183,21 @@
 
 + [持刀侵闯中国驻日使馆凶犯被判18个月监禁 缓刑4年](https://news.cctv.com/2026/12/24/ARTI4g9faLHCB00Nz0N202lP261224.shtml)
 
++ [朝鲜发布备忘录揭露日本加速转向战争国家罪行](https://news.cctv.com/2026/12/24/ARTIYqTnQfjA6GnP5L5bgoyC261224.shtml)
+
++ [从三重坐标，瞩望金砖“中国年”（望海楼）](https://news.cctv.com/2026/12/24/ARTIjcyY0MXUUnYspmHjqVOx261224.shtml)
+
++ [记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村](https://news.cctv.com/2026/12/24/ARTI7x9bVZIOUZHgKCfrjj4v261224.shtml)
+
++ [美收紧芯片出口管制得不偿失](https://news.cctv.com/2026/12/24/ARTIYcGNyr5mU7icy2lxk7yy261224.shtml)
+
++ [乌称美国启动停火监督机制 俄称对此不知情](https://news.cctv.com/2026/12/24/ARTIFWXhEA8oT9ddM3ht7h18261224.shtml)
+
++ [为回应欧盟制裁 俄罗斯禁止146名欧盟机构代表入境](https://news.cctv.com/2026/12/24/ARTIOeP7GvZeZgDe3QbotCQG261224.shtml)
+
++ [中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议](https://news.cctv.com/2026/12/24/ARTIeyd4AWi5bHTeVXKhQqfq261224.shtml)
+
++ [巴基斯坦否认阿富汗对巴境内目标实施空袭](https://news.cctv.com/2026/12/24/ARTIc8jqFfocREoD26Vpw0mJ261224.shtml)
+
++ [韩国“统一教”头目韩鹤子二审获刑2年4个月](https://news.cctv.com/2026/12/24/ARTIbKPePO2qBcggLJsflSVT261224.shtml)
+

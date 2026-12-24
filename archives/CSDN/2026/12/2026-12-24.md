@@ -147,3 +147,33 @@
 
 + [终端里的 Telegram 媒体搬运工 | tdl-next](https://blog.csdn.net/edwinjhlee/article/details/172889037)
 
++ [销售社交智能：客户说我再看看，AI客服该继续推荐吗](https://blog.csdn.net/weixin_74809706/article/details/172376356)
+
++ [Agent 落地智能客服：从意图识别到人机协作的完整实践](https://blog.csdn.net/sinat_41617212/article/details/172888134)
+
++ [从0实现基于LLM的微服务智能数据处理平台(11) Redis++ 的基本使用与连接池封装](https://blog.csdn.net/Face_FeaR/article/details/172981390)
+
++ [状态改了界面不动，在鸿蒙PC上开发 ArkUI 页面要补装饰器](https://blog.csdn.net/2602_96991452/article/details/172845793)
+
++ [JPEG 插件进不了 HAP，MoPic 图库在鸿蒙PC上开发 Qt 时改放 imageformats](https://blog.csdn.net/2501_93378409/article/details/172884820)
+
++ [Prompt Optimizer提示词优化实战：同模型对比短视频口播生成效果](https://blog.csdn.net/Z_oioihoii/article/details/172998237)
+
++ [UUID 短号截短后开始重复，Cordova 在鸿蒙PC上适配时按用途分开](https://blog.csdn.net/2601_94948006/article/details/172884720)
+
++ [Sentinel第四篇_熔断降级](https://blog.csdn.net/2502_93799892/article/details/172946968)
+
++ [Qt 信号与槽详解：自定义规范、参数传递与核心连接机制](https://blog.csdn.net/2603_95728536/article/details/172944720)
+
++ [导出文件写入失败，Qt 存量工程在鸿蒙PC上适配时改到沙箱](https://blog.csdn.net/u010805607/article/details/172844429)
+
++ [飞牛NAS部署ImgCompress 后，网页图片转PDF还能自由设置](https://blog.csdn.net/2602_94956987/article/details/173005057)
+
++ [窗口先出内容后到 在鸿蒙PC上适配 Electron 主进程](https://blog.csdn.net/2601_97310750/article/details/172845612)
+
++ [软件发布：从版本规划到回切回滚的完整实践](https://blog.csdn.net/AshleyCreek/article/details/172891336)
+
++ [Kimi K3.2 Flash深度拆解|开放权重Agent第一【独家解析】](https://blog.csdn.net/2601_96207100/article/details/172945857)
+
++ [OpenAI Voyager 首个模型 GPT-Ada：能设计芯片、操控机器人，普通用户能使用吗？](https://blog.csdn.net/2301_77931454/article/details/173004353)
+

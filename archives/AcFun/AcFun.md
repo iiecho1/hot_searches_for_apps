@@ -87,3 +87,51 @@
 
 + [明天是什么日子？](https://m.acfun.cn/v/?ac=49114031)
 
++ [听说今天是平安夜是吧](https://m.acfun.cn/v/?ac=49116464)
+
++ [ 圣 诞 特 辑 ~ 赌 你 会 跳](https://m.acfun.cn/v/?ac=49113751)
+
++ [答应你们的前屈！！！欢乐八点档-1872](https://m.acfun.cn/v/?ac=49116458)
+
++ [学习压力这么大吗【今天有什么好笑的 #2605】](https://m.acfun.cn/v/?ac=49116287)
+
++ [谁不想圣诞节出现在偶活现场急头白脸来一段可变三连【地偶金曲补全计划可変3連MIXをおぼえる歌】](https://m.acfun.cn/v/?ac=49116696)
+
++ [【柯基】《雪绒花》｜1959 年美国音乐剧《音乐之声》](https://m.acfun.cn/v/?ac=49115967)
+
++ [大闹天宫应该比这个简单（72）](https://m.acfun.cn/v/?ac=49116379)
+
++ [【东方】好き！雪！本気マジック~【上海&蓬莱 Ver. MMD】](https://m.acfun.cn/v/?ac=49115657)
+
++ [我只想说四个字请联系我](https://m.acfun.cn/v/?ac=49102060)
+
++ [Merry Christmas Mr.Lawrence](https://m.acfun.cn/v/?ac=49114612)
+
++ [交通事故20261224：交通车祸实例，提高安全驾驶意识](https://m.acfun.cn/v/?ac=49116007)
+
++ [[人声] [monaca:factory]グーパースター](https://m.acfun.cn/v/?ac=49115092)
+
++ [只为看野村万斋穿上女装跳舞，所以才有了这部电影！万字解析《阴阳师2 》P1](https://m.acfun.cn/v/?ac=49115553)
+
++ [卡点有点爽哦](https://m.acfun.cn/v/?ac=49115763)
+
++ [提前预热一下圣诞啵～](https://m.acfun.cn/v/?ac=49115697)
+
++ [史诗加强甘雨](https://m.acfun.cn/v/?ac=49116664)
+
++ [圣诞头像](https://m.acfun.cn/v/?ac=49116895)
+
++ [万蝎之王](https://m.acfun.cn/v/?ac=49108756)
+
++ [平安液进来打蕉](https://m.acfun.cn/v/?ac=49113775)
+
++ [【奧雷】把儿子当女儿养后果有多严重？养出了终极双面恶棍！](https://m.acfun.cn/v/?ac=49117053)
+
++ [[伴奏] [monaca:factory]グーパースタ](https://m.acfun.cn/v/?ac=49115082)
+
++ [当我逛商场遇到了前任](https://m.acfun.cn/v/?ac=49116040)
+
++ [【K】寄り酔い/倚醉](https://m.acfun.cn/v/?ac=49115102)
+
++ [qyqx vs 图哥](https://m.acfun.cn/v/?ac=49115143)
+

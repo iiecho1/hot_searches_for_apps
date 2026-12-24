@@ -77,3 +77,23 @@
 
 + [evanw/esbuild](https://github.com/evanw/esbuild)
 
++ [google-gemini/demolab](https://github.com/google-gemini/demolab)
+
++ [stablyai/orca](https://github.com/stablyai/orca)
+
++ [f/prompts.chat](https://github.com/f/prompts.chat)
+
++ [BerriAI/litellm](https://github.com/BerriAI/litellm)
+
++ [anthropics/skills](https://github.com/anthropics/skills)
+
++ [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+
++ [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
+
++ [pydantic/monty](https://github.com/pydantic/monty)
+
++ [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+
++ [x119/OpenIHU](https://github.com/x119/OpenIHU)
+
