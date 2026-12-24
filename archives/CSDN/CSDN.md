@@ -119,3 +119,31 @@
 
 + [【冷门操作系统】Kali Linux：一个默认 root、几百个工具、把构建脚本全部开源的发行版](https://blog.csdn.net/weixin_42350212/article/details/172882463)
 
++ [机器学习（03）：抽样、验证与数据泄漏](https://blog.csdn.net/2401_83830408/article/details/172949572)
+
++ [【人工智能驱动的电催化研究-22】科研问题建模与数据审计关卡](https://blog.csdn.net/2402_84593233/article/details/172924608)
+
++ [金仓数据库管理工具 KStudio 实战笔记，从连库到调试存储过程](https://blog.csdn.net/qq_57761637/article/details/172951501)
+
++ [有了 UniApp，再加一个微信小程序，还要做多少开发？](https://blog.csdn.net/zhouzhongyan/article/details/172794552)
+
++ [安全可靠名录数据库选型指南](https://blog.csdn.net/m0_55394328/article/details/172990726)
+
++ [本地优先、开源优先、会自己持续找方法的 A 股量化研究系统:liang](https://blog.csdn.net/skywalk8163/article/details/172950778)
+
++ [【Python极客项目编程】(用代码拨动虚拟吉他弦:揭秘Karplus-Strong算法,让Python弹出真实泛音与五声旋律)](https://blog.csdn.net/2401_87629362/article/details/172888582)
+
++ [HBase - 列族的高级配置：TTL、最大版本数、块大小优化](https://blog.csdn.net/qq_41187124/article/details/157683970)
+
++ [MCP OAuth 2.1 教程：Python 标准库实现 CIMD 注册、PKCE 与 audience 校验](https://blog.csdn.net/weixin_56622231/article/details/172892924)
+
++ [【通信】无人机-地面基地台集成网络的轨迹设计与带宽分配附Matlab实现](https://blog.csdn.net/qq_59747472/article/details/172996325)
+
++ [Muse 注册实录年龄验证扣了 6.73 元，我还以为是 6.7 欧元](https://blog.csdn.net/CaptureItTechnology/article/details/172843534)
+
++ [OpenHarmony 7.0 源码走读 65｜星闪 SLE：多一种承载，逻辑层不变](https://blog.csdn.net/jansin_love/article/details/172926893)
+
++ [Redis集群搭建](https://blog.csdn.net/suimingtao/article/details/169748844)
+
++ [终端里的 Telegram 媒体搬运工 | tdl-next](https://blog.csdn.net/edwinjhlee/article/details/172889037)
+

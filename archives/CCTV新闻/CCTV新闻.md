@@ -175,3 +175,11 @@
 
 + [俄方：若乌方违反节日停火 俄将作“大规模回应”](https://news.cctv.com/2026/12/24/ARTI6l4Latd8n8pkrNs9OAfs261223.shtml)
 
++ [我驻墨尔本总领馆再次提醒中国公民节假日期间注意出行安全](https://news.cctv.com/2026/12/24/ARTII56ZMQnr47FQExN7rtGg261224.shtml)
+
++ [维森特·索托宣誓就任菲律宾副总统](https://news.cctv.com/2026/12/24/ARTIet8xKyiv3mCz5FlH8vvw261224.shtml)
+
++ [韩国前总统尹锡悦涉嫌违反《政治资金法》案终审被判无罪](https://news.cctv.com/2026/12/24/ARTIUVzVHM5R08b88ASGtFFk261224.shtml)
+
++ [持刀侵闯中国驻日使馆凶犯被判18个月监禁 缓刑4年](https://news.cctv.com/2026/12/24/ARTI4g9faLHCB00Nz0N202lP261224.shtml)
+
