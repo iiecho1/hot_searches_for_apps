@@ -39,3 +39,41 @@
 
 + [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 
++ [mlflow/mlflow](https://github.com/mlflow/mlflow)
+
++ [pydantic/pydantic](https://github.com/pydantic/pydantic)
+
++ [apache/kafka](https://github.com/apache/kafka)
+
++ [solidjs/solid](https://github.com/solidjs/solid)
+
++ [sveltejs/svelte](https://github.com/sveltejs/svelte)
+
++ [golang/go](https://github.com/golang/go)
+
++ [dmlc/xgboost](https://github.com/dmlc/xgboost)
+
++ [vllm-project/vllm](https://github.com/vllm-project/vllm)
+
++ [n8n-io/n8n](https://github.com/n8n-io/n8n)
+
++ [electron/electron](https://github.com/electron/electron)
+
++ [eslint/eslint](https://github.com/eslint/eslint)
+
++ [ruvnet/RuView](https://github.com/ruvnet/RuView)
+
++ [gohugoio/hugo](https://github.com/gohugoio/hugo)
+
++ [mongodb/mongo](https://github.com/mongodb/mongo)
+
++ [keycloak/keycloak](https://github.com/keycloak/keycloak)
+
++ [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+
++ [appwrite/appwrite](https://github.com/appwrite/appwrite)
+
++ [mrdoob/three.js](https://github.com/mrdoob/three.js)
+
++ [evanw/esbuild](https://github.com/evanw/esbuild)
+

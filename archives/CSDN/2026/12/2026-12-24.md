@@ -101,3 +101,21 @@
 
 + [深入生产环境：HBase 四大核心特性如何支撑海量稀疏数据存储与高并发读写](https://blog.csdn.net/2402_83344867/article/details/172889103)
 
++ [Java 团队用低代码做企业系统，哪些能生成，哪些还得自己写？](https://blog.csdn.net/zhouzhongyan/article/details/172815325)
+
++ [【2026鸿蒙创新实践实录】把番茄钟做成“会转的声场“：鸿蒙空间音频产品化实录](https://blog.csdn.net/qq_35366330/article/details/172946243)
+
++ [Sentinel第三篇\_热点参数限流与限流算法](https://blog.csdn.net/2502_93799892/article/details/172846121)
+
++ [让分组菜单回传行号和组号：react-native-popover-menu 的鸿蒙 PC React Native 适配](https://blog.csdn.net/2501_93573294/article/details/172840349)
+
++ [Claude 新模型连分词器都不肯写：上周公告的铁闸，变成你屏幕上的弹窗](https://blog.csdn.net/wodekouwei/article/details/172893754)
+
++ [Docker从零到熟练的详细使用手册](https://blog.csdn.net/xiaoyi971520_3/article/details/161914973)
+
++ [电力系统——基于10机39节点的电力系统仿真（Matlab、Simulink仿真）](https://blog.csdn.net/2201_75454341/article/details/172941697)
+
++ [【组合导航】基于地磁/陀螺/弹道模型九状态全姿态EKF的旋转弹药地磁/MEMS陀螺姿态估计附Matlab实现](https://blog.csdn.net/qq_59747472/article/details/172948353)
+
++ [【冷门操作系统】Kali Linux：一个默认 root、几百个工具、把构建脚本全部开源的发行版](https://blog.csdn.net/weixin_42350212/article/details/172882463)
+

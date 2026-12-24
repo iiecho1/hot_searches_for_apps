@@ -161,3 +161,17 @@
 
 + [新“安保三文件”出炉 日本扩军备武威胁世界](https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml)
 
++ [俄国防部宣布24日至26日特别军事行动全线临时停火](https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml)
+
++ [尼泊尔新增认定541名泥石流灾害失联者死亡](https://news.cctv.com/2026/12/24/ARTIjqQDiZneAMykD9mnpDNC261224.shtml)
+
++ [乌拉圭宣布明年1月1日起对中国公民实施免签政策](https://news.cctv.com/2026/12/24/ARTIO3j8F1lJJEPHKAi2LeHn261224.shtml)
+
++ [南非发生一起枪击事件 至少9人死亡](https://news.cctv.com/2026/12/24/ARTI2Rh4AcuJD9Cg316P8320261224.shtml)
+
++ [泽连斯基：俄军对乌克兰发动大规模袭击](https://news.cctv.com/2026/12/24/ARTI5avqnZhZhiBNruhGOx8g261224.shtml)
+
++ [古特雷斯呼吁国际社会推动和平 加大人道主义援助力度](https://news.cctv.com/2026/12/24/ARTIzK2uSIF5NtdQAohFFRSG261223.shtml)
+
++ [俄方：若乌方违反节日停火 俄将作“大规模回应”](https://news.cctv.com/2026/12/24/ARTI6l4Latd8n8pkrNs9OAfs261223.shtml)
+
