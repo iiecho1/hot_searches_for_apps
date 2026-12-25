@@ -101,3 +101,23 @@
 
 + [计算机网络应用层：从域名到万维网](https://blog.csdn.net/nineteen_19sh/article/details/172884792)
 
++ [GPUWorks 接入 Kubernetes 实战，复用空闲 GPU 部署 Qwen3-8B](https://blog.csdn.net/CC1991_/article/details/173007061)
+
++ [【R14】重走五位发明者之路-CSDN课程报告](https://blog.csdn.net/jjjjjj_y/article/details/173059980)
+
++ [【驴友花雕】LibTV vs WorkBuddy：聚合型 AI 视频平台与职场智能体工作台的赛道解构与生态协作](https://blog.csdn.net/weixin_41659040/article/details/172928748)
+
++ [mediamtx v1.23.0发布：集成 Web UI、支持 Debian 与 Ubuntu、MoQ draft 23、RTSP 隧道转发全面升级](https://blog.csdn.net/weixin_48502062/article/details/172893111)
+
++ [TinyPro 2.0 正式发布：Vue 3 现代工具链、WebMCP 与双后端全面就绪](https://blog.csdn.net/OpenTiny/article/details/172944896)
+
++ [OpenAI Voyager 首个模型 GPT-Ada：能设计芯片、操控机器人，普通用户能使用吗？](https://blog.csdn.net/2301_77931454/article/details/173004353)
+
++ [打开 /api/feedback 我笑了：这界面没构建？——从零做 Web 全栈课设，彻底搞懂前后端分离、RESTful API、AJAX 与登录态](https://blog.csdn.net/beilinanjuzi/article/details/173060098)
+
++ [2026年12月国内 Coding Plan与API平台对比｜智谱、MiniMax、Kimi、字节火山引擎、DeepSeek、阿里百炼](https://blog.csdn.net/ab977a1081268482/article/details/173058182)
+
++ [RoboHarness-Zero：解偶机器人大脑和策略为体与魂](https://blog.csdn.net/yorkhunter/article/details/172558567)
+
++ [2027中小企业通信升级：智能语音机器人落地选型方案](https://blog.csdn.net/weixin_47312655/article/details/173055115)
+

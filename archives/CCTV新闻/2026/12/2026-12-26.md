@@ -159,3 +159,9 @@
 
 + [闪评丨欧洲被曝对美隐瞒乌军行动情报 跨大西洋裂痕加深](https://news.cctv.com/2026/12/22/ARTIDwInAbTBbRRmn1JnmUFD261221.shtml)
 
++ [苏丹军方称已击退来自快速支援部队的大规模袭击](https://news.cctv.com/2026/12/26/ARTIggKqDXdRnx5X3jwnvM84261226.shtml)
+
++ [中缅泰在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人 解救多名失联人员](https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml)
+
++ [芬兰称俄“巡航导弹”或无意进入其领空](https://news.cctv.com/2026/12/26/ARTI8hkFZife9gKHdm43edr4261225.shtml)
+
