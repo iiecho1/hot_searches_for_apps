@@ -161,3 +161,15 @@
 
 + [日本新版“安保三文件”引发国际社会坚决反对和强烈抗议](https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml)
 
++ [日本政府敲定2027财年预算 规模创历史新高](https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml)
+
++ [土耳其启动放弃俄制S-400防空系统进程](https://news.cctv.com/2026/12/25/ARTIrLcqSX045CQCRcxVOk8U261225.shtml)
+
++ [俄外交部无限期禁止16名外国人入境俄罗斯](https://news.cctv.com/2026/12/25/ARTItucKG7Ya7xtYTyvJwPAm261225.shtml)
+
++ [配合美国封锁措施 以色列据称正筹划对伊军事行动](https://news.cctv.com/2026/12/25/ARTINuYf3j1GM4z1w5Qfkjbu261225.shtml)
+
++ [闪评 | 俄乌开启节日停火 能否成为和平转机？](https://news.cctv.com/2026/12/25/ARTIGUjp6oxH5GGAiLpPYfoU261225.shtml)
+
++ [特朗普称将在几周内决定是否对古巴采取军事行动](https://news.cctv.com/2026/12/25/ARTI5DvkhIj9zJkDvXyWxZtE261225.shtml)
+
