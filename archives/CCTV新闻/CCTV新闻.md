@@ -1,5 +1,39 @@
 ## CCTV新闻 
-### 2026-12-25
+### 2026-12-26
+
++ [日本防卫预算连续15年创新高 鼓吹“新型作战方式”](https://news.cctv.com/2026/12/25/ARTINUb2WLN7U7dJRabYavxn261225.shtml)
+
++ [特写丨在土耳其感受“中文热”升温](https://news.cctv.com/2026/12/25/ARTIFYjq85pCygiy3w4evj83261225.shtml)
+
++ [土耳其国产五代战机“可汗”新原型机首飞](https://news.cctv.com/2026/12/25/ARTIfFecB79hQJ6zELaxpIeG261225.shtml)
+
++ [中使馆发布关于中国公民入境洪都拉斯的注意事项提醒](https://news.cctv.com/2026/12/25/ARTIXHG0UUwELfSXTGeDw9Yi261225.shtml)
+
++ [韩国海警称珍岛海域船舶碰撞事故暂不会造成大规模海洋污染](https://news.cctv.com/2026/12/25/ARTIMQjkdsHtQbs88481Kct0261225.shtml)
+
++ [“深海一号”船起航 执行中国大洋101航次科学考察任务](https://news.cctv.com/2026/12/25/ARTIJWet0lvjIFNY37UVVZOv261225.shtml)
+
++ [伊拉克领海内油轮连遭无人机袭击 损失数亿美元](https://news.cctv.com/2026/12/25/ARTIJZysuI318EeJkAqLPZsw261225.shtml)
+
++ [韩国西南部海域两船相撞造成重油泄漏](https://news.cctv.com/2026/12/25/ARTIoRqkqw1fJ9tbrY5ehkXB261225.shtml)
+
++ [特朗普称将通过北约向乌克兰提供“爱国者”拦截弹](https://news.cctv.com/2026/12/25/ARTITOa1tEnx9DJqQuT9dPbA261225.shtml)
+
++ [美加宇航员未完成空间站故障模块更换任务](https://news.cctv.com/2026/12/25/ARTIki2wbog8jUSDKwTrPjzT261225.shtml)
+
++ [古巴说反对特立尼达和多巴哥与古巴断交](https://news.cctv.com/2026/12/25/ARTIniSQabt69LaDZtF63aJB261225.shtml)
+
++ [日本政府敲定2027财年预算 规模创历史新高](https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml)
+
++ [土耳其启动放弃俄制S-400防空系统进程](https://news.cctv.com/2026/12/25/ARTIrLcqSX045CQCRcxVOk8U261225.shtml)
+
++ [俄外交部无限期禁止16名外国人入境俄罗斯](https://news.cctv.com/2026/12/25/ARTItucKG7Ya7xtYTyvJwPAm261225.shtml)
+
++ [配合美国封锁措施 以色列据称正筹划对伊军事行动](https://news.cctv.com/2026/12/25/ARTINuYf3j1GM4z1w5Qfkjbu261225.shtml)
+
++ [闪评 | 俄乌开启节日停火 能否成为和平转机？](https://news.cctv.com/2026/12/25/ARTIGUjp6oxH5GGAiLpPYfoU261225.shtml)
+
++ [特朗普称将在几周内决定是否对古巴采取军事行动](https://news.cctv.com/2026/12/25/ARTI5DvkhIj9zJkDvXyWxZtE261225.shtml)
 
 + [中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员](https://military.cctv.com/2026/12/25/ARTIwBioXsrWRX3PXtgJJFWP261224.shtml)
 
@@ -124,68 +158,4 @@
 + [资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？](https://news.cctv.com/2026/12/22/ARTIViaSLcI4Gs051vjZAv1D261221.shtml)
 
 + [闪评丨欧洲被曝对美隐瞒乌军行动情报 跨大西洋裂痕加深](https://news.cctv.com/2026/12/22/ARTIDwInAbTBbRRmn1JnmUFD261221.shtml)
-
-+ [闪评丨国防授权法案65年来或将首次受阻 美国两党在争什么？](https://news.cctv.com/2026/12/22/ARTI4XRIZk1fxPC9qD2dLJO8261221.shtml)
-
-+ [记者手记丨从“中国游”到“中国购”——韩国人的消费新选项](https://news.cctv.com/2026/12/21/ARTIm2IIyo9CW3VX48km9Z5F261221.shtml)
-
-+ [记者手记丨日本“安保三文件”落地 历史警钟再次敲响](https://news.cctv.com/2026/12/21/ARTIStGYGMS4gRpx82l1xipy261221.shtml)
-
-+ [马来西亚总理宣布内阁改组 扎希德辞去副总理职务](https://news.cctv.com/2026/12/21/ARTIUXKaDp6IjvizZ6bl3bZD261221.shtml)
-
-+ [塞尔维亚前总理武切维奇被捕](https://news.cctv.com/2026/12/21/ARTIKsWHpaeYM8P1ffhYq6gp261221.shtml)
-
-+ [欧洲被曝对美国隐瞒涉乌克兰作战计划情报](https://news.cctv.com/2026/12/21/ARTIDdjxUtxHm8GZkY1BN132261221.shtml)
-
-+ [换届在即 美国会共和党人“批量”批准人事提名](https://news.cctv.com/2026/12/21/ARTIpA3f3BV9q1tiVJ7NMQcq261221.shtml)
-
-+ [美“星舰”因地面推进剂系统泄漏推迟第16次试飞](https://news.cctv.com/2026/12/21/ARTI2wwaBuvNiboamycmKT52261221.shtml)
-
-+ [韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题](https://news.cctv.com/2026/12/21/ARTI4EN8I2Ck1GbEzY2eStvu261221.shtml)
-
-+ [菲律宾总统马科斯提名参议员索托担任副总统](https://news.cctv.com/2026/12/21/ARTIbSLkQuvvhWPwTCW7Pund261221.shtml)
-
-+ [世行上调2026年中国经济增速预期](https://news.cctv.com/2026/12/21/ARTINYFMIrUOnG8TjbU2u9gL261221.shtml)
-
-+ [厄瓜多尔强降雨已致85人死亡 逾30万人受影响](https://news.cctv.com/2026/12/21/ARTIryqszN0AaZh5vTpFcF6D261221.shtml)
-
-+ [伊朗称一艘油轮在霍尔木兹海峡以东触雷起火](https://news.cctv.com/2026/12/21/ARTIOg23fDvYtLbNEiHy3DJI261221.shtml)
-
-+ [伊朗政府机构将暂停办公一天以节约能源](https://news.cctv.com/2026/12/21/ARTIhqjbnTArFzKSyGUNDEI4261221.shtml)
-
-+ [布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？](https://news.cctv.com/2026/12/21/ARTIYR23m52Blxqd8cK45lGk261221.shtml)
-
-+ [黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使](https://news.cctv.com/2026/12/21/ARTIA8h7Ox5tGL7sLxq9p47Y261221.shtml)
-
-+ [法国确定戴高乐机场旅客附加税额 用于还贷](https://news.cctv.com/2026/12/21/ARTIfmp5YGkdvMl9j0KQC5Zn261220.shtml)
-
-+ [日本新版“安保三文件”引发国际社会坚决反对和强烈抗议](https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml)
-
-+ [日本政府敲定2027财年预算 规模创历史新高](https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml)
-
-+ [土耳其启动放弃俄制S-400防空系统进程](https://news.cctv.com/2026/12/25/ARTIrLcqSX045CQCRcxVOk8U261225.shtml)
-
-+ [俄外交部无限期禁止16名外国人入境俄罗斯](https://news.cctv.com/2026/12/25/ARTItucKG7Ya7xtYTyvJwPAm261225.shtml)
-
-+ [配合美国封锁措施 以色列据称正筹划对伊军事行动](https://news.cctv.com/2026/12/25/ARTINuYf3j1GM4z1w5Qfkjbu261225.shtml)
-
-+ [闪评 | 俄乌开启节日停火 能否成为和平转机？](https://news.cctv.com/2026/12/25/ARTIGUjp6oxH5GGAiLpPYfoU261225.shtml)
-
-+ [特朗普称将在几周内决定是否对古巴采取军事行动](https://news.cctv.com/2026/12/25/ARTI5DvkhIj9zJkDvXyWxZtE261225.shtml)
-
-+ [韩国海警称珍岛海域船舶碰撞事故暂不会造成大规模海洋污染](https://news.cctv.com/2026/12/25/ARTIMQjkdsHtQbs88481Kct0261225.shtml)
-
-+ [“深海一号”船起航 执行中国大洋101航次科学考察任务](https://news.cctv.com/2026/12/25/ARTIJWet0lvjIFNY37UVVZOv261225.shtml)
-
-+ [伊拉克领海内油轮连遭无人机袭击 损失数亿美元](https://news.cctv.com/2026/12/25/ARTIJZysuI318EeJkAqLPZsw261225.shtml)
-
-+ [韩国西南部海域两船相撞造成重油泄漏](https://news.cctv.com/2026/12/25/ARTIoRqkqw1fJ9tbrY5ehkXB261225.shtml)
-
-+ [特朗普称将通过北约向乌克兰提供“爱国者”拦截弹](https://news.cctv.com/2026/12/25/ARTITOa1tEnx9DJqQuT9dPbA261225.shtml)
-
-+ [日本防卫预算连续15年创新高 鼓吹“新型作战方式”](https://news.cctv.com/2026/12/25/ARTIp1c91bm70pJmHK4bTuln261225.shtml)
-
-+ [美加宇航员未完成空间站故障模块更换任务](https://news.cctv.com/2026/12/25/ARTIki2wbog8jUSDKwTrPjzT261225.shtml)
-
-+ [古巴说反对特立尼达和多巴哥与古巴断交](https://news.cctv.com/2026/12/25/ARTIniSQabt69LaDZtF63aJB261225.shtml)
 
