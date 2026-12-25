@@ -173,3 +173,19 @@
 
 + [特朗普称将在几周内决定是否对古巴采取军事行动](https://news.cctv.com/2026/12/25/ARTI5DvkhIj9zJkDvXyWxZtE261225.shtml)
 
++ [韩国海警称珍岛海域船舶碰撞事故暂不会造成大规模海洋污染](https://news.cctv.com/2026/12/25/ARTIMQjkdsHtQbs88481Kct0261225.shtml)
+
++ [“深海一号”船起航 执行中国大洋101航次科学考察任务](https://news.cctv.com/2026/12/25/ARTIJWet0lvjIFNY37UVVZOv261225.shtml)
+
++ [伊拉克领海内油轮连遭无人机袭击 损失数亿美元](https://news.cctv.com/2026/12/25/ARTIJZysuI318EeJkAqLPZsw261225.shtml)
+
++ [韩国西南部海域两船相撞造成重油泄漏](https://news.cctv.com/2026/12/25/ARTIoRqkqw1fJ9tbrY5ehkXB261225.shtml)
+
++ [特朗普称将通过北约向乌克兰提供“爱国者”拦截弹](https://news.cctv.com/2026/12/25/ARTITOa1tEnx9DJqQuT9dPbA261225.shtml)
+
++ [日本防卫预算连续15年创新高 鼓吹“新型作战方式”](https://news.cctv.com/2026/12/25/ARTIp1c91bm70pJmHK4bTuln261225.shtml)
+
++ [美加宇航员未完成空间站故障模块更换任务](https://news.cctv.com/2026/12/25/ARTIki2wbog8jUSDKwTrPjzT261225.shtml)
+
++ [古巴说反对特立尼达和多巴哥与古巴断交](https://news.cctv.com/2026/12/25/ARTIniSQabt69LaDZtF63aJB261225.shtml)
+
