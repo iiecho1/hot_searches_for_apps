@@ -173,3 +173,17 @@
 
 + [英国新禁烟法新年生效 违者最低罚200英镑](https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml)
 
++ [韩国启动核潜艇建造程序](https://news.cctv.com/2026/12/26/ARTIP9UTxyrOkNrmHX8mWaLp261226.shtml)
+
++ [专访丨军备扩张只会让日本更不安全——访日本上智大学教授中野晃一](https://news.cctv.com/2026/12/26/ARTIvDXHlbScnIFynRPCOrzx261226.shtml)
+
++ [巴拉圭已有至少28人死于暴雨和洪水](https://news.cctv.com/2026/12/26/ARTI761iQ78gNRlDvTW9Xlnu261226.shtml)
+
++ [普京说确保经济稳定是俄政府今年最主要成绩](https://news.cctv.com/2026/12/26/ARTIFXAd2H5KCQG0uOLtTJa4261226.shtml)
+
++ [30摄氏度 以色列特拉维夫冬季高温刷新百年纪录](https://news.cctv.com/2026/12/26/ARTIBfKGnW63cZVIJYmj5tmh261226.shtml)
+
++ [厄瓜多尔北部沿海遭强降雨已致8人死亡](https://news.cctv.com/2026/12/26/ARTIboZ39q2TvuKO0hsk1SSZ261226.shtml)
+
++ [巴西一养老院发生火灾 已致13人死亡](https://news.cctv.com/2026/12/26/ARTIjTz1OOvZTnFtAz4TBFhk261226.shtml)
+

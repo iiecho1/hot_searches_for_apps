@@ -139,3 +139,33 @@
 
 + [10. 软件设计&架构-架构设计-数据库-6.金融分布式事务数据库白皮书解读](https://blog.csdn.net/princemilo/article/details/172690276)
 
++ [大模型训练实战：数据处理、预训练、参数高效微调与强化学习](https://blog.csdn.net/philosophyatmath/article/details/172950119)
+
++ [容器中的 JVM：Spring Boot 内存精细化与 GC 策略](https://blog.csdn.net/vipxieliang/article/details/173046885)
+
++ [Prometheus跨主机监控：Linux Node Exporter部署与远程指标抓取实战](https://blog.csdn.net/baronbool/article/details/173059976)
+
++ [OceanBase 树形两阶段提交仿真：消息从 24 条减到 8 条，为什么迁移后反而更慢？](https://blog.csdn.net/2401_82503472/article/details/173044240)
+
++ [R12_course_report](https://blog.csdn.net/2602_97664111/article/details/173101317)
+
++ [HarmonyOS 应用开发实用功能全解析：从声明式 UI 到实战落地](https://blog.csdn.net/beautifulmemory/article/details/173003284)
+
++ [Kallipolis：构建 C++/Qt Agent - 权限控制（Permissions）04 确认框回路：单次授权、fail-closed 与复核](https://blog.csdn.net/flyfish1986/article/details/172989401)
+
++ [核对 gzip 往返与 CRC32 的字节结果：react-native-nitro-zlib 的鸿蒙 PC React Native 适配](https://blog.csdn.net/2501_93573294/article/details/173101857)
+
++ [让动画在鸿蒙 PC 窗口里放映：lottie 三方库适配的 Flutter 跨平台框架播放记](https://blog.csdn.net/2601_95131637/article/details/173059815)
+
++ [电力组态编辑器功能全景](https://blog.csdn.net/qingxinziran007/article/details/173047356)
+
++ [Go 后端登录认证实践：bcrypt、JWT 与 Gin 中间件](https://blog.csdn.net/2403_87943735/article/details/173057621)
+
++ [80天计划第6天：Unity数字孪生实战：从C#到JSON的数据打通六台充电桩实时变色，数据驱动全链路跑通](https://blog.csdn.net/qq_53797018/article/details/173058918)
+
++ [条码标签在鸿蒙 PC 上打印前夜：barcode_widget 三方库适配的 Flutter 跨平台框架标签实验](https://blog.csdn.net/dgw25sf/article/details/173059885)
+
++ [腾讯 Hy4.1 Flash 开源：220B 只激活 12B、1M 上下文，前端生成真能打吗？](https://blog.csdn.net/qq_30110433/article/details/173048281)
+
++ [多机房/多集中监控系统：分布式机房运维的技术实践与能力解析](https://blog.csdn.net/oLiGuangZhi1/article/details/173055137)
+
