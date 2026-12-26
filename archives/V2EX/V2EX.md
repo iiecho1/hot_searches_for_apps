@@ -47,3 +47,11 @@
 
 + [2027 年 anthropic 的结局会是怎么样？](https://www.v2ex.com/t/1267759)
 
++ [AI 时代的暴论：大专生+AI &gt; 985](https://www.v2ex.com/t/1267806)
+
++ [现在有些中转是真不老实啊](https://www.v2ex.com/t/1267722)
+
++ [兄弟们，我还是购买了 115 永 v](https://www.v2ex.com/t/1267776)
+
++ [各位娃爸，都给娃买了啥保险](https://www.v2ex.com/t/1267752)
+

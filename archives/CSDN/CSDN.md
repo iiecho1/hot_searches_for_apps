@@ -169,3 +169,47 @@
 
 + [多机房/多集中监控系统：分布式机房运维的技术实践与能力解析](https://blog.csdn.net/oLiGuangZhi1/article/details/173055137)
 
++ [仓库与原生依赖决定 Heroic 在鸿蒙PC上适配 Electron 的壳层路线](https://blog.csdn.net/2602_96991463/article/details/172950260)
+
++ [尖峰神经网络：当神经元学会说“事件“](https://blog.csdn.net/2604_97288100/article/details/173002821)
+
++ [【Redis 使用与原理①】从键值模型到 String：把缓存、计数与过期时间讲清楚](https://blog.csdn.net/weixin_64304261/article/details/172997377)
+
++ [花雕动手做｜AI 自己排障，方屏长出「战机中控板」：ESP-Mosaico 深度解析](https://blog.csdn.net/weixin_41659040/article/details/172986530)
+
++ [用 AI 开发 Windows 运维小工具，从需求到 exe 实战演示制作恶意软件处理及C盘爆红处理](https://blog.csdn.net/WannaHaha/article/details/173054838)
+
++ [从0实现基于LLM的微服务智能数据处理平台(12) ODB 的基本使用与 MySQL 数据库操作封装](https://blog.csdn.net/Face_FeaR/article/details/173052183)
+
++ [【Linux网络】路由器知道下一跳 IP 后，数据是怎么发出去的？从以太网帧到 ARP 协议解析原理](https://blog.csdn.net/2402_87731470/article/details/173059262)
+
++ [免费远控怎么选？2027三家远程软件权益对账，为什么我最后选择ToDesk](https://blog.csdn.net/zzztutu/article/details/173000766)
+
++ [我开源了一款 Windows 本地 Markdown 编辑器 Flowmd：四视图 + 原生 .mdz 归档](https://blog.csdn.net/weixin_44762713/article/details/172982437)
+
++ [HarmonyOS7 的 UIPickerComponent：自己写一个 3D 滚轮](https://blog.csdn.net/qq_42055933/article/details/173004140)
+
++ [几何学的基石：欧几里得的五大公设](https://blog.csdn.net/howard2005/article/details/172992839)
+
++ [安全可靠名录数据库选型指南](https://blog.csdn.net/m0_55394328/article/details/172990726)
+
++ [C# 如何只读取 Excel 筛选后的可见数据？](https://blog.csdn.net/SunnyDays1011/article/details/173056596)
+
++ [用 Qt 在鸿蒙PC上开发 FocusList 时处理 CSV 的 BOM 与转义](https://blog.csdn.net/u010805607/article/details/173058920)
+
++ [GPT-6.3 Astra 与 Gemini 4 Neon 深度对比：架构、评测、成本与接入实战全解析](https://blog.csdn.net/Copy2AI/article/details/173060094)
+
++ [具身智能实时VLA之WM4VLA详解：让机器人按执行时的未来画面规划](https://blog.csdn.net/m_aigc2022/article/details/172321115)
+
++ [宝塔面板精简套件怎么装？只留需要的 Nginx、PHP 和数据库](https://blog.csdn.net/FGY582490576/article/details/173059807)
+
++ [独显电脑关闭显示器后向日葵容易断线？先分清显示问题还是整机冻结](https://blog.csdn.net/weixin_41697242/article/details/173056273)
+
++ [Python GUI 开发全景报告：Tkinter、PyGObject、PyQt、PySide、Kivy、wxPython 与 DearPyGui 深度对比与实践](https://blog.csdn.net/blog_programb/article/details/172949982)
+
++ [怎么验收 AI 生成的测试用例？用 Python 做 Pairwise 查漏，7 条用例漏了 5 组](https://blog.csdn.net/qq_44674766/article/details/173052255)
+
++ [如何对接电力组态编辑器](https://blog.csdn.net/qingxinziran007/article/details/173048400)
+
++ [平板型人脸识别终端适用于门禁、考勤、梯控、闸机、访客联动等场景](https://blog.csdn.net/FDFDGFD/article/details/173057935)
+

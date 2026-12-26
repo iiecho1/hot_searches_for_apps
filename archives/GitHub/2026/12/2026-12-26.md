@@ -31,3 +31,17 @@
 
 + [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
++ [google/or-tools](https://github.com/google/or-tools)
+
++ [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
+
++ [future-agi/future-agi](https://github.com/future-agi/future-agi)
+
++ [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+
++ [meta/astryx](https://github.com/meta/astryx)
+
++ [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)
+
++ [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+

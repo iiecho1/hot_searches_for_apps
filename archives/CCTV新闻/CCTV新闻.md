@@ -187,3 +187,11 @@
 
 + [巴西一养老院发生火灾 已致13人死亡](https://news.cctv.com/2026/12/26/ARTIjTz1OOvZTnFtAz4TBFhk261226.shtml)
 
++ [日本新版“安保三文件”的三重危险转向（环球热点）](https://news.cctv.com/2026/12/26/ARTI5xP9Kb3jNbr3rcgCj4Sq261226.shtml)
+
++ [巴西研究人员发现曾被认为灭绝的珍稀树种](https://news.cctv.com/2026/12/26/ARTIYiOS3KbHZ84BVvxCeMCx261226.shtml)
+
++ [受厄尔尼诺影响 部分非洲国家出现恶劣天气](https://news.cctv.com/2026/12/26/ARTIfAcbs54k3OPfRz6yNAlP261226.shtml)
+
++ [苏丹指责埃塞俄比亚参与对苏军事行动 埃塞否认](https://news.cctv.com/2026/12/26/ARTIIib6EoJ2G0yrn3l84kps261226.shtml)
+
