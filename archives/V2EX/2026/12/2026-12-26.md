@@ -21,3 +21,15 @@
 
 + [有哪些第三方平台购买 deepseek token 值得推荐?](https://www.v2ex.com/t/1267566)
 
++ [我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码](https://www.v2ex.com/t/1267636)
+
++ [关于个人的一些内容](https://www.v2ex.com/t/1267650)
+
++ [分享下觉得非常好用的 眼镜清洁纸](https://www.v2ex.com/t/1267482)
+
++ [自己搓了个 wechat-mcp，但发现 GitHub 上同类全被律师函干掉了，这种东西怎么玩比较合理？](https://www.v2ex.com/t/1267497)
+
++ [公司 All in AI 后，一切变得光怪陆离。](https://www.v2ex.com/t/1267622)
+
++ [做了一个工位养生 app。送码](https://www.v2ex.com/t/1267623)
+

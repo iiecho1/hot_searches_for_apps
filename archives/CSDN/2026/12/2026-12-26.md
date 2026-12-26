@@ -121,3 +121,21 @@
 
 + [2027中小企业通信升级：智能语音机器人落地选型方案](https://blog.csdn.net/weixin_47312655/article/details/173055115)
 
++ [2026年12月模拟器横评：MuMu、雷电、蓝叠，金铲铲、火影、传奇、无尽冬日挨个验了一遍](https://blog.csdn.net/2401_86326742/article/details/173059781)
+
++ [吸附式爬壁机器人cad＋设计说明书＋三维图](https://blog.csdn.net/kejigongjiang/article/details/172949114)
+
++ [电力系统——基于10机39节点的电力系统仿真（Matlab、Simulink仿真）](https://blog.csdn.net/2201_75454341/article/details/172941697)
+
++ [有没有使用 P2P 来实现内网穿透远程登录的工具或者开源项目？](https://blog.csdn.net/qq974816077/article/details/173043807)
+
++ [虚幻引擎6框架重构前瞻](https://blog.csdn.net/m0_46375865/article/details/172945459)
+
++ [表达式在鸿蒙 PC 上画出曲线：math_expressions 三方库适配的 Flutter 跨平台框架解析链路](https://blog.csdn.net/dgw25sf/article/details/173066022)
+
++ [日历摊在鸿蒙 PC 桌面上：table_calendar 三方库适配的 Flutter 跨平台框架交互取舍](https://blog.csdn.net/sdf56g99988/article/details/173059903)
+
++ [【IoTDB】数据库选型指南：IoTDB的工业时序定位与DolphinDB的分布式定位](https://blog.csdn.net/Morse_Chen/article/details/172949898)
+
++ [10. 软件设计&架构-架构设计-数据库-6.金融分布式事务数据库白皮书解读](https://blog.csdn.net/princemilo/article/details/172690276)
+

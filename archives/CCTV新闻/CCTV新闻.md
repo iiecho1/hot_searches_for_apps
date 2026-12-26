@@ -165,3 +165,11 @@
 
 + [芬兰称俄“巡航导弹”或无意进入其领空](https://news.cctv.com/2026/12/26/ARTI8hkFZife9gKHdm43edr4261225.shtml)
 
++ [美军售欧洲买单 欧内部对军援乌克兰存分歧](https://news.cctv.com/2026/12/26/ARTIeeLNwOHZJCaKKHiVF7tQ261226.shtml)
+
++ [以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事](https://news.cctv.com/2026/12/26/ARTIDbhQVP2vWcui08Qmw8w7261226.shtml)
+
++ [伊拉克军方查获74枚“伊斯兰国”遗留火箭弹](https://news.cctv.com/2026/12/26/ARTIwSvIEWd5MVeQNWBrHyQE261226.shtml)
+
++ [英国新禁烟法新年生效 违者最低罚200英镑](https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml)
+
