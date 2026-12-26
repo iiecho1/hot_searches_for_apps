@@ -101,3 +101,23 @@
 
 + [Go 后端登录认证实践：bcrypt、JWT 与 Gin 中间件](https://blog.csdn.net/2403_87943735/article/details/173057621)
 
++ [【人工智能驱动的电催化研究-22】科研问题建模与数据审计关卡](https://blog.csdn.net/2402_84593233/article/details/172924608)
+
++ [【驴友花雕】剪映之后，AI 剪辑正在换赛道：2027 初学者该学‘操作’还是‘描述’？](https://blog.csdn.net/weixin_41659040/article/details/172891749)
+
++ [llama.cpp完全指南_CPU推理大模型](https://blog.csdn.net/2302_78391795/article/details/173052852)
+
++ [百万行 CSV 谁处理得更快？pandas、Polars、原生 csv 同场实测](https://blog.csdn.net/2403_86779341/article/details/173107589)
+
++ [卡片在指尖轮播成电影：card_swiper 三方库的鸿蒙 PC 与 Flutter 跨平台框架实践](https://blog.csdn.net/weixin_52908342/article/details/173107654)
+
++ [从冯诺依曼到进程调度：读懂 Linux 进程](https://blog.csdn.net/2502_93816203/article/details/173004459)
+
++ [Spark - Spark 的生态体系与核心组件整体介绍](https://blog.csdn.net/qq_41187124/article/details/157696461)
+
++ [华为交换机配置审计与合规检查：构建可验证、可追溯、零偏差的网络治理闭环](https://blog.csdn.net/qq_41840843/article/details/173104721)
+
++ [有了 UniApp，再加一个微信小程序，还要做多少开发？](https://blog.csdn.net/zhouzhongyan/article/details/172794552)
+
++ [具身智能的层级：迈向自演化机器人的愿景与路线图](https://blog.csdn.net/yorkhunter/article/details/173007450)
+

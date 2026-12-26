@@ -25,3 +25,7 @@
 
 + [DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图](https://m.ithome.com/html/1047740.htm)
 
++ [苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔](https://m.ithome.com/html/1047322.htm)
+
++ [荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）](https://m.ithome.com/html/1047310.htm)
+

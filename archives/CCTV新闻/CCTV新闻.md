@@ -159,3 +159,15 @@
 
 + [泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换](https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml)
 
++ [厄瓜多尔本轮厄尔尼诺相关灾害已致逾百人遇难](https://news.cctv.com/2026/12/27/ARTIN0wlwdvnL3u17e89sqbT261227.shtml)
+
++ [波兰武装部队称领空遭无人机侵犯](https://news.cctv.com/2026/12/27/ARTItCspsTmx8IVqEBtvMCCS261227.shtml)
+
++ [以军称打死哈马斯“约旦河西岸办公室”负责人](https://news.cctv.com/2026/12/27/ARTIdlwsItggZBlu1VFIiOrA261227.shtml)
+
++ [以色列总理否认计划从叙利亚缓冲区撤军](https://news.cctv.com/2026/12/27/ARTIJ701jGoOl7csXhPaZkpX261227.shtml)
+
++ [德国2026年工业产出预计连续第五年下降](https://news.cctv.com/2026/12/27/ARTI3ECdPu3thXn57RTklqcl261226.shtml)
+
++ [美国大使馆受威胁 伊拉克加强首都安保](https://news.cctv.com/2026/12/27/ARTIMA3kO71WwUDW1YxBUjXq261226.shtml)
+
