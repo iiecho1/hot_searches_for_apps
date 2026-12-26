@@ -1,5 +1,41 @@
 ## CCTV新闻 
-### 2026-12-26
+### 2026-12-27
+
++ [日本新版“安保三文件”的三重危险转向（环球热点）](https://news.cctv.com/2026/12/26/ARTI5xP9Kb3jNbr3rcgCj4Sq261226.shtml)
+
++ [巴西研究人员发现曾被认为灭绝的珍稀树种](https://news.cctv.com/2026/12/26/ARTIYiOS3KbHZ84BVvxCeMCx261226.shtml)
+
++ [受厄尔尼诺影响 部分非洲国家出现恶劣天气](https://news.cctv.com/2026/12/26/ARTIfAcbs54k3OPfRz6yNAlP261226.shtml)
+
++ [苏丹指责埃塞俄比亚参与对苏军事行动 埃塞否认](https://news.cctv.com/2026/12/26/ARTIIib6EoJ2G0yrn3l84kps261226.shtml)
+
++ [韩国启动核潜艇建造程序](https://news.cctv.com/2026/12/26/ARTIP9UTxyrOkNrmHX8mWaLp261226.shtml)
+
++ [专访丨军备扩张只会让日本更不安全——访日本上智大学教授中野晃一](https://news.cctv.com/2026/12/26/ARTIvDXHlbScnIFynRPCOrzx261226.shtml)
+
++ [巴拉圭已有至少28人死于暴雨和洪水](https://news.cctv.com/2026/12/26/ARTI761iQ78gNRlDvTW9Xlnu261226.shtml)
+
++ [普京说确保经济稳定是俄政府今年最主要成绩](https://news.cctv.com/2026/12/26/ARTIFXAd2H5KCQG0uOLtTJa4261226.shtml)
+
++ [30摄氏度 以色列特拉维夫冬季高温刷新百年纪录](https://news.cctv.com/2026/12/26/ARTIBfKGnW63cZVIJYmj5tmh261226.shtml)
+
++ [厄瓜多尔北部沿海遭强降雨已致8人死亡](https://news.cctv.com/2026/12/26/ARTIboZ39q2TvuKO0hsk1SSZ261226.shtml)
+
++ [巴西一养老院发生火灾 已致13人死亡](https://news.cctv.com/2026/12/26/ARTIjTz1OOvZTnFtAz4TBFhk261226.shtml)
+
++ [美军售欧洲买单 欧内部对军援乌克兰存分歧](https://news.cctv.com/2026/12/26/ARTIeeLNwOHZJCaKKHiVF7tQ261226.shtml)
+
++ [以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事](https://news.cctv.com/2026/12/26/ARTIDbhQVP2vWcui08Qmw8w7261226.shtml)
+
++ [伊拉克军方查获74枚“伊斯兰国”遗留火箭弹](https://news.cctv.com/2026/12/26/ARTIwSvIEWd5MVeQNWBrHyQE261226.shtml)
+
++ [苏丹军方称已击退来自快速支援部队的大规模袭击](https://news.cctv.com/2026/12/26/ARTIggKqDXdRnx5X3jwnvM84261226.shtml)
+
++ [中缅泰在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人 解救多名失联人员](https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml)
+
++ [芬兰称俄“巡航导弹”或无意进入其领空](https://news.cctv.com/2026/12/26/ARTI8hkFZife9gKHdm43edr4261225.shtml)
+
++ [英国新禁烟法新年生效 违者最低罚200英镑](https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml)
 
 + [日本防卫预算连续15年创新高 鼓吹“新型作战方式”](https://news.cctv.com/2026/12/25/ARTINUb2WLN7U7dJRabYavxn261225.shtml)
 
@@ -122,76 +158,4 @@
 + [巴西就1964年军政府时期迫害9名中国公民正式道歉](https://news.cctv.com/2026/12/23/ARTIzokLATO2Zu3NhKe5Bva2261223.shtml)
 
 + [泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换](https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml)
-
-+ [日本防卫大臣：会正视辞职呼声](https://news.cctv.com/2026/12/23/ARTIkaWsHnyG0kNMChQH8ECn261223.shtml)
-
-+ [消息称日本防卫预算将连续第15年创新高](https://news.cctv.com/2026/12/22/ARTIpPRZKa39czPhxK0obTf0261222.shtml)
-
-+ [美国“数字游民”为何把中国排第一？](https://news.cctv.com/2026/12/22/ARTIDhfk7x9A57a2nUZ6YtcS261222.shtml)
-
-+ [从学语言到知文化——中文课堂扎根澳洲](https://news.cctv.com/2026/12/22/ARTIJKdWISHISXSpnSz9X0Va261222.shtml)
-
-+ [西班牙交通总局遭网络攻击 暂停部分服务](https://news.cctv.com/2026/12/22/ARTIVg47sNfRZrULhhKKWPlm261222.shtml)
-
-+ [俄称挫败乌特工部门在莫斯科州火车站制造爆炸的企图](https://news.cctv.com/2026/12/22/ARTITLEWud5GsT5bRlZVctLB261222.shtml)
-
-+ [伊朗高官：针对敌人仓促暗杀行径的报复即将来临](https://news.cctv.com/2026/12/22/ARTIc27lEwWpZj4WzkKx7FDc261222.shtml)
-
-+ [报告显示厄尔尼诺现象正持续增强并接近顶峰](https://news.cctv.com/2026/12/22/ARTIbEmURTEU3qDAz0N5RTyP261222.shtml)
-
-+ [驻宋卡总领馆提醒领区中国公民注意防范登革热](https://news.cctv.com/2026/12/22/ARTIrYjBjPJVQLWMxMrnTC87261222.shtml)
-
-+ [厄瓜多尔马纳维省泥石流灾害死亡人数升至20人](https://news.cctv.com/2026/12/22/ARTIt5YXie5o8VnlVGgCdLZD261222.shtml)
-
-+ [近四千无人陪伴未成年偷渡客滞留西班牙北非“飞地”](https://news.cctv.com/2026/12/22/ARTItoNdvVjnFlLJqLsAlSFA261222.shtml)
-
-+ [日本多方反对新版“安保三文件”：朝危险方向越走越远](https://news.cctv.com/2026/12/22/ARTIhbmrcRcouEKa7dez0Ai0261222.shtml)
-
-+ [美国务院批准近135亿美元对沙特、加拿大和英国军售](https://news.cctv.com/2026/12/22/ARTIK0xtI1HMzheclwUEk5G4261222.shtml)
-
-+ [中方呼吁停火止暴 加大对苏丹援助力度](https://news.cctv.com/2026/12/22/ARTI74yVyo6qtabtKvMFIen9261222.shtml)
-
-+ [美“星舰”再次尝试发射塔捕获回收助推器和飞船](https://news.cctv.com/2026/12/22/ARTIg3PkYqHQ9PwiiUxe6CIm261222.shtml)
-
-+ [安理会通过决议 推荐波拉德担任联合国代理秘书长](https://news.cctv.com/2026/12/22/ARTIB9TCd35StzWBLq7vVcbw261222.shtml)
-
-+ [资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？](https://news.cctv.com/2026/12/22/ARTIViaSLcI4Gs051vjZAv1D261221.shtml)
-
-+ [闪评丨欧洲被曝对美隐瞒乌军行动情报 跨大西洋裂痕加深](https://news.cctv.com/2026/12/22/ARTIDwInAbTBbRRmn1JnmUFD261221.shtml)
-
-+ [苏丹军方称已击退来自快速支援部队的大规模袭击](https://news.cctv.com/2026/12/26/ARTIggKqDXdRnx5X3jwnvM84261226.shtml)
-
-+ [中缅泰在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人 解救多名失联人员](https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml)
-
-+ [芬兰称俄“巡航导弹”或无意进入其领空](https://news.cctv.com/2026/12/26/ARTI8hkFZife9gKHdm43edr4261225.shtml)
-
-+ [美军售欧洲买单 欧内部对军援乌克兰存分歧](https://news.cctv.com/2026/12/26/ARTIeeLNwOHZJCaKKHiVF7tQ261226.shtml)
-
-+ [以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事](https://news.cctv.com/2026/12/26/ARTIDbhQVP2vWcui08Qmw8w7261226.shtml)
-
-+ [伊拉克军方查获74枚“伊斯兰国”遗留火箭弹](https://news.cctv.com/2026/12/26/ARTIwSvIEWd5MVeQNWBrHyQE261226.shtml)
-
-+ [英国新禁烟法新年生效 违者最低罚200英镑](https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml)
-
-+ [韩国启动核潜艇建造程序](https://news.cctv.com/2026/12/26/ARTIP9UTxyrOkNrmHX8mWaLp261226.shtml)
-
-+ [专访丨军备扩张只会让日本更不安全——访日本上智大学教授中野晃一](https://news.cctv.com/2026/12/26/ARTIvDXHlbScnIFynRPCOrzx261226.shtml)
-
-+ [巴拉圭已有至少28人死于暴雨和洪水](https://news.cctv.com/2026/12/26/ARTI761iQ78gNRlDvTW9Xlnu261226.shtml)
-
-+ [普京说确保经济稳定是俄政府今年最主要成绩](https://news.cctv.com/2026/12/26/ARTIFXAd2H5KCQG0uOLtTJa4261226.shtml)
-
-+ [30摄氏度 以色列特拉维夫冬季高温刷新百年纪录](https://news.cctv.com/2026/12/26/ARTIBfKGnW63cZVIJYmj5tmh261226.shtml)
-
-+ [厄瓜多尔北部沿海遭强降雨已致8人死亡](https://news.cctv.com/2026/12/26/ARTIboZ39q2TvuKO0hsk1SSZ261226.shtml)
-
-+ [巴西一养老院发生火灾 已致13人死亡](https://news.cctv.com/2026/12/26/ARTIjTz1OOvZTnFtAz4TBFhk261226.shtml)
-
-+ [日本新版“安保三文件”的三重危险转向（环球热点）](https://news.cctv.com/2026/12/26/ARTI5xP9Kb3jNbr3rcgCj4Sq261226.shtml)
-
-+ [巴西研究人员发现曾被认为灭绝的珍稀树种](https://news.cctv.com/2026/12/26/ARTIYiOS3KbHZ84BVvxCeMCx261226.shtml)
-
-+ [受厄尔尼诺影响 部分非洲国家出现恶劣天气](https://news.cctv.com/2026/12/26/ARTIfAcbs54k3OPfRz6yNAlP261226.shtml)
-
-+ [苏丹指责埃塞俄比亚参与对苏军事行动 埃塞否认](https://news.cctv.com/2026/12/26/ARTIIib6EoJ2G0yrn3l84kps261226.shtml)
 
