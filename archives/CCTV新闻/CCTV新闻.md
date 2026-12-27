@@ -159,3 +159,9 @@
 
 + [秘鲁泥石流冲击公路已造成至少28人死亡](https://news.cctv.com/2026/12/23/ARTIxzkxP94SdKmBFmPvH7WV261223.shtml)
 
++ [深观察｜以色列百余名前政要为何警告内战风险？](https://news.cctv.com/2026/12/28/ARTIPRvBbu0a55JnImb2WdB4261227.shtml)
+
++ [东观军情｜韩国宣布建造核潜艇 背后有何深谋算？](https://news.cctv.com/2026/12/28/ARTIuZswrfuBv4WyuI0nK9NY261227.shtml)
+
++ [古巴国家主席：古巴不会投降 也不会措手不及](https://news.cctv.com/2026/12/28/ARTIRWlbC5p3J4uZPSsxEUzS261227.shtml)
+

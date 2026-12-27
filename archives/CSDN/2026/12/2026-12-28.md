@@ -101,3 +101,21 @@
 
 + [MiniGPT训练与文本生成](https://blog.csdn.net/2503_94076563/article/details/173104115)
 
++ [图片处理不必引 sharp，墨记在鸿蒙PC上适配 Electron 保持零依赖](https://blog.csdn.net/lbcyllqj/article/details/173007862)
+
++ [在鸿蒙 PC 上用 Qt 6.12 写了个 QML 编辑器：从跑通到QTCreator轻量级替代](https://blog.csdn.net/qq8864/article/details/173147292)
+
++ [RabbitMQ 队列满了，收到 NACK 该重发吗？](https://blog.csdn.net/2501_92769340/article/details/173152483)
+
++ [开源工程评测｜cisco/openh264：Cisco 开源 H.264 编解码库静态取证分析](https://blog.csdn.net/TunerT_TQ/article/details/173106937)
+
++ [AI-Agent操作系统的内核调试工具-gdb-kdb与perf的使用](https://blog.csdn.net/universsky2015/article/details/173105033)
+
++ [从0实现基于LLM的微服务智能数据处理平台(13) libcurl 的基本使用与邮件验证码客户端封装](https://blog.csdn.net/Face_FeaR/article/details/173103628)
+
++ [LangChain 检索器核心组件深度解析：从向量检索到 RAG 实战](https://blog.csdn.net/2601_96285276/article/details/173055178)
+
++ [在香橙派上部署YOLOv8n ](https://blog.csdn.net/2401_88856689/article/details/173105067)
+
++ [改了 C++ 后 HAP 仍是旧行为，在鸿蒙PC上开发 FocusList 的 Qt 构建路径](https://blog.csdn.net/u010805607/article/details/173107407)
+
