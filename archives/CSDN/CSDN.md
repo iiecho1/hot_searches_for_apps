@@ -135,3 +135,57 @@
 
 + [【hermes-agent】Hermes Agent 总体架构原理详解-1](https://blog.csdn.net/zhonglinzhang/article/details/172949704)
 
++ [【人工智能驱动的电催化研究-23】基线、损失函数与模型评估](https://blog.csdn.net/2402_84593233/article/details/173137590)
+
++ [Maven 依赖管理：版本冲突与 JVM 方法链接失败](https://blog.csdn.net/2401_86112610/article/details/172845040)
+
++ [开源工程评测｜cisco-ai-defense/skill-scanner：面向 Agent Skill 的多引擎静态安全扫描器](https://blog.csdn.net/TunerT_TQ/article/details/172993925)
+
++ [【AI智能体】SpringBoot AI CRM 项目从部署到二次开发实战操作详解](https://blog.csdn.net/zhangcongyi420/article/details/172262357)
+
++ [全屏视频被 AI 任务窗口打断：120 px 边缘锁球 + 1 次点击解决焦点抢夺](https://blog.csdn.net/2604_97047541/article/details/172950019)
+
++ [Oracle 数据库迁移实战，哪些 SQL 能在金仓数据库里直接用？](https://blog.csdn.net/lrq13965748542/article/details/173059592)
+
++ [从读懂需求到全量复查：Chat2Data 通知子服务 C++ 并发与生命周期学习复盘](https://blog.csdn.net/hanwangyyds/article/details/172944506)
+
++ [本地大模型原理与源码-要用的数学：矩阵乘、softmax、概率与梯度，用 numpy 过一遍](https://blog.csdn.net/xiaofeng10330111/article/details/173097500)
+
++ [花雕动手做｜AI 自己找 Bug、自己调优、还跨 App 排障：ESP-Mosaico 深度解析](https://blog.csdn.net/weixin_41659040/article/details/172992993)
+
++ [Redis（一）：从单机架构到分布式系统，为什么需要 Redis](https://blog.csdn.net/Felix_kiss_L/article/details/173004083)
+
++ [5000+ 种 3D 特效，打开浏览器就能用：Eteru-ThreeJS-VFX 把游戏 VFX 编辑器搬到了网页上](https://blog.csdn.net/mss359681091/article/details/173149881)
+
++ [【LangChainV1】（三）Agent 核心能力：模型、工具、提示词、结构化输出与状态](https://blog.csdn.net/2601_96587588/article/details/173000740)
+
++ [GPT-Ada实战：3步核对90%达标口径](https://blog.csdn.net/superdangbo/article/details/173104706)
+
++ [SpringBoot + Vue3 OA＋人力系统，提供源码，可二开交付客户项目](https://blog.csdn.net/zhouzhongyan/article/details/167812909)
+
++ [华为交换机DHCP Snooping配置命令：信任端口与非信任端口防护实践](https://blog.csdn.net/qq_41840843/article/details/173108220)
+
++ [MiniGPT训练与文本生成](https://blog.csdn.net/2503_94076563/article/details/173104115)
+
++ [数据库变更军规实战：一条没有WHERE的UPDATE——方向4十二条军规与六个CI卡点](https://blog.csdn.net/AIRoses/article/details/172420893)
+
++ [GEO网站系统采购避坑：用原始HTML验证结构化数据与多语言](https://blog.csdn.net/lxc939134342/article/details/173037401)
+
++ [R77_课程报告_修订版](https://blog.csdn.net/Z__ZZQ/article/details/173059490)
+
++ [算力开始绕开内存墙，开源许可开始带例外条款](https://blog.csdn.net/weixin_64304261/article/details/173145316)
+
++ [Linux系统7:冯诺依曼体系结构、操作系统管理与系统调用](https://blog.csdn.net/Jupiter1007/article/details/173106437)
+
++ [文件对话框在鸿蒙PC上开发 FocusList 时由 Qt 状态栏路径提示取代](https://blog.csdn.net/u010805607/article/details/173058949)
+
++ [【鸿蒙心迹】ArkUI 声明式 UI 进阶：从响应式状态到动态组合的实战全景](https://blog.csdn.net/qq_35366330/article/details/172308051)
+
++ [至为芯IP5516U：集成MCU与自动入仓检测的TWS充电仓电源管理芯片](https://blog.csdn.net/zhiweixin_lx/article/details/173102354)
+
++ [Spring Boot 与 Spring Cloud 的区别：一篇讲透两者定位与协作关系](https://blog.csdn.net/2601_96916168/article/details/173041685)
+
++ [别再到处找入口，国内也能体验GPT-6.3Astra](https://blog.csdn.net/runawayhappy/article/details/173045719)
+
++ [Agent第24课：改一句Prompt也能安全上线：Agent发布流水线、评测门禁、审批和回滚](https://blog.csdn.net/2601_96977463/article/details/173094857)
+

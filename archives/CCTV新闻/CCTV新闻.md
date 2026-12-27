@@ -173,3 +173,15 @@
 
 + [喀麦隆发生踩踏事件 至少9人死亡](https://news.cctv.com/2026/12/27/ARTICoH3TZjklLpMecvGycqO261227.shtml)
 
++ [护佑安宁，做世界和平的建设者](https://news.cctv.com/2026/12/27/ARTIs2EA3C4rqv0kragiu2Kr261227.shtml)
+
++ [欧安组织拟定轮值主席国安排 暂免“政治瘫痪”](https://news.cctv.com/2026/12/27/ARTIuhvD8jf06X6tdpHCWNM4261227.shtml)
+
++ [伊朗总统：虽面临敌人多重施压 但仍确保各项物资供应](https://news.cctv.com/2026/12/27/ARTIh3cdeYHbZjGn684hxTiH261227.shtml)
+
++ [塞尔维亚举行总统选举](https://news.cctv.com/2026/12/27/ARTIDp51OMQ3OqQthbHn9iw7261227.shtml)
+
++ [厄尔尼诺现象引发多种灾害 厄瓜多尔已有108人遇难](https://news.cctv.com/2026/12/27/ARTIykJS6asMsbaF8R8Erbjb261227.shtml)
+
++ [美媒：多名议员警告特朗普政府勿对古巴发动打击](https://news.cctv.com/2026/12/27/ARTIuAZLPULwzTQdjANfiTEI261227.shtml)
+

@@ -31,3 +31,21 @@
 
 + [部署在 cloudflare 上的网站国内不翻墙几乎无法打开，有啥解决办法吗？](https://www.v2ex.com/t/1267780)
 
++ [谁再说中国没有纳税人概念的就跟他急](https://www.v2ex.com/t/1267887)
+
++ [deepseek harness 越开发问题越多](https://www.v2ex.com/t/1267866)
+
++ [Tibo，gpt 明天还能再来一次重置吗](https://www.v2ex.com/t/1267889)
+
++ [现在感觉车漆被磕碰越来越多了](https://www.v2ex.com/t/1267890)
+
++ [广电的宽带真的很差吗？](https://www.v2ex.com/t/1267865)
+
++ [总结一下 claude 被封后，这半个月的损失](https://www.v2ex.com/t/1267951)
+
++ [年纪越大，就越想卖掉台式机换 Mac mini 刷电影和抖音，可行吗](https://www.v2ex.com/t/1267948)
+
++ [为啥 b 站一直不优化视频播放音画不同步的问题？](https://www.v2ex.com/t/1267950)
+
++ [新主页，意义不明，但是很酷炫](https://www.v2ex.com/t/1267847)
+

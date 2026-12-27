@@ -31,3 +31,13 @@
 
 + [agegr/pi-web](https://github.com/agegr/pi-web)
 
++ [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+
++ [openai/whisper](https://github.com/openai/whisper)
+
++ [HeyPuter/everything](https://github.com/HeyPuter/everything)
+
++ [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
+
++ [NVIDIA/warp](https://github.com/NVIDIA/warp)
+
