@@ -1,5 +1,33 @@
 ## CCTV新闻 
-### 2026-12-27
+### 2026-12-28
+
++ [一张泛黄卡纸和一沓老照片——写在中国援纳医疗队派遣30周年之际](https://news.cctv.com/2026/12/27/ARTIkTS1yKmGA4bNIsB7shFB261227.shtml)
+
++ [护佑安宁，做世界和平的建设者](https://news.cctv.com/2026/12/27/ARTIs2EA3C4rqv0kragiu2Kr261227.shtml)
+
++ [欧安组织拟定轮值主席国安排 暂免“政治瘫痪”](https://news.cctv.com/2026/12/27/ARTIuhvD8jf06X6tdpHCWNM4261227.shtml)
+
++ [伊朗总统：虽面临敌人多重施压 但仍确保各项物资供应](https://news.cctv.com/2026/12/27/ARTIh3cdeYHbZjGn684hxTiH261227.shtml)
+
++ [塞尔维亚举行总统选举](https://news.cctv.com/2026/12/27/ARTIDp51OMQ3OqQthbHn9iw7261227.shtml)
+
++ [厄尔尼诺现象引发多种灾害 厄瓜多尔已有108人遇难](https://news.cctv.com/2026/12/27/ARTIykJS6asMsbaF8R8Erbjb261227.shtml)
+
++ [美媒：多名议员警告特朗普政府勿对古巴发动打击](https://news.cctv.com/2026/12/27/ARTIuAZLPULwzTQdjANfiTEI261227.shtml)
+
++ [喀麦隆发生踩踏事件 至少9人死亡](https://news.cctv.com/2026/12/27/ARTICoH3TZjklLpMecvGycqO261227.shtml)
+
++ [厄瓜多尔本轮厄尔尼诺相关灾害已致逾百人遇难](https://news.cctv.com/2026/12/27/ARTIN0wlwdvnL3u17e89sqbT261227.shtml)
+
++ [波兰武装部队称领空遭无人机侵犯](https://news.cctv.com/2026/12/27/ARTItCspsTmx8IVqEBtvMCCS261227.shtml)
+
++ [以军称打死哈马斯“约旦河西岸办公室”负责人](https://news.cctv.com/2026/12/27/ARTIdlwsItggZBlu1VFIiOrA261227.shtml)
+
++ [以色列总理否认计划从叙利亚缓冲区撤军](https://news.cctv.com/2026/12/27/ARTIJ701jGoOl7csXhPaZkpX261227.shtml)
+
++ [德国2026年工业产出预计连续第五年下降](https://news.cctv.com/2026/12/27/ARTI3ECdPu3thXn57RTklqcl261226.shtml)
+
++ [美国大使馆受威胁 伊拉克加强首都安保](https://news.cctv.com/2026/12/27/ARTIMA3kO71WwUDW1YxBUjXq261226.shtml)
 
 + [日本新版“安保三文件”的三重危险转向（环球热点）](https://news.cctv.com/2026/12/26/ARTI5xP9Kb3jNbr3rcgCj4Sq261226.shtml)
 
@@ -130,58 +158,4 @@
 + [查获可卡因创纪录 法国面临毒品“危机”](https://news.cctv.com/2026/12/23/ARTIUytevncstQkZQYi3s2Xg261223.shtml)
 
 + [秘鲁泥石流冲击公路已造成至少28人死亡](https://news.cctv.com/2026/12/23/ARTIxzkxP94SdKmBFmPvH7WV261223.shtml)
-
-+ [韩国计划将央行等174家机构迁离首尔](https://news.cctv.com/2026/12/23/ARTI1I4P05dUN9zfaY93XZ5M261223.shtml)
-
-+ [夏季用电激增 秘鲁将宣布电网紧急状态](https://news.cctv.com/2026/12/23/ARTIqV6Cqt6RW3Ry4JRrpsk6261223.shtml)
-
-+ [莫斯科：流光溢彩迎新年](https://photo.cctv.com/2026/12/23/PHOAoWDp01ex4gBydXgrNQCs261223.shtml)
-
-+ [特朗普：以色列今后不再需要美国援助](https://news.cctv.com/2026/12/23/ARTIkxnbeV7USUHYWo1QQI0A261223.shtml)
-
-+ [联合国拟筹集46亿美元满足巴勒斯坦人道需求](https://news.cctv.com/2026/12/23/ARTI7tuNKh4nVFWfWGGpsvgf261223.shtml)
-
-+ [日本东京一铁路线路发生列车脱轨事故 致4人受伤](https://news.cctv.com/2026/12/23/ARTIL1P8tatb79eJYHvFkkPT261223.shtml)
-
-+ [国际空间站冷却系统发生故障 宇航员将紧急出舱维修](https://news.cctv.com/2026/12/23/ARTIszVQmEdEdRSORUthhXRT261223.shtml)
-
-+ [俄外交部：日本积极向乌“输血”是公然不友好举措](https://news.cctv.com/2026/12/23/ARTIa7EXtpDqqXlnAcXxWpK0261223.shtml)
-
-+ [塞尔维亚法院决定对前总理武切维奇实施最长30天羁押](https://news.cctv.com/2026/12/23/ARTIEUiEFOSedMmqrgsdJwYx261223.shtml)
-
-+ [俄方：有关俄参与制造塞军工厂爆炸的指控毫无依据](https://news.cctv.com/2026/12/23/ARTIK3pRUkRHc1tikuttHHKY261222.shtml)
-
-+ [日本自卫队员疑被虐致死背后的旧日军“魅影”](https://news.cctv.com/2026/12/23/ARTInZxogNDW0W5P1gqYd3iL261222.shtml)
-
-+ [内塔尼亚胡称离任前曾下令打伊朗](https://news.cctv.com/2026/12/23/ARTIyAiDZb8JIHNKsLOjHaHi261222.shtml)
-
-+ [巴西就1964年军政府时期迫害9名中国公民正式道歉](https://news.cctv.com/2026/12/23/ARTIzokLATO2Zu3NhKe5Bva2261223.shtml)
-
-+ [泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换](https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml)
-
-+ [厄瓜多尔本轮厄尔尼诺相关灾害已致逾百人遇难](https://news.cctv.com/2026/12/27/ARTIN0wlwdvnL3u17e89sqbT261227.shtml)
-
-+ [波兰武装部队称领空遭无人机侵犯](https://news.cctv.com/2026/12/27/ARTItCspsTmx8IVqEBtvMCCS261227.shtml)
-
-+ [以军称打死哈马斯“约旦河西岸办公室”负责人](https://news.cctv.com/2026/12/27/ARTIdlwsItggZBlu1VFIiOrA261227.shtml)
-
-+ [以色列总理否认计划从叙利亚缓冲区撤军](https://news.cctv.com/2026/12/27/ARTIJ701jGoOl7csXhPaZkpX261227.shtml)
-
-+ [德国2026年工业产出预计连续第五年下降](https://news.cctv.com/2026/12/27/ARTI3ECdPu3thXn57RTklqcl261226.shtml)
-
-+ [美国大使馆受威胁 伊拉克加强首都安保](https://news.cctv.com/2026/12/27/ARTIMA3kO71WwUDW1YxBUjXq261226.shtml)
-
-+ [喀麦隆发生踩踏事件 至少9人死亡](https://news.cctv.com/2026/12/27/ARTICoH3TZjklLpMecvGycqO261227.shtml)
-
-+ [护佑安宁，做世界和平的建设者](https://news.cctv.com/2026/12/27/ARTIs2EA3C4rqv0kragiu2Kr261227.shtml)
-
-+ [欧安组织拟定轮值主席国安排 暂免“政治瘫痪”](https://news.cctv.com/2026/12/27/ARTIuhvD8jf06X6tdpHCWNM4261227.shtml)
-
-+ [伊朗总统：虽面临敌人多重施压 但仍确保各项物资供应](https://news.cctv.com/2026/12/27/ARTIh3cdeYHbZjGn684hxTiH261227.shtml)
-
-+ [塞尔维亚举行总统选举](https://news.cctv.com/2026/12/27/ARTIDp51OMQ3OqQthbHn9iw7261227.shtml)
-
-+ [厄尔尼诺现象引发多种灾害 厄瓜多尔已有108人遇难](https://news.cctv.com/2026/12/27/ARTIykJS6asMsbaF8R8Erbjb261227.shtml)
-
-+ [美媒：多名议员警告特朗普政府勿对古巴发动打击](https://news.cctv.com/2026/12/27/ARTIuAZLPULwzTQdjANfiTEI261227.shtml)
 
