@@ -121,3 +121,17 @@
 
 + [具身智能的层级：迈向自演化机器人的愿景与路线图](https://blog.csdn.net/yorkhunter/article/details/173007450)
 
++ [DolphinDB + AI：用历史数据训练能耗预测模型：特征工程、口径一致与库内推理](https://blog.csdn.net/sinat_41617212/article/details/173107610)
+
++ [在鸿蒙 PC 上使用 Qt 6.12 开发鸿蒙应用上手指南](https://blog.csdn.net/qq8864/article/details/173106425)
+
++ [让 Codex 推代码、写接口文档，真用了 2 亿 Token？](https://blog.csdn.net/master_hunter/article/details/173003351)
+
++ [AI生成代码的许可边界：一份速查手册](https://blog.csdn.net/yweng18/article/details/173103274)
+
++ [在 Ubuntu 上用 Docker 部署 kkFileView 5.0.3：预构建镜像 + 配置文件挂载 + Nginx HTTPS 反向代理](https://blog.csdn.net/duantianyu2009/article/details/173057765)
+
++ [EMQX 还是 GMQT？中小 IoT 项目的国产 MQTT Broker 选型思路](https://blog.csdn.net/qq_23731311/article/details/173056644)
+
++ [【hermes-agent】Hermes Agent 总体架构原理详解-1](https://blog.csdn.net/zhonglinzhang/article/details/172949704)
+

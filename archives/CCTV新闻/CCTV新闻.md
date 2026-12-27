@@ -171,3 +171,5 @@
 
 + [美国大使馆受威胁 伊拉克加强首都安保](https://news.cctv.com/2026/12/27/ARTIMA3kO71WwUDW1YxBUjXq261226.shtml)
 
++ [喀麦隆发生踩踏事件 至少9人死亡](https://news.cctv.com/2026/12/27/ARTICoH3TZjklLpMecvGycqO261227.shtml)
+
