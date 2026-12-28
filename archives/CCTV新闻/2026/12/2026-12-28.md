@@ -173,3 +173,9 @@
 
 + [罔顾民意 日本自民党各地方分支重启筹款派对](https://news.cctv.com/2026/12/28/ARTI4wc7BjgJvIfxA0QqujxX261227.shtml)
 
++ [美称打击古巴“规模有限”  无进一步行动计划](https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml)
+
++ [特朗普发布多张疑似哈瓦那港的照片](https://news.cctv.com/2026/12/28/ARTI7xLiL1Wseb4QykLeRnQp261228.shtml)
+
++ [特朗普称美军已对古巴发动精确打击](https://news.cctv.com/2026/12/28/ARTIqFIDdK27K75n1BOjOE31261228.shtml)
+

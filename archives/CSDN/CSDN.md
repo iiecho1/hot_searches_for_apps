@@ -133,3 +133,53 @@
 
 + [FPGA 62，【低延迟交易系统实战 07】一包都不能丢：A/B 双路仲裁与 ITCH 行情解码](https://blog.csdn.net/weixin_65793170/article/details/171610632)
 
++ [【超音速】从切片抽检到工业CT，高端PCB正在迎来怎样的质量管理变革？](https://blog.csdn.net/he_zhidan/article/details/173151535)
+
++ [12GB内存如何运行748B模型：从专家缓存算到每个Token的读取量](https://blog.csdn.net/weixin_74809706/article/details/172947624)
+
++ [Spark - 内存配置优化：堆内存与存储内存调优](https://blog.csdn.net/qq_41187124/article/details/157697595)
+
++ [分布式部署：DolphinDB 集群搭建：从单机到三节点高可用](https://blog.csdn.net/sinat_41617212/article/details/173148338)
+
++ [两台 DGX Spark 跑 Qwen4，怎么部署？多人共使用效果如何？](https://blog.csdn.net/Haozhongqing/article/details/173190987)
+
++ [飞牛NAS部署MediaGo：网页媒体下载任务集中管理与远程提交实战](https://blog.csdn.net/qq_54796785/article/details/173189593)
+
++ [AI 日报（2026年12月27日）](https://blog.csdn.net/u130130/article/details/173145408)
+
++ [【粉丝福利社】DeepSeek Harness：一切皆插件的AI智能体构建与工程应用](https://blog.csdn.net/aa2528877987/article/details/173183698)
+
++ [网站上线后担心恶意请求？用雷池SafeLine先给入口加一层防护](https://blog.csdn.net/liu_chen_yang/article/details/173187131)
+
++ [【硬核技术实战】用 Rust 打造零外部重型依赖的嵌入式 Agent 执行内核：所有权模型下的状态机与安全边界实践](https://blog.csdn.net/jiagoushipro/article/details/173154733)
+
++ [一条 UPDATE 卡住时，先看事务和锁](https://blog.csdn.net/Mrxiao_bo/article/details/173056665)
+
++ [AI 日报 | 2026-12-27（星期日）](https://blog.csdn.net/2501_92746740/article/details/173137797)
+
++ [Vue 3 + Vite 按需加载实战：打开首页，要把整套企业系统都加载一遍吗？](https://blog.csdn.net/ruoyioffice/article/details/173098331)
+
++ [一张地铁站照片如何生成可交互 3D 网页：WorkBuddy（DeepSeek-V4.1-Flash）+ EdgeOne Makers Skills 实录](https://blog.csdn.net/yelangkingwuzuhu/article/details/173137702)
+
++ [安全护栏开始前置，国产算力开始进训练](https://blog.csdn.net/weixin_64304261/article/details/173191801)
+
++ [Sentinel第五篇\_授权规则与规则持久化](https://blog.csdn.net/2502_93799892/article/details/173151318)
+
++ [Smart Mermaid部署实战：把自然语言业务描述转换成可编辑流程图](https://blog.csdn.net/2301_81134882/article/details/173189328)
+
++ [Figo五行五德Agent架构：一种基于中华本体论视角的智能体（Agent）认知架构---WuXing-Agent已经在gitcode.com发布](https://blog.csdn.net/Figo_Cheung/article/details/173154081)
+
++ [给传统机械臂接入鸿蒙，从 NFC 碰一碰到星闪多轴控制](https://blog.csdn.net/m0_70376893/article/details/173186014)
+
++ [MISRA C:2025 增补件 6 与 Rust：对安全关键代码意味着什么](https://blog.csdn.net/weixin_51954443/article/details/173193043)
+
++ [OA、CRM、ERP，买成品、拿源码二开，还是自己做？算笔三年账](https://blog.csdn.net/zhouzhongyan/article/details/172815214)
+
++ [认识你的发动机](https://blog.csdn.net/2503_92624912/article/details/173153028)
+
++ [UU 远程的 4K 进了高阶档，不花钱的 4K 方案还有谁？](https://blog.csdn.net/2301_80863610/article/details/173149560)
+
++ [openGauss RAG 检索效果调优：切片大小、Top\-K 与距离阈值的实验分析](https://blog.csdn.net/2302_79376097/article/details/173059276)
+
++ [Prometheus跨主机监控：Linux Node Exporter部署与远程指标抓取实战](https://blog.csdn.net/baronbool/article/details/173059976)
+
