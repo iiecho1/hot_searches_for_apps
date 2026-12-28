@@ -1,5 +1,61 @@
 ## CCTV新闻 
-### 2026-12-28
+### 2026-12-29
+
++ [以军宣布设立“机器人”军种](https://news.cctv.com/2026/12/29/ARTIUMepN7b7hBWO6iQoWacp261229.shtml)
+
++ [也门胡塞武装称打死政府军“巨人旅”一高级指挥官](https://news.cctv.com/2026/12/29/ARTI0WeuQ2SrFGazSn4wRnEZ261229.shtml)
+
++ [德国2026年获批出口武器装备总额创新高](https://news.cctv.com/2026/12/29/ARTIvnyk1lr6ggui5qmjzv2i261229.shtml)
+
++ [日本自民党“进贡”丑闻发酵 涉事议员被要求辞职](https://news.cctv.com/2026/12/29/ARTIlbBDJvfJ6qvQATcf0qdI261229.shtml)
+
++ [联合国秘书长谴责美国对古巴发动军事打击](https://news.cctv.com/2026/12/29/ARTIzMRoRUxOlt8khc0T0odj261229.shtml)
+
++ [美军公布对古军事行动细节 称正在与古巴保持密切接触](https://news.cctv.com/2026/12/29/ARTInqW7oeLZInOfShTsklnf261229.shtml)
+
++ [特朗普称不认为有必要对古巴采取更多行动](https://news.cctv.com/2026/12/28/ARTIGrCvvWM6dNOeqt2reCvn261228.shtml)
+
++ [一中国公民在瓦加杜古遭枪击身亡，中使馆通报](https://news.cctv.com/2026/12/28/ARTITQWOiQlYn4TltM01xX2A261228.shtml)
+
++ [特朗普宣称对古巴的打击“完全成功”](https://news.cctv.com/2026/12/28/ARTI9peJuDk68EjjDGUswt4L261228.shtml)
+
++ [特朗普称可能会对古巴发动更多军事打击](https://news.cctv.com/2026/12/28/ARTIYDldBr7SZHYJYQk5vGm3261228.shtml)
+
++ [古巴否认与美国进行任何谈判](https://news.cctv.com/2026/12/28/ARTIQszyeQQxbP0kKhU1FsLf261228.shtml)
+
++ [古巴外长称美国外交人员必须立即撤离古巴](https://news.cctv.com/2026/12/28/ARTIz2TCF3KpqA3H7hgBAtED261228.shtml)
+
++ [古巴宣布与美国断交](https://news.cctv.com/2026/12/28/ARTIgYA6quRAKJiiOroOWNVE261228.shtml)
+
++ [美国航空取消24个往返古巴航班](https://news.cctv.com/2026/12/28/ARTIVHZAem39wsWggEUWKj5X261228.shtml)
+
++ [这一年，外媒眼中的中国](https://news.cctv.com/2026/12/28/ARTIXcabig1iyVpwzpQaFTMK261228.shtml)
+
++ [澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”](https://news.cctv.com/2026/12/28/ARTI3oemhhunNgoJkZUsS2u7261228.shtml)
+
++ [相向而行，读懂世界眼中的中国（望海楼）](https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml)
+
++ [接住“China Haul”入境消费流量（览胜观潮）](https://news.cctv.com/2026/12/28/ARTIJSnUlMwPZoXCvoOeY4wK261228.shtml)
+
++ [美称打击古巴“规模有限”  无进一步行动计划](https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml)
+
++ [特朗普发布多张疑似哈瓦那港的照片](https://news.cctv.com/2026/12/28/ARTI7xLiL1Wseb4QykLeRnQp261228.shtml)
+
++ [特朗普称美军已对古巴发动精确打击](https://news.cctv.com/2026/12/28/ARTIqFIDdK27K75n1BOjOE31261228.shtml)
+
++ [视频丨中央广播电视总台发布2026国内、国际十大新闻](https://news.cctv.com/2026/12/28/ARTIoyGM4uMnM3JN85INU3mp261228.shtml)
+
++ [塞尔维亚总统候选人萨伊契奇发表胜选讲话](https://news.cctv.com/2026/12/28/ARTI9Il9WHJiVKVLayXkOLlV261228.shtml)
+
++ [普京：希望乌克兰实现和平 俄方愿恢复与欧洲全面关系](https://news.cctv.com/2026/12/28/ARTImJGLr7ttJpCtXyF3BBiz261228.shtml)
+
++ [罔顾民意 日本自民党各地方分支重启筹款派对](https://news.cctv.com/2026/12/28/ARTI4wc7BjgJvIfxA0QqujxX261227.shtml)
+
++ [深观察｜以色列百余名前政要为何警告内战风险？](https://news.cctv.com/2026/12/28/ARTIPRvBbu0a55JnImb2WdB4261227.shtml)
+
++ [东观军情｜韩国宣布建造核潜艇 背后有何深谋算？](https://news.cctv.com/2026/12/28/ARTIuZswrfuBv4WyuI0nK9NY261227.shtml)
+
++ [古巴国家主席：古巴不会投降 也不会措手不及](https://news.cctv.com/2026/12/28/ARTIRWlbC5p3J4uZPSsxEUzS261227.shtml)
 
 + [一张泛黄卡纸和一沓老照片——写在中国援纳医疗队派遣30周年之际](https://news.cctv.com/2026/12/27/ARTIkTS1yKmGA4bNIsB7shFB261227.shtml)
 
@@ -102,80 +158,4 @@
 + [中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员](https://military.cctv.com/2026/12/25/ARTIwBioXsrWRX3PXtgJJFWP261224.shtml)
 
 + [朝鲜发布备忘录揭露日本加速转向战争国家罪行](https://news.cctv.com/2026/12/24/ARTIYqTnQfjA6GnP5L5bgoyC261224.shtml)
-
-+ [从三重坐标，瞩望金砖“中国年”（望海楼）](https://news.cctv.com/2026/12/24/ARTIjcyY0MXUUnYspmHjqVOx261224.shtml)
-
-+ [记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村](https://news.cctv.com/2026/12/24/ARTI7x9bVZIOUZHgKCfrjj4v261224.shtml)
-
-+ [美收紧芯片出口管制得不偿失](https://news.cctv.com/2026/12/24/ARTIYcGNyr5mU7icy2lxk7yy261224.shtml)
-
-+ [乌称美国启动停火监督机制 俄称对此不知情](https://news.cctv.com/2026/12/24/ARTIFWXhEA8oT9ddM3ht7h18261224.shtml)
-
-+ [为回应欧盟制裁 俄罗斯禁止146名欧盟机构代表入境](https://news.cctv.com/2026/12/24/ARTIOeP7GvZeZgDe3QbotCQG261224.shtml)
-
-+ [中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议](https://news.cctv.com/2026/12/24/ARTIeyd4AWi5bHTeVXKhQqfq261224.shtml)
-
-+ [巴基斯坦否认阿富汗对巴境内目标实施空袭](https://news.cctv.com/2026/12/24/ARTIc8jqFfocREoD26Vpw0mJ261224.shtml)
-
-+ [韩国“统一教”头目韩鹤子二审获刑2年4个月](https://news.cctv.com/2026/12/24/ARTIbKPePO2qBcggLJsflSVT261224.shtml)
-
-+ [我驻墨尔本总领馆再次提醒中国公民节假日期间注意出行安全](https://news.cctv.com/2026/12/24/ARTII56ZMQnr47FQExN7rtGg261224.shtml)
-
-+ [维森特·索托宣誓就任菲律宾副总统](https://news.cctv.com/2026/12/24/ARTIet8xKyiv3mCz5FlH8vvw261224.shtml)
-
-+ [韩国前总统尹锡悦涉嫌违反《政治资金法》案终审被判无罪](https://news.cctv.com/2026/12/24/ARTIUVzVHM5R08b88ASGtFFk261224.shtml)
-
-+ [持刀侵闯中国驻日使馆凶犯被判18个月监禁 缓刑4年](https://news.cctv.com/2026/12/24/ARTI4g9faLHCB00Nz0N202lP261224.shtml)
-
-+ [俄国防部宣布24日至26日特别军事行动全线临时停火](https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml)
-
-+ [尼泊尔新增认定541名泥石流灾害失联者死亡](https://news.cctv.com/2026/12/24/ARTIjqQDiZneAMykD9mnpDNC261224.shtml)
-
-+ [乌拉圭宣布明年1月1日起对中国公民实施免签政策](https://news.cctv.com/2026/12/24/ARTIO3j8F1lJJEPHKAi2LeHn261224.shtml)
-
-+ [南非发生一起枪击事件 至少9人死亡](https://news.cctv.com/2026/12/24/ARTI2Rh4AcuJD9Cg316P8320261224.shtml)
-
-+ [泽连斯基：俄军对乌克兰发动大规模袭击](https://news.cctv.com/2026/12/24/ARTI5avqnZhZhiBNruhGOx8g261224.shtml)
-
-+ [古特雷斯呼吁国际社会推动和平 加大人道主义援助力度](https://news.cctv.com/2026/12/24/ARTIzK2uSIF5NtdQAohFFRSG261223.shtml)
-
-+ [俄方：若乌方违反节日停火 俄将作“大规模回应”](https://news.cctv.com/2026/12/24/ARTI6l4Latd8n8pkrNs9OAfs261223.shtml)
-
-+ [列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘](https://news.cctv.com/2026/12/24/ARTI2tO28DheSRsMa8T10QiW261223.shtml)
-
-+ [以总理：美若停止对以军援会有“严重问题”](https://news.cctv.com/2026/12/23/ARTI71P9fTgBGweInZ8ejL8O261223.shtml)
-
-+ [吉尔吉斯斯坦总统选举竞选活动启动 9人获参选资格](https://news.cctv.com/2026/12/23/ARTIn5odicGT3Gs5Kskr1TkE261223.shtml)
-
-+ [迈入2027年，中欧经贸如何开辟“向上向优”新局？](https://news.cctv.com/2026/12/23/ARTI4vETuyRFIybHroIxHT12261223.shtml)
-
-+ [巴基斯坦称打死阿富汗境内19名“恐怖分子”](https://news.cctv.com/2026/12/23/ARTIYCb1635BHMdwsvAHJvCN261223.shtml)
-
-+ [肯尼亚宣布本轮埃博拉疫情结束](https://news.cctv.com/2026/12/23/ARTIS7wZ0j3hXaYIZJAh5Fz8261223.shtml)
-
-+ [限期两月离境 美国拟驱逐无绿卡索马里难民](https://news.cctv.com/2026/12/23/ARTIqTgj3r7vo7Up5VmmYe7k261223.shtml)
-
-+ [查获可卡因创纪录 法国面临毒品“危机”](https://news.cctv.com/2026/12/23/ARTIUytevncstQkZQYi3s2Xg261223.shtml)
-
-+ [秘鲁泥石流冲击公路已造成至少28人死亡](https://news.cctv.com/2026/12/23/ARTIxzkxP94SdKmBFmPvH7WV261223.shtml)
-
-+ [深观察｜以色列百余名前政要为何警告内战风险？](https://news.cctv.com/2026/12/28/ARTIPRvBbu0a55JnImb2WdB4261227.shtml)
-
-+ [东观军情｜韩国宣布建造核潜艇 背后有何深谋算？](https://news.cctv.com/2026/12/28/ARTIuZswrfuBv4WyuI0nK9NY261227.shtml)
-
-+ [古巴国家主席：古巴不会投降 也不会措手不及](https://news.cctv.com/2026/12/28/ARTIRWlbC5p3J4uZPSsxEUzS261227.shtml)
-
-+ [视频丨中央广播电视总台发布2026国内、国际十大新闻](https://news.cctv.com/2026/12/28/ARTIoyGM4uMnM3JN85INU3mp261228.shtml)
-
-+ [塞尔维亚总统候选人萨伊契奇发表胜选讲话](https://news.cctv.com/2026/12/28/ARTI9Il9WHJiVKVLayXkOLlV261228.shtml)
-
-+ [普京：希望乌克兰实现和平 俄方愿恢复与欧洲全面关系](https://news.cctv.com/2026/12/28/ARTImJGLr7ttJpCtXyF3BBiz261228.shtml)
-
-+ [罔顾民意 日本自民党各地方分支重启筹款派对](https://news.cctv.com/2026/12/28/ARTI4wc7BjgJvIfxA0QqujxX261227.shtml)
-
-+ [美称打击古巴“规模有限”  无进一步行动计划](https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml)
-
-+ [特朗普发布多张疑似哈瓦那港的照片](https://news.cctv.com/2026/12/28/ARTI7xLiL1Wseb4QykLeRnQp261228.shtml)
-
-+ [特朗普称美军已对古巴发动精确打击](https://news.cctv.com/2026/12/28/ARTIqFIDdK27K75n1BOjOE31261228.shtml)
 

@@ -1,29 +1,25 @@
 ## GitHub 
-### 2026-12-28
-
-+ [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+### 2026-12-29
 
 + [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
-+ [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
++ [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
-+ [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
++ [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
 
-+ [google/or-tools](https://github.com/google/or-tools)
-
-+ [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
-
-+ [google-gemini/demolab](https://github.com/google-gemini/demolab)
-
-+ [openai/whisper](https://github.com/openai/whisper)
-
-+ [HeyPuter/everything](https://github.com/HeyPuter/everything)
-
-+ [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
++ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 + [NVIDIA/warp](https://github.com/NVIDIA/warp)
 
++ [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
+
++ [google/or-tools](https://github.com/google/or-tools)
+
 + [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
 
-+ [agegr/pi-web](https://github.com/agegr/pi-web)
++ [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+
++ [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+
++ [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 
