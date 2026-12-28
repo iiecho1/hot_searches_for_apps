@@ -165,3 +165,11 @@
 
 + [古巴国家主席：古巴不会投降 也不会措手不及](https://news.cctv.com/2026/12/28/ARTIRWlbC5p3J4uZPSsxEUzS261227.shtml)
 
++ [视频丨中央广播电视总台发布2026国内、国际十大新闻](https://news.cctv.com/2026/12/28/ARTIoyGM4uMnM3JN85INU3mp261228.shtml)
+
++ [塞尔维亚总统候选人萨伊契奇发表胜选讲话](https://news.cctv.com/2026/12/28/ARTI9Il9WHJiVKVLayXkOLlV261228.shtml)
+
++ [普京：希望乌克兰实现和平 俄方愿恢复与欧洲全面关系](https://news.cctv.com/2026/12/28/ARTImJGLr7ttJpCtXyF3BBiz261228.shtml)
+
++ [罔顾民意 日本自民党各地方分支重启筹款派对](https://news.cctv.com/2026/12/28/ARTI4wc7BjgJvIfxA0QqujxX261227.shtml)
+

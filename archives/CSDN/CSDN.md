@@ -119,3 +119,17 @@
 
 + [改了 C++ 后 HAP 仍是旧行为，在鸿蒙PC上开发 FocusList 的 Qt 构建路径](https://blog.csdn.net/u010805607/article/details/173107407)
 
++ [从零吃透分布式系统与 Redis：一条从单机到微服务的架构演进之路](https://blog.csdn.net/2601_94861874/article/details/173154245)
+
++ [【AI时代下的一些感悟 三】AI 越来越强，我们为什么还要持续学习](https://blog.csdn.net/sinat_33087001/article/details/173154921)
+
++ [我用 Orca 组建了一支 AI 开发团队，实战多 Agent 协同编程](https://blog.csdn.net/2501_94225300/article/details/173106755)
+
++ [VS Code远程开发实战：通过SSH连接Windows上的WSL Linux环境](https://blog.csdn.net/weixin_52908342/article/details/173151480)
+
++ [把一份 YAML 摊平成目录：配置鸿蒙PC校验台的三方库适配与 Flutter 跨平台框架实践](https://blog.csdn.net/2501_92427005/article/details/173059935)
+
++ [家族谱小程序使用指南与产品特色：从建谱到导出的完整功能说明](https://blog.csdn.net/weixin_46863529/article/details/173150725)
+
++ [FPGA 62，【低延迟交易系统实战 07】一包都不能丢：A/B 双路仲裁与 ITCH 行情解码](https://blog.csdn.net/weixin_65793170/article/details/171610632)
+

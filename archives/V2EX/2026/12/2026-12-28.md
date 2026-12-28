@@ -21,3 +21,9 @@
 
 + [其实对开发岗位而言，记考勤没有任何意义](https://www.v2ex.com/t/1267962)
 
++ [大睡理论，你们相信吗](https://www.v2ex.com/t/1268009)
+
++ [重复暴论：AI 真正让 Linux 桌面好用了](https://www.v2ex.com/t/1267985)
+
++ [有了 agent，感觉 esp32 这种小板子是真好玩啊](https://www.v2ex.com/t/1267930)
+
