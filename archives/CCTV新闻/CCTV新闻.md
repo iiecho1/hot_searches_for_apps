@@ -1,5 +1,43 @@
 ## CCTV新闻 
-### 2026-12-29
+### 2026-12-30
+
++ [中方在联合国安理会强烈谴责美国军事打击古巴](https://news.cctv.com/2026/12/30/ARTIEZNL6kL63Mx9ZtKODXQH261230.shtml)
+
++ [西班牙国王提名费霍为首相候选人](https://news.cctv.com/2026/12/30/ARTI8sCJLODyYBI7yJAazbyx261229.shtml)
+
++ [古特雷斯谴责美国对古巴实施军事打击](https://news.cctv.com/2026/12/29/ARTItQzUiMRh22PNjWGa96NR261229.shtml)
+
++ [胸怀天下，为完善全球治理汇智聚力（和音）](https://news.cctv.com/2026/12/29/ARTI5PwDHwCq23QmGtvxskt6261229.shtml)
+
++ [全球瞭望丨俄媒：中国创新发展经验值得借鉴](https://news.cctv.com/2026/12/29/ARTImQyeMcekMwe95LPrynvk261229.shtml)
+
++ [超级工厂助力中国绿色能源装备丰富全球供给](https://news.cctv.com/2026/12/29/ARTI5mNy52t2gSx4BOki5Btw261229.shtml)
+
++ [认知工作室 | 中国端稳能源饭碗，给世界的是贡献，不是威胁](https://news.cctv.com/2026/12/29/ARTIgHJMAjZEseqJNV88UpIw261229.shtml)
+
++ [英监管机构警告勿向AI智能体透露银行账户信息](https://news.cctv.com/2026/12/29/ARTIxQeFSIjhDFuzwETDOTmJ261229.shtml)
+
++ [加沙卫生部门：以色列军事行动已造成7.5万人死亡](https://news.cctv.com/2026/12/29/ARTIsJ21vz90AMmqYOMnOBr2261229.shtml)
+
++ [尼日利亚中部交通事故致41死71伤](https://news.cctv.com/2026/12/29/ARTI8STTJIT4DRyOgfvpZbM5261229.shtml)
+
++ [中领馆紧急提醒在西澳中国公民注意涉水安全](https://news.cctv.com/2026/12/29/ARTI9ERFcPxPcZakvcSbWFx9261229.shtml)
+
++ [1名中国公民在澳大利亚下海游泳时遭遇离岸流溺亡 中领馆发布安全提醒](https://news.cctv.com/2026/12/29/ARTIEZf2Iv9ErwbCvkn6UFqR261229.shtml)
+
++ [白宫称特朗普将会见多个拉美国家领导人](https://news.cctv.com/2026/12/29/ARTI5sv7vhLEvfHyUzQtfXhJ261229.shtml)
+
++ [巴西、加拿大、墨西哥就古巴局势发表联合声明](https://news.cctv.com/2026/12/29/ARTIRjix4pT0d1K5lGF40yNx261229.shtml)
+
++ [卫星图像显示美军空袭致古巴至少8栋建筑损毁](https://news.cctv.com/2026/12/29/ARTIcxuRZkmdFVM83CZr0ZiY261229.shtml)
+
++ [中领馆提醒墨西哥下加利福尼亚州中国公民注意防范持续强降雨及次生灾害](https://news.cctv.com/2026/12/29/ARTIB4NaYLXprsWP6hVabJbN261229.shtml)
+
++ [墨西哥一中资企业工厂发生严重火灾 中领馆再次提醒中国公民和机构注意防火](https://news.cctv.com/2026/12/29/ARTIHuqx8ZUseyNf2mQxi9Sh261229.shtml)
+
++ [加拿大、巴西、墨西哥三国外长发表联合声明 呼吁美古保持克制](https://news.cctv.com/2026/12/29/ARTIqJbTYsPfcAjx9C2EAyuS261229.shtml)
+
++ [应中俄要求 联合国安理会将召开涉古巴问题紧急会议](https://news.cctv.com/2026/12/29/ARTIQbaM5IiS5xom6iCCc3Fn261229.shtml)
 
 + [以军宣布设立“机器人”军种](https://news.cctv.com/2026/12/29/ARTIUMepN7b7hBWO6iQoWacp261229.shtml)
 
@@ -122,60 +160,4 @@
 + [英国新禁烟法新年生效 违者最低罚200英镑](https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml)
 
 + [日本防卫预算连续15年创新高 鼓吹“新型作战方式”](https://news.cctv.com/2026/12/25/ARTINUb2WLN7U7dJRabYavxn261225.shtml)
-
-+ [特写丨在土耳其感受“中文热”升温](https://news.cctv.com/2026/12/25/ARTIFYjq85pCygiy3w4evj83261225.shtml)
-
-+ [土耳其国产五代战机“可汗”新原型机首飞](https://news.cctv.com/2026/12/25/ARTIfFecB79hQJ6zELaxpIeG261225.shtml)
-
-+ [中使馆发布关于中国公民入境洪都拉斯的注意事项提醒](https://news.cctv.com/2026/12/25/ARTIXHG0UUwELfSXTGeDw9Yi261225.shtml)
-
-+ [韩国海警称珍岛海域船舶碰撞事故暂不会造成大规模海洋污染](https://news.cctv.com/2026/12/25/ARTIMQjkdsHtQbs88481Kct0261225.shtml)
-
-+ [“深海一号”船起航 执行中国大洋101航次科学考察任务](https://news.cctv.com/2026/12/25/ARTIJWet0lvjIFNY37UVVZOv261225.shtml)
-
-+ [伊拉克领海内油轮连遭无人机袭击 损失数亿美元](https://news.cctv.com/2026/12/25/ARTIJZysuI318EeJkAqLPZsw261225.shtml)
-
-+ [韩国西南部海域两船相撞造成重油泄漏](https://news.cctv.com/2026/12/25/ARTIoRqkqw1fJ9tbrY5ehkXB261225.shtml)
-
-+ [特朗普称将通过北约向乌克兰提供“爱国者”拦截弹](https://news.cctv.com/2026/12/25/ARTITOa1tEnx9DJqQuT9dPbA261225.shtml)
-
-+ [美加宇航员未完成空间站故障模块更换任务](https://news.cctv.com/2026/12/25/ARTIki2wbog8jUSDKwTrPjzT261225.shtml)
-
-+ [古巴说反对特立尼达和多巴哥与古巴断交](https://news.cctv.com/2026/12/25/ARTIniSQabt69LaDZtF63aJB261225.shtml)
-
-+ [日本政府敲定2027财年预算 规模创历史新高](https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml)
-
-+ [土耳其启动放弃俄制S-400防空系统进程](https://news.cctv.com/2026/12/25/ARTIrLcqSX045CQCRcxVOk8U261225.shtml)
-
-+ [俄外交部无限期禁止16名外国人入境俄罗斯](https://news.cctv.com/2026/12/25/ARTItucKG7Ya7xtYTyvJwPAm261225.shtml)
-
-+ [配合美国封锁措施 以色列据称正筹划对伊军事行动](https://news.cctv.com/2026/12/25/ARTINuYf3j1GM4z1w5Qfkjbu261225.shtml)
-
-+ [闪评 | 俄乌开启节日停火 能否成为和平转机？](https://news.cctv.com/2026/12/25/ARTIGUjp6oxH5GGAiLpPYfoU261225.shtml)
-
-+ [特朗普称将在几周内决定是否对古巴采取军事行动](https://news.cctv.com/2026/12/25/ARTI5DvkhIj9zJkDvXyWxZtE261225.shtml)
-
-+ [中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员](https://military.cctv.com/2026/12/25/ARTIwBioXsrWRX3PXtgJJFWP261224.shtml)
-
-+ [朝鲜发布备忘录揭露日本加速转向战争国家罪行](https://news.cctv.com/2026/12/24/ARTIYqTnQfjA6GnP5L5bgoyC261224.shtml)
-
-+ [巴西、加拿大、墨西哥就古巴局势发表联合声明](https://news.cctv.com/2026/12/29/ARTIRjix4pT0d1K5lGF40yNx261229.shtml)
-
-+ [卫星图像显示美军空袭致古巴至少8栋建筑损毁](https://news.cctv.com/2026/12/29/ARTIcxuRZkmdFVM83CZr0ZiY261229.shtml)
-
-+ [中领馆提醒墨西哥下加利福尼亚州中国公民注意防范持续强降雨及次生灾害](https://news.cctv.com/2026/12/29/ARTIB4NaYLXprsWP6hVabJbN261229.shtml)
-
-+ [墨西哥一中资企业工厂发生严重火灾 中领馆再次提醒中国公民和机构注意防火](https://news.cctv.com/2026/12/29/ARTIHuqx8ZUseyNf2mQxi9Sh261229.shtml)
-
-+ [加拿大、巴西、墨西哥三国外长发表联合声明 呼吁美古保持克制](https://news.cctv.com/2026/12/29/ARTIqJbTYsPfcAjx9C2EAyuS261229.shtml)
-
-+ [应中俄要求 联合国安理会将召开涉古巴问题紧急会议](https://news.cctv.com/2026/12/29/ARTIQbaM5IiS5xom6iCCc3Fn261229.shtml)
-
-+ [尼日利亚中部交通事故致41死71伤](https://news.cctv.com/2026/12/29/ARTI8STTJIT4DRyOgfvpZbM5261229.shtml)
-
-+ [中领馆紧急提醒在西澳中国公民注意涉水安全](https://news.cctv.com/2026/12/29/ARTI9ERFcPxPcZakvcSbWFx9261229.shtml)
-
-+ [1名中国公民在澳大利亚下海游泳时遭遇离岸流溺亡 中领馆发布安全提醒](https://news.cctv.com/2026/12/29/ARTIEZf2Iv9ErwbCvkn6UFqR261229.shtml)
-
-+ [白宫称特朗普将会见多个拉美国家领导人](https://news.cctv.com/2026/12/29/ARTI5sv7vhLEvfHyUzQtfXhJ261229.shtml)
 
