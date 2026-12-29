@@ -159,3 +159,15 @@
 
 + [朝鲜发布备忘录揭露日本加速转向战争国家罪行](https://news.cctv.com/2026/12/24/ARTIYqTnQfjA6GnP5L5bgoyC261224.shtml)
 
++ [巴西、加拿大、墨西哥就古巴局势发表联合声明](https://news.cctv.com/2026/12/29/ARTIRjix4pT0d1K5lGF40yNx261229.shtml)
+
++ [卫星图像显示美军空袭致古巴至少8栋建筑损毁](https://news.cctv.com/2026/12/29/ARTIcxuRZkmdFVM83CZr0ZiY261229.shtml)
+
++ [中领馆提醒墨西哥下加利福尼亚州中国公民注意防范持续强降雨及次生灾害](https://news.cctv.com/2026/12/29/ARTIB4NaYLXprsWP6hVabJbN261229.shtml)
+
++ [墨西哥一中资企业工厂发生严重火灾 中领馆再次提醒中国公民和机构注意防火](https://news.cctv.com/2026/12/29/ARTIHuqx8ZUseyNf2mQxi9Sh261229.shtml)
+
++ [加拿大、巴西、墨西哥三国外长发表联合声明 呼吁美古保持克制](https://news.cctv.com/2026/12/29/ARTIqJbTYsPfcAjx9C2EAyuS261229.shtml)
+
++ [应中俄要求 联合国安理会将召开涉古巴问题紧急会议](https://news.cctv.com/2026/12/29/ARTIQbaM5IiS5xom6iCCc3Fn261229.shtml)
+

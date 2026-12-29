@@ -101,3 +101,27 @@
 
 + [《RabbitMQ（一）：核心原理、架构与 7 种工作模式详解》](https://blog.csdn.net/2403_87667675/article/details/170817210)
 
++ [AI 客服查订单总答错？用 Spring AI 接入实时订单查询与转人工](https://blog.csdn.net/2403_86779341/article/details/173205256)
+
++ [AI 日报（2026年12月28日）](https://blog.csdn.net/u130130/article/details/173189798)
+
++ [三大深度学习框架全面对比：PyTorch、TensorFlow 与昇思MindSpore](https://blog.csdn.net/weixin_69359007/article/details/173153094)
+
++ [【HRP】规范精讲[1]：从一条广播到心率上线——角色立住、服务上架的完整开场](https://blog.csdn.net/weixin_37800531/article/details/172893881)
+
++ [深度学习实战-基于CNN卷积神经网络的马铃薯植株病害图像识别模型](https://blog.csdn.net/m0_64336780/article/details/166790324)
+
++ [【手机编程】Kotlin 打造全功能 Android 缓存清理工具箱「闪净」：Shizuku 真实清理与文件管理实战](https://blog.csdn.net/nmdbbzcl/article/details/173204529)
+
++ [rust 1.101.0发布：函数级优化、异步内联、WebAssembly 与 Cargo 隐私构建全面升级](https://blog.csdn.net/weixin_48502062/article/details/173202396)
+
++ [工业实时数据分析平台推荐：五款数据库横向对比，什么场景优先选 DolphinDB？](https://blog.csdn.net/lrq13965748542/article/details/173151507)
+
++ [当数据库遇上大模型 - openGauss 如何用向量能力撑起RAG的使用](https://blog.csdn.net/2401_86326742/article/details/173105741)
+
++ [SDN软件定义网络与网络自动化深度解析：从控制器架构、OpenFlow流表到VXLAN与SD-WAN的原理、实验配置及故障排查](https://blog.csdn.net/2201_75791683/article/details/173154811)
+
++ [Sentinel第五篇\_授权规则与规则持久化](https://blog.csdn.net/2502_93799892/article/details/173151318)
+
++ [LLM 安全对齐与提示注入防御：7 类绕过机制、分类器演进与 Agent 架构清单](https://blog.csdn.net/stephen147/article/details/173151485)
+

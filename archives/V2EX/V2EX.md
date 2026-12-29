@@ -21,3 +21,19 @@
 
 + [今年以来，你们都替换了哪些 app？我先来](https://www.v2ex.com/t/1268246)
 
++ [都说现在不会编程的人也能做软件, 有点儿好奇,这里手的&#34;不会编程的人&#34; 已经扩散到多大范围了?](https://www.v2ex.com/t/1268129)
+
++ [又被裁了，烦死个熊人](https://www.v2ex.com/t/1268362)
+
++ [想买个硬壳冲锋衣，大家有推荐的牌子吗？](https://www.v2ex.com/t/1268103)
+
++ [分享一下我们做了 8 个月的 OneShot，以及一些反思和经验](https://www.v2ex.com/t/1268145)
+
++ [Anthropic 公司的这群人到底有什么毛病](https://www.v2ex.com/t/1268114)
+
++ [我这个需求是买 macbook air 好还是 pro 好](https://www.v2ex.com/t/1268254)
+
++ [51.la 太不靠谱了](https://www.v2ex.com/t/1268162)
+
++ [当下程序员出路在哪里？](https://www.v2ex.com/t/1268351)
+
