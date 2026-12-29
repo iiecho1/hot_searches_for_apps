@@ -171,3 +171,11 @@
 
 + [应中俄要求 联合国安理会将召开涉古巴问题紧急会议](https://news.cctv.com/2026/12/29/ARTIQbaM5IiS5xom6iCCc3Fn261229.shtml)
 
++ [尼日利亚中部交通事故致41死71伤](https://news.cctv.com/2026/12/29/ARTI8STTJIT4DRyOgfvpZbM5261229.shtml)
+
++ [中领馆紧急提醒在西澳中国公民注意涉水安全](https://news.cctv.com/2026/12/29/ARTI9ERFcPxPcZakvcSbWFx9261229.shtml)
+
++ [1名中国公民在澳大利亚下海游泳时遭遇离岸流溺亡 中领馆发布安全提醒](https://news.cctv.com/2026/12/29/ARTIEZf2Iv9ErwbCvkn6UFqR261229.shtml)
+
++ [白宫称特朗普将会见多个拉美国家领导人](https://news.cctv.com/2026/12/29/ARTI5sv7vhLEvfHyUzQtfXhJ261229.shtml)
+

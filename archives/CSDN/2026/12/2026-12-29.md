@@ -125,3 +125,47 @@
 
 + [LLM 安全对齐与提示注入防御：7 类绕过机制、分类器演进与 Agent 架构清单](https://blog.csdn.net/stephen147/article/details/173151485)
 
++ [写在 2026 年的末尾，致AI时代迷茫的你](https://blog.csdn.net/Face_FeaR/article/details/173244927)
+
++ [Linux网络——Reactor反应堆模式](https://blog.csdn.net/2501_93697341/article/details/173058935)
+
++ [假冒 Qwen4 模型投毒事件解读：一场不碰权重的 AI 供应链攻击](https://blog.csdn.net/Rqaqedamancy/article/details/173196124)
+
++ [抽屉里还有台闲置安卓机?用OpenList把手机存储变成可访问的文件空间](https://blog.csdn.net/2401_87848736/article/details/173242001)
+
++ [oracle 数据库迁移，真正难的不是把数据搬过去](https://blog.csdn.net/qq_32682301/article/details/173206005)
+
++ [制造业采购订单结构化抽取：TextIn 解析能力对接 ERP/MES，支撑下单流程提效](https://blog.csdn.net/INTSIG/article/details/173201351)
+
++ [Vue 3 动态路由原理解析：Vue Router 和 Vite 如何把后端菜单变成页面？](https://blog.csdn.net/zhouzhongyan/article/details/173194250)
+
++ [【鸿蒙开发】2026鸿蒙创新实践实录用一张通勤班车卡片，把 HarmonyOS 7 的 Form Kit 跑通了一遍](https://blog.csdn.net/lmy_520/article/details/173237729)
+
++ [Maven 项目标识与 POM 继承：Spring Boot 版本配置](https://blog.csdn.net/2401_86112610/article/details/172846275)
+
++ [LabVIEW 崩溃后日志去哪找：先看默认数据目录](https://blog.csdn.net/bjcyck/article/details/173185261)
+
++ [UU 远程鸿蒙端从内测到正式：怎么装、能做什么、边界在哪](https://blog.csdn.net/IRpickstars/article/details/173107888)
+
++ [打破芯片边界：ModelSphere 0.2.0 异构推理架构深度解析](https://blog.csdn.net/lrq13965748542/article/details/173240853)
+
++ [架构、系统、编译套件之间的关系思考问答](https://blog.csdn.net/sinat_27382047/article/details/173204830)
+
++ [【硬核技术实战】用 Rust 编写 3.4MB 工业物联网边缘智能代理：无 GC 确定性延迟与 Modbus 寄存器写入保护](https://blog.csdn.net/jiagoushipro/article/details/173204774)
+
++ [NumPy实测：激活向量压100倍探针还准吗](https://blog.csdn.net/superdangbo/article/details/173201609)
+
++ [全家照片散在不同手机里？用Immich在NAS建立统一家庭相册](https://blog.csdn.net/2401_86326742/article/details/173243501)
+
++ [FDE 落地 + 任务分组 + 业务视图 · 下一阶段开发计划（R231）:hive+hiveteam](https://blog.csdn.net/skywalk8163/article/details/173204024)
+
++ [连键鼠都要单独开会员了？2027移动端远控，免费和付费差在哪](https://blog.csdn.net/hanwangyyds/article/details/173202497)
+
++ [【Redis 使用与原理④】RESP、Pipeline、事务与 Lua：一次请求到底保证了什么](https://blog.csdn.net/weixin_64304261/article/details/173197289)
+
++ [Linux 网络编程实战 3：从 Socket 到联网应用——C/S 架构与服务端开发](https://blog.csdn.net/stellanke/article/details/173197550)
+
++ [【MySQL】数据库六大约束机制与工程实践详解](https://blog.csdn.net/m0_68002296/article/details/173205304)
+
++ [Matlab全桥双向CLLLC闭环控制（Simulink仿真实现）](https://blog.csdn.net/m0_73907476/article/details/173231360)
+
