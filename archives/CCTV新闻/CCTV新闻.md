@@ -167,3 +167,19 @@
 
 + [涉美国大学入学考试作弊 韩国警方逮捕30人](https://news.cctv.com/2026/12/30/ARTIdKXXQGucb0SsB3fPuE7g261229.shtml)
 
++ [比利时警方新年前夕挫败枪击及爆炸图谋 逮捕未成年人等嫌犯](https://news.cctv.com/2026/12/30/ARTIBiOIeSHvhWjfjsfo1Emi261230.shtml)
+
++ [国际社会谴责美国打击古巴 特朗普称美古正在谈判](https://news.cctv.com/2026/12/30/ARTItvKi9sou14WdJbHOlCRF261230.shtml)
+
++ [阿根廷西北部高温致34人死亡](https://news.cctv.com/2026/12/30/ARTIYSrwlrD8OL1NR3RODtcs261230.shtml)
+
++ [民调显示近六成美国受访者反对美军空袭古巴](https://news.cctv.com/2026/12/30/ARTIpaYD8ZbGP1HPku9yyqbO261230.shtml)
+
++ [驻古巴使馆特别提醒中国公民关注国航航班调整](https://news.cctv.com/2026/12/30/ARTIZAhAfvYtm2SLTk4P3xdL261230.shtml)
+
++ [日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露](https://news.cctv.com/2026/12/30/ARTIhKJrYuvfnDPFQO4zV8Di261230.shtml)
+
++ [两架F-16战机在美国亚利桑那州一机场发生碰撞并起火](https://news.cctv.com/2026/12/30/ARTIhkVvHCQrWgRF1jsMrO9M261230.shtml)
+
++ [特朗普称美古正在谈判 进展“非常顺利”](https://news.cctv.com/2026/12/30/ARTIdnhJTgH4RcOw5WQqS3KW261230.shtml)
+

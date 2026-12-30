@@ -117,3 +117,27 @@
 
 + [MuMu模拟器体验：金铲铲165帧、火影120帧，传奇16开搬砖、红果番茄挂一天，Mac端也测了](https://blog.csdn.net/user340/article/details/173251230)
 
++ [详解 Flowable 工作流引擎核心设计：流程版本管理与动态发布机制](https://blog.csdn.net/zhouzhongyan/article/details/173153430)
+
++ [2026高德空间智能开发者大赛：AI agent 城市沙盘 CitySandbox 全栈技术拆解](https://blog.csdn.net/qq_36034945/article/details/173251565)
+
++ [【2026鸿蒙创新实践实录】让更多人读得清楚：给 ClearRead 阅读页加上字号、行距和高对比设置](https://blog.csdn.net/qq_41840843/article/details/173108037)
+
++ [MyIP网络诊断工具部署教程：Ubuntu Docker搭建并远程检查网络连通性](https://blog.csdn.net/2401_84720739/article/details/173247659)
+
++ [CentOS部署Claper互动演讲平台：PPT上传与现场反馈组件配置方法](https://blog.csdn.net/EterNity_TiMe_/article/details/173253108)
+
++ [RabbitMQ 队列满了，收到 NACK 该重发吗？](https://blog.csdn.net/2501_92769340/article/details/173152483)
+
++ [AI编程时的交互方法推荐](https://blog.csdn.net/2401_88601046/article/details/173204161)
+
++ [企业 IM 即时通讯设计：WebSocket 重连后消息补全了吗？](https://blog.csdn.net/ruoyioffice/article/details/173105166)
+
++ [花雕动手做｜ESP-Mosaico 深度解析：jiefang_dash 用 LVGL 复刻 CA-10 卡车机械仪表盘](https://blog.csdn.net/weixin_41659040/article/details/173152246)
+
++ [创建第一个 Spring Boot 项目：从 Maven 工程到 Hello 接口](https://blog.csdn.net/weixin_45627039/article/details/173201627)
+
++ [什么时候用 C++ / Rust / Go？](https://blog.csdn.net/ChailangCompany/article/details/173190779)
+
++ [【手机编程】剪格 · 全功能视频剪辑 App 实战：多段精剪、画中画与 Media3 原生导出](https://blog.csdn.net/nmdbbzcl/article/details/173152399)
+
