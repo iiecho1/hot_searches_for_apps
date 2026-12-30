@@ -101,3 +101,19 @@
 
 + [状态行写成画布尺寸，便签墙在鸿蒙PC上适配 Qt 改取内容区几何](https://blog.csdn.net/2401_89199601/article/details/173153330)
 
++ [制造业采购订单结构化抽取：TextIn 解析能力对接 ERP/MES，支撑下单流程提效](https://blog.csdn.net/INTSIG/article/details/173201351)
+
++ [工业实时数据分析平台推荐：五款数据库横向对比，什么场景优先选 DolphinDB？](https://blog.csdn.net/lrq13965748542/article/details/173151507)
+
++ [【2026鸿蒙创新实践实录】Agent 与 Skill 接入给了我什么新想法：从“写 App“到“编排能力“](https://blog.csdn.net/qq_41840843/article/details/173107908)
+
++ [Linux系统篇（十四）：从冯·诺依曼体系结构到操作系统与系统调用](https://blog.csdn.net/2603_95728536/article/details/173190643)
+
++ [【协同调控】考虑多场景需求改进NSGA‑II 园区多负荷协同调控Matlab实现](https://blog.csdn.net/m0_60703264/article/details/173252112)
+
++ [【火箭滑翔无人机】火箭滑翔无人机气动弹射装置参数化设计与选型分析Matlab实现](https://blog.csdn.net/Matlab_dashi/article/details/173252207)
+
++ [全志T113-S3制作热成像相机](https://blog.csdn.net/m0_38106923/article/details/173194147)
+
++ [MuMu模拟器体验：金铲铲165帧、火影120帧，传奇16开搬砖、红果番茄挂一天，Mac端也测了](https://blog.csdn.net/user340/article/details/173251230)
+

@@ -161,3 +161,9 @@
 
 + [日本防卫预算连续15年创新高 鼓吹“新型作战方式”](https://news.cctv.com/2026/12/25/ARTINUb2WLN7U7dJRabYavxn261225.shtml)
 
++ [胡塞武装称实施4次军事行动 打击沙特境内多个目标](https://news.cctv.com/2026/12/30/ARTIbZfrpJE5sN8sBfmUTvf2261230.shtml)
+
++ [特朗普称俄乌将交换1400名战俘 于31日开始新年停火](https://news.cctv.com/2026/12/30/ARTIIabWKxi7nbM5CFwIqO8J261229.shtml)
+
++ [涉美国大学入学考试作弊 韩国警方逮捕30人](https://news.cctv.com/2026/12/30/ARTIdKXXQGucb0SsB3fPuE7g261229.shtml)
+
