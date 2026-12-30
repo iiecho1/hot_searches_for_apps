@@ -141,3 +141,33 @@
 
 + [【手机编程】剪格 · 全功能视频剪辑 App 实战：多段精剪、画中画与 Media3 原生导出](https://blog.csdn.net/nmdbbzcl/article/details/173152399)
 
++ [客服明明答了，客户为什么还要再问：多轮对话里的注意焦点](https://blog.csdn.net/weixin_74809706/article/details/173003395)
+
++ [Spark - DAG 有向无环图的原理与作业调度流程](https://blog.csdn.net/qq_41187124/article/details/157696556)
+
++ [摩尔线程发布 MTT S180：96GB 显存，最终会卖多少钱？](https://blog.csdn.net/vip_member888/article/details/173250308)
+
++ [【2026鸿蒙创新实践实录】闪控窗与悬浮窗的边界：什么场景该用哪个](https://blog.csdn.net/u014727709/article/details/173155022)
+
++ [本地大模型落地实战-嵌入模型微调：用售后问答对提升领域召回——bge-m3 查询适配层小涨未过噪声底，0.6B 训成嵌入器仍远不如原样 bge-m3](https://blog.csdn.net/xiaofeng10330111/article/details/173006876)
+
++ [两瓶同名酱油勾掉一瓶的采购清单 GroceryList，鸿蒙PC 上的 ArkUI 键值审计](https://blog.csdn.net/weixin_52908342/article/details/173253181)
+
++ [极空间NAS部署Stirling-PDF：本地PDF编辑、水印与裁剪操作实战](https://blog.csdn.net/2301_76147196/article/details/173298661)
+
++ [架构走向云原生，运维体系如何升级——中电金信云原生运维体系解决方案分享](https://blog.csdn.net/zhongdianjinxin/article/details/173241200)
+
++ [C 与 C++ 的区别：从语言定位到实战选型](https://blog.csdn.net/2601_97279490/article/details/173239946)
+
++ [零门槛体验：国内直连GPT-6.3 Astra](https://blog.csdn.net/weixin_66401877/article/details/173245831)
+
++ [SpringAOP（切面编程）：地位极高的统一治理机制](https://blog.csdn.net/2301_79836318/article/details/173152754)
+
++ [C++ 相机图像畸变校正：使用 Halcon 快速实现相机图像畸变校正功能](https://blog.csdn.net/xianzuzhicai/article/details/172930737)
+
++ [DeepSeek Harness v0.4.0-rc.1 升级指南：全文检索、多目录工作区与辅助模型配置](https://blog.csdn.net/2601_96207100/article/details/173245944)
+
++ [开源 WebGPU 数字人 nobody：纯代码造出可捏脸虚拟人，无图片无 3D 扫描](https://blog.csdn.net/2601_96629961/article/details/173249930)
+
++ [【WPF-VisionMaster】机器视觉通用平台（Halcon版）V6.0 发布说明](https://blog.csdn.net/u010975589/article/details/173293711)
+

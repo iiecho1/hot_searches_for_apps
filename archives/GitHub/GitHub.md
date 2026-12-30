@@ -23,3 +23,21 @@
 
 + [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
++ [cursor/plugins](https://github.com/cursor/plugins)
+
++ [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
+
++ [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+
++ [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+
++ [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+
++ [obra/superpowers](https://github.com/obra/superpowers)
+
++ [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
+
++ [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+
++ [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks)
+

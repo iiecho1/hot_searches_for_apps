@@ -183,3 +183,31 @@
 
 + [特朗普称美古正在谈判 进展“非常顺利”](https://news.cctv.com/2026/12/30/ARTIdnhJTgH4RcOw5WQqS3KW261230.shtml)
 
++ [伊媒称本月死于汽车爆炸的伊朗科学家系遭以色列暗杀](https://news.cctv.com/2026/12/30/ARTIVzlYYdJEC3GrH80hW4zE261230.shtml)
+
++ [驻澳大利亚使馆提醒假期来澳中国游客注意海边与游泳活动安全](https://news.cctv.com/2026/12/30/ARTIDBJ04v7sCAnCmjUBYqG6261230.shtml)
+
++ [澳大利亚多地发布最高级别火险警报](https://news.cctv.com/2026/12/30/ARTIv2c7tzndWVFiz5vzgkx8261230.shtml)
+
++ [土耳其国防部：俄制S-400防空系统已运离土耳其](https://news.cctv.com/2026/12/30/ARTIx4QoCpJbv1T8jvgiAJrc261230.shtml)
+
++ [乌国家电力公司：俄军袭击导致乌克兰大范围停电](https://news.cctv.com/2026/12/30/ARTIMIYVQfwXenwXGZ0RjiHd261230.shtml)
+
++ [秘鲁政府扩大暴雨灾害紧急状态范围](https://news.cctv.com/2026/12/30/ARTIEJrRWc5zuYIZT9AittPx261230.shtml)
+
++ [德国居民楼坍塌已致7人死亡](https://news.cctv.com/2026/12/30/ARTIpzjkXHhmbvLaSEzI5dPG261230.shtml)
+
++ [美参议院民主党人要求停止对古巴采取进一步军事行动](https://news.cctv.com/2026/12/30/ARTI53WFaO3TLmBflUdaYvmx261230.shtml)
+
++ [韩国扩大护航任务区 伊朗斥违反国际法](https://news.cctv.com/2026/12/30/ARTIXW3pUVjNfA3b1cdJF5al261230.shtml)
+
++ [荷兰推“禁放令” 查获数百公斤烟花爆竹](https://news.cctv.com/2026/12/30/ARTIxaVmt2Y0CZVwvvFGUKdF261230.shtml)
+
++ [中国展现出宝贵的稳定性与务实感（我眼中的中国）](https://news.cctv.com/2026/12/30/ARTIB6mmuH7lqs3i5r38Kkr4261230.shtml)
+
++ [巴基斯坦旁遮普省一工人宿舍屋顶坍塌 已致4人死亡](https://news.cctv.com/2026/12/30/ARTIRCsa1NpxSeBN82C3ZzW6261230.shtml)
+
++ [日本自卫队员遭霸凌致死事件一嫌疑人否认伤害指控](https://news.cctv.com/2026/12/30/ARTIr4tE4DNt69FWWvyCqzXz261230.shtml)
+
++ [法国数千万房产所有者税务数据因网络攻击失窃](https://news.cctv.com/2026/12/30/ARTI1ZlNGInHMOmVpVhWisUU261230.shtml)
+
