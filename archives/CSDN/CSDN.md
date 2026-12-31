@@ -101,3 +101,19 @@
 
 + [K8s 滚动更新时 ready=false，旧 Pod 为什么还在接请求？EndpointSlice 摘流的 3 道防线](https://blog.csdn.net/2501_92769340/article/details/173253099)
 
++ [开源工程评测｜Huawei/eSDK_K8S_Plugin：华为存储 Kubernetes CSI 插件 L3 静态取证分析](https://blog.csdn.net/TunerT_TQ/article/details/173243573)
+
++ [摩尔线程发布 MTT S180：96GB 显存，最终会卖多少钱？](https://blog.csdn.net/vip_member888/article/details/173250308)
+
++ [【Python极客项目编程】(在GPU中点燃一束 3D 烟火喷泉:用Python与OpenGL打造实时粒子系统)](https://blog.csdn.net/2401_87629362/article/details/173196572)
+
++ [提示词的工程化修养](https://blog.csdn.net/2503_92624912/article/details/173243711)
+
++ [【鸿蒙 PC适配】把开源 API 调试工具 Bruno 搬上鸿蒙 PC：适配了哪些功能，这套技术方案到底怎么搭](https://blog.csdn.net/wanmeijuhao/article/details/173233311)
+
++ [纯 FPGA 的 10G TCP/IP + Windows 网络调试助手](https://blog.csdn.net/qq_21792169/article/details/173296333)
+
++ [FPGA跨时钟域（CDC）设计：脉冲丢失原因、Toggle同步与握手同步的Verilog实现](https://blog.csdn.net/hutx0924/article/details/173186900)
+
++ [Qwen4-35B-A3B（UD-Q4_K_XL）llama.cpp 部署方案](https://blog.csdn.net/iiiiii11/article/details/173301724)
+

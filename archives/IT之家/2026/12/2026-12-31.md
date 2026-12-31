@@ -25,3 +25,9 @@
 
 + [补齐最大短板：iPhone Duo 3 有望首发苹果二代屏下摄像头](https://m.ithome.com/html/1049443.htm)
 
++ [曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列](https://m.ithome.com/html/1049984.htm)
+
++ [马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限](https://m.ithome.com/html/1050061.htm)
+
++ [2027 年汽车国补重磅更新：名下无车、不用置换也能享受，买新能源车最高补贴 1.3 万元](https://m.ithome.com/html/1049659.htm)
+

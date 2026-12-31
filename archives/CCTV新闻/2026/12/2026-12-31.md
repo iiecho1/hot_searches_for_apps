@@ -157,3 +157,13 @@
 
 + [欧安组织拟定轮值主席国安排 暂免“政治瘫痪”](https://news.cctv.com/2026/12/27/ARTIuhvD8jf06X6tdpHCWNM4261227.shtml)
 
++ [联合国秘书长古特雷斯告别纽约联合国总部](https://news.cctv.com/2026/12/31/ARTIJslNPkPvfjn5mZwm6H8q261231.shtml)
+
++ [俄国防部宣布新年期间特别军事行动全线临时停火](https://news.cctv.com/2026/12/31/ARTIFuAnu22tzQXxq5tcRLQp261231.shtml)
+
++ [2026年全球超4400名难民和移民海上遇难或失踪](https://news.cctv.com/2026/12/31/ARTIwb7zxZtJyiJQ2C8fXplL261231.shtml)
+
++ [美国再延长古巴东部部分空域飞行限制](https://news.cctv.com/2026/12/31/ARTIbDAiXusPEgqO8ySpx5Ws261231.shtml)
+
++ [巴拿马航空恢复古巴航线 首架航班抵达哈瓦那](https://news.cctv.com/2026/12/31/ARTICrhz5HTgparUMj2i2tG9261231.shtml)
+
