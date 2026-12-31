@@ -117,3 +117,47 @@
 
 + [Qwen4-35B-A3B（UD-Q4_K_XL）llama.cpp 部署方案](https://blog.csdn.net/iiiiii11/article/details/173301724)
 
++ [从一句想法到一个网页：拉着 AI 把「请5休15」爆改成全年可用的「岁时假历」，用 EdgeOne Makers 发布上线](https://blog.csdn.net/2401_86326742/article/details/173302050)
+
++ [选 Spring AI 还是AgentScope ？或许搭配使用才是最优解](https://blog.csdn.net/zhouzhongyan/article/details/173155617)
+
++ [【人工智能驱动的电催化研究-25】正则化与偏差—方差权衡](https://blog.csdn.net/2402_84593233/article/details/173330655)
+
++ [AI 客服查订单总答错？用 Spring AI 接入实时订单查询与转人工](https://blog.csdn.net/2403_86779341/article/details/173205256)
+
++ [高斯分布：神经网络里那个无处不在的假设](https://blog.csdn.net/2604_97288100/article/details/173204950)
+
++ [【HRP】规范精讲[2]：采集器四步走——从服务发现到心跳入账的收数之路](https://blog.csdn.net/weixin_37800531/article/details/173300814)
+
++ [本地大模型落地实战-复盘与清单：从原型到上线的经验与适用范围——同一套题上终版比第1篇基线多对46道，15条结论被后文改过](https://blog.csdn.net/xiaofeng10330111/article/details/173060220)
+
++ [CentOS 7部署GitLab CE实战：配置公网克隆地址并验证代码推拉](https://blog.csdn.net/2301_76297596/article/details/173205168)
+
++ [Agent 项目从 0 到 1：需求分析、技术选型与架构设计全流程](https://blog.csdn.net/sinat_41617212/article/details/173297340)
+
++ [CVE-2026-136270 拆解：一个环境变量穿透 AT_SECURE，glibc 埋了 26 年的 setuid 提权面](https://blog.csdn.net/2401_86491085/article/details/173294716)
+
++ [在鸿蒙PC 上手作 SQL 的 SqlCraft 怎么修好 lines 访问器与行号刻度（ArkUI 调试）](https://blog.csdn.net/weixin_52908342/article/details/173304886)
+
++ [定时任务与工作流：schedule、APScheduler 与 Airflow 实战](https://blog.csdn.net/vipxieliang/article/details/173239201)
+
++ [巡检机器人物联网卡怎么选？管廊隧道山区变电站的 3 条路](https://blog.csdn.net/jioteehy/article/details/173252952)
+
++ [RAGFlow本地化部署完整指南：从Docker到生产环境，含4个必踩的坑与Dify选型对比](https://blog.csdn.net/u013558123/article/details/173281071)
+
++ [云原生镜像构建工具Buildpacks](https://blog.csdn.net/lonelymanontheway/article/details/173289967)
+
++ [硬盘被拆走也不怕｜FDE扇区级全盘加密，守住终端数据最后一道门](https://blog.csdn.net/lygtian/article/details/173234762)
+
++ [金融系统安全架构设计：业务授权、密码设施与可信恢复验收](https://blog.csdn.net/king1359874550/article/details/173197988)
+
++ [KingbaseES 定时任务没跑？DBMS_JOB 配置、BROKEN 与状态排查](https://blog.csdn.net/augen1355/article/details/173298352)
+
++ [WorkBuddy 打通企业微信实操（上篇）：信创电脑怎么装、企微机器人怎么建、连不上怎么查](https://blog.csdn.net/q82889141/article/details/173333304)
+
++ [鸿蒙空间音频开发实战：ArkTS能力查询与OHAudioSuite三维渲染](https://blog.csdn.net/qq_63223749/article/details/173300324)
+
++ [Rust 项目依赖太多编译慢到怀疑人生，sccache 编译缓存加 mold 链接器提速实测](https://blog.csdn.net/no1coder/article/details/173198205)
+
++ [Word/PDF/MD文章与论文实现一键智能转PPT用于演讲与答辩的免费绿色软件 MD2PPT](https://blog.csdn.net/beijinghorn/article/details/173295418)
+

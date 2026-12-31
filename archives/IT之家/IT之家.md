@@ -31,3 +31,19 @@
 
 + [2027 年汽车国补重磅更新：名下无车、不用置换也能享受，买新能源车最高补贴 1.3 万元](https://m.ithome.com/html/1049659.htm)
 
++ [小米 SU7 与极氪 007 对撞案二审落槌：百万粉汽车博主被判刑一年八个月，并处罚金十万元](https://m.ithome.com/html/1050079.htm)
+
++ [至高 1000 元，华为 Mate 90 手机全系限时优惠](https://m.ithome.com/html/1050084.htm)
+
++ [正版 Win11 激活失败，微软客服竟用破解脚本救场](https://m.ithome.com/html/1050068.htm)
+
++ [玛莎拉蒂两款新车被曝在中国、欧洲市场与尊界 S800 共享电池、电机及电子架构](https://m.ithome.com/html/1050045.htm)
+
++ [“7 天”到底怎么算？女子花 1.6 万买苹果 iPhone Duo 遇退货扯皮](https://m.ithome.com/html/1050150.htm)
+
++ [腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动](https://m.ithome.com/html/1050193.htm)
+
++ [AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](https://m.ithome.com/html/1050058.htm)
+
++ [安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%](https://m.ithome.com/html/1050144.htm)
+

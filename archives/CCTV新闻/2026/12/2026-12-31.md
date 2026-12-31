@@ -167,3 +167,17 @@
 
 + [巴拿马航空恢复古巴航线 首架航班抵达哈瓦那](https://news.cctv.com/2026/12/31/ARTICrhz5HTgparUMj2i2tG9261231.shtml)
 
++ [日本新潟县发生交通事故 3名中国香港游客死亡](https://news.cctv.com/2026/12/31/ARTIov8Pt6eDvL7GGle02PnD261231.shtml)
+
++ [土耳其一大巴坠入峡谷致20余人死亡](https://news.cctv.com/2026/12/31/ARTIVaIPjJSCbUR4UPWLlQjy261231.shtml)
+
++ [特朗普签署行政令 禁止从美国向索马里汇款](https://news.cctv.com/2026/12/31/ARTIsAickzIt88qmI4Fu5VZo261231.shtml)
+
++ [涉嫌损坏他人财物 一驻日美军士兵被逮捕](https://news.cctv.com/2026/12/31/ARTIOShYxg4oN5iO4IGppeQh261231.shtml)
+
++ [古巴副外长：目前古美没有进行谈判](https://news.cctv.com/2026/12/31/ARTI01basr9jv6Y4Go9ZEWaO261231.shtml)
+
++ [美以官员：特朗普正考虑对伊朗发动新一轮军事打击](https://news.cctv.com/2026/12/31/ARTIfPtxvystRU1CTGU5XaIn261231.shtml)
+
++ [多轮民调显示：超半数美国人反对袭击古巴](https://news.cctv.com/2026/12/31/ARTIBE8fa3LcHsoKvXTs1vja261231.shtml)
+
