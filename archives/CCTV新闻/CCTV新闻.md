@@ -157,3 +157,7 @@
 
 + [相向而行，读懂世界眼中的中国（望海楼）](https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml)
 
++ [消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹](https://news.cctv.com/2027/01/01/ARTIZtU3VSQqzk6N7WvvS3JN270101.shtml)
+
++ [美国总统特朗普签署航空安全法案](https://news.cctv.com/2027/01/01/ARTIyzher3yUcONMBOpI9B9Y270101.shtml)
+

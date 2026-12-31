@@ -101,3 +101,23 @@
 
 + [巡检机器人物联网卡怎么选？管廊隧道山区变电站的 3 条路](https://blog.csdn.net/jioteehy/article/details/173252952)
 
++ [eBPF 云原生实战：可观测性、网络与安全的统一数据面](https://blog.csdn.net/vipxieliang/article/details/173338878)
+
++ [Agent 项目从 0 到 1：需求分析、技术选型与架构设计全流程](https://blog.csdn.net/sinat_41617212/article/details/173297340)
+
++ [制造业采购订单结构化抽取：TextIn 解析能力对接 ERP/MES，支撑下单流程提效](https://blog.csdn.net/INTSIG/article/details/173201351)
+
++ [AI 治理开始分级，具身模型开始开源](https://blog.csdn.net/weixin_64304261/article/details/173237595)
+
++ [gpt-oss-20b vLLM Ubuntu 单卡 24GB/16GB 部署实战：原生 MXFP4 MoE、Harmony 推理等级与离线词表避坑](https://blog.csdn.net/iduiui997/article/details/173301385)
+
++ [hive/spark任务优化心得](https://blog.csdn.net/weixin_45746689/article/details/173292889)
+
++ [《FDE 45讲：企业AI应用开发与交付实战》15 - Prompt Engineering：企业级提示词设计与优化](https://blog.csdn.net/IT_ORACLE/article/details/172428687)
+
++ [未来之窗生命7-DevOps多协议自动检测反馈-东方仙盟](https://blog.csdn.net/cybersnow/article/details/173301689)
+
++ [WorkBuddy 打通企业微信实操（上篇）：信创电脑怎么装、企微机器人怎么建、连不上怎么查](https://blog.csdn.net/q82889141/article/details/173333304)
+
++ [腾讯混元 Hypa 用编程 Agent 控机器人之后：把 Claude Code/Codex 框架接上真机，先过安全包络、观测时效、动作看门狗、外部完工核验与虚实灰度五道闸门](https://blog.csdn.net/qq_29737119/article/details/173281338)
+
