@@ -1,5 +1,33 @@
 ## CCTV新闻 
-### 2026-12-31
+### 2027-01-01
+
++ [以军称正为联黎部队逐步撤出黎巴嫩南部做准备](https://news.cctv.com/2026/12/31/ARTIsXV2tHS73uw6RU0h5NZ8261231.shtml)
+
++ [观天下·人物丨古特雷斯这十年：在风暴中守护联合国](https://news.cctv.com/2026/12/31/ARTIp0Bwlq1GbVguGQ8zJ5S9261231.shtml)
+
++ [日本新潟县发生交通事故 3名中国香港游客死亡](https://news.cctv.com/2026/12/31/ARTIov8Pt6eDvL7GGle02PnD261231.shtml)
+
++ [土耳其一大巴坠入峡谷致20余人死亡](https://news.cctv.com/2026/12/31/ARTIVaIPjJSCbUR4UPWLlQjy261231.shtml)
+
++ [特朗普签署行政令 禁止从美国向索马里汇款](https://news.cctv.com/2026/12/31/ARTIsAickzIt88qmI4Fu5VZo261231.shtml)
+
++ [涉嫌损坏他人财物 一驻日美军士兵被逮捕](https://news.cctv.com/2026/12/31/ARTIOShYxg4oN5iO4IGppeQh261231.shtml)
+
++ [古巴副外长：目前古美没有进行谈判](https://news.cctv.com/2026/12/31/ARTI01basr9jv6Y4Go9ZEWaO261231.shtml)
+
++ [美以官员：特朗普正考虑对伊朗发动新一轮军事打击](https://news.cctv.com/2026/12/31/ARTIfPtxvystRU1CTGU5XaIn261231.shtml)
+
++ [多轮民调显示：超半数美国人反对袭击古巴](https://news.cctv.com/2026/12/31/ARTIBE8fa3LcHsoKvXTs1vja261231.shtml)
+
++ [联合国秘书长古特雷斯告别纽约联合国总部](https://news.cctv.com/2026/12/31/ARTIJslNPkPvfjn5mZwm6H8q261231.shtml)
+
++ [俄国防部宣布新年期间特别军事行动全线临时停火](https://news.cctv.com/2026/12/31/ARTIFuAnu22tzQXxq5tcRLQp261231.shtml)
+
++ [2026年全球超4400名难民和移民海上遇难或失踪](https://news.cctv.com/2026/12/31/ARTIwb7zxZtJyiJQ2C8fXplL261231.shtml)
+
++ [美国再延长古巴东部部分空域飞行限制](https://news.cctv.com/2026/12/31/ARTIbDAiXusPEgqO8ySpx5Ws261231.shtml)
+
++ [巴拿马航空恢复古巴航线 首架航班抵达哈瓦那](https://news.cctv.com/2026/12/31/ARTICrhz5HTgparUMj2i2tG9261231.shtml)
 
 + [普京：俄方寻求持久、全面、和平解决乌克兰问题](https://news.cctv.com/2026/12/31/ARTIbaiharmFiW3lieQtW0T9261231.shtml)
 
@@ -128,56 +156,4 @@
 + [澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”](https://news.cctv.com/2026/12/28/ARTI3oemhhunNgoJkZUsS2u7261228.shtml)
 
 + [相向而行，读懂世界眼中的中国（望海楼）](https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml)
-
-+ [接住“China Haul”入境消费流量（览胜观潮）](https://news.cctv.com/2026/12/28/ARTIJSnUlMwPZoXCvoOeY4wK261228.shtml)
-
-+ [美称打击古巴“规模有限”  无进一步行动计划](https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml)
-
-+ [特朗普发布多张疑似哈瓦那港的照片](https://news.cctv.com/2026/12/28/ARTI7xLiL1Wseb4QykLeRnQp261228.shtml)
-
-+ [特朗普称美军已对古巴发动精确打击](https://news.cctv.com/2026/12/28/ARTIqFIDdK27K75n1BOjOE31261228.shtml)
-
-+ [视频丨中央广播电视总台发布2026国内、国际十大新闻](https://news.cctv.com/2026/12/28/ARTIoyGM4uMnM3JN85INU3mp261228.shtml)
-
-+ [塞尔维亚总统候选人萨伊契奇发表胜选讲话](https://news.cctv.com/2026/12/28/ARTI9Il9WHJiVKVLayXkOLlV261228.shtml)
-
-+ [普京：希望乌克兰实现和平 俄方愿恢复与欧洲全面关系](https://news.cctv.com/2026/12/28/ARTImJGLr7ttJpCtXyF3BBiz261228.shtml)
-
-+ [罔顾民意 日本自民党各地方分支重启筹款派对](https://news.cctv.com/2026/12/28/ARTI4wc7BjgJvIfxA0QqujxX261227.shtml)
-
-+ [深观察｜以色列百余名前政要为何警告内战风险？](https://news.cctv.com/2026/12/28/ARTIPRvBbu0a55JnImb2WdB4261227.shtml)
-
-+ [东观军情｜韩国宣布建造核潜艇 背后有何深谋算？](https://news.cctv.com/2026/12/28/ARTIuZswrfuBv4WyuI0nK9NY261227.shtml)
-
-+ [古巴国家主席：古巴不会投降 也不会措手不及](https://news.cctv.com/2026/12/28/ARTIRWlbC5p3J4uZPSsxEUzS261227.shtml)
-
-+ [一张泛黄卡纸和一沓老照片——写在中国援纳医疗队派遣30周年之际](https://news.cctv.com/2026/12/27/ARTIkTS1yKmGA4bNIsB7shFB261227.shtml)
-
-+ [护佑安宁，做世界和平的建设者](https://news.cctv.com/2026/12/27/ARTIs2EA3C4rqv0kragiu2Kr261227.shtml)
-
-+ [欧安组织拟定轮值主席国安排 暂免“政治瘫痪”](https://news.cctv.com/2026/12/27/ARTIuhvD8jf06X6tdpHCWNM4261227.shtml)
-
-+ [联合国秘书长古特雷斯告别纽约联合国总部](https://news.cctv.com/2026/12/31/ARTIJslNPkPvfjn5mZwm6H8q261231.shtml)
-
-+ [俄国防部宣布新年期间特别军事行动全线临时停火](https://news.cctv.com/2026/12/31/ARTIFuAnu22tzQXxq5tcRLQp261231.shtml)
-
-+ [2026年全球超4400名难民和移民海上遇难或失踪](https://news.cctv.com/2026/12/31/ARTIwb7zxZtJyiJQ2C8fXplL261231.shtml)
-
-+ [美国再延长古巴东部部分空域飞行限制](https://news.cctv.com/2026/12/31/ARTIbDAiXusPEgqO8ySpx5Ws261231.shtml)
-
-+ [巴拿马航空恢复古巴航线 首架航班抵达哈瓦那](https://news.cctv.com/2026/12/31/ARTICrhz5HTgparUMj2i2tG9261231.shtml)
-
-+ [日本新潟县发生交通事故 3名中国香港游客死亡](https://news.cctv.com/2026/12/31/ARTIov8Pt6eDvL7GGle02PnD261231.shtml)
-
-+ [土耳其一大巴坠入峡谷致20余人死亡](https://news.cctv.com/2026/12/31/ARTIVaIPjJSCbUR4UPWLlQjy261231.shtml)
-
-+ [特朗普签署行政令 禁止从美国向索马里汇款](https://news.cctv.com/2026/12/31/ARTIsAickzIt88qmI4Fu5VZo261231.shtml)
-
-+ [涉嫌损坏他人财物 一驻日美军士兵被逮捕](https://news.cctv.com/2026/12/31/ARTIOShYxg4oN5iO4IGppeQh261231.shtml)
-
-+ [古巴副外长：目前古美没有进行谈判](https://news.cctv.com/2026/12/31/ARTI01basr9jv6Y4Go9ZEWaO261231.shtml)
-
-+ [美以官员：特朗普正考虑对伊朗发动新一轮军事打击](https://news.cctv.com/2026/12/31/ARTIfPtxvystRU1CTGU5XaIn261231.shtml)
-
-+ [多轮民调显示：超半数美国人反对袭击古巴](https://news.cctv.com/2026/12/31/ARTIBE8fa3LcHsoKvXTs1vja261231.shtml)
 
