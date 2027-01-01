@@ -1,5 +1,27 @@
 ## CCTV新闻 
-### 2027-01-01
+### 2027-01-02
+
++ [巴基斯坦外交部：印巴交换在押人员名单](https://news.cctv.com/2027/01/01/ARTIjqkWstGZa6X2rA2QzBFl270101.shtml)
+
++ [印度与巴基斯坦互换核设施清单](https://news.cctv.com/2027/01/01/ARTI3b26xBU9TpMH0yimvMmV270101.shtml)
+
++ [美国宣布对加拿大乘用车加征关税 加方强硬回应](https://news.cctv.com/2027/01/01/ARTIgjfKAZAF81FZN9fsDPgW270101.shtml)
+
++ [印尼中苏拉威西省洪灾已致5人死亡 约12人失踪](https://news.cctv.com/2027/01/01/ARTIF83oyIbJgvr4aLDrIbMk270101.shtml)
+
++ [法国发生新年篝火爆燃事故 已致20人受伤](https://news.cctv.com/2027/01/01/ARTIm5UZqbOuSVFsM9yUAQhq270101.shtml)
+
++ [挪威将担任2027年欧安组织轮值主席国](https://news.cctv.com/2027/01/01/ARTIH12AycWEZcXMld7D6tgd270101.shtml)
+
++ [刚果（金）政府与反政府联盟同意人道主义停火](https://news.cctv.com/2027/01/01/ARTID0HZVZHQ4Bj6qjAQ2Meo270101.shtml)
+
++ [特朗普称对伊朗没有“迫在眉睫”的行动](https://news.cctv.com/2027/01/01/ARTI7pHsRFyn7dYhB7kZmjoO270101.shtml)
+
++ [希腊15岁以下人群社交媒体禁令今起生效](https://news.cctv.com/2027/01/01/ARTIv1Zm2m4ksMeeV2FDe7FW270101.shtml)
+
++ [消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹](https://news.cctv.com/2027/01/01/ARTIZtU3VSQqzk6N7WvvS3JN270101.shtml)
+
++ [美国总统特朗普签署航空安全法案](https://news.cctv.com/2027/01/01/ARTIyzher3yUcONMBOpI9B9Y270101.shtml)
 
 + [以军称正为联黎部队逐步撤出黎巴嫩南部做准备](https://news.cctv.com/2026/12/31/ARTIsXV2tHS73uw6RU0h5NZ8261231.shtml)
 
@@ -134,48 +156,4 @@
 + [联合国秘书长谴责美国对古巴发动军事打击](https://news.cctv.com/2026/12/29/ARTIzMRoRUxOlt8khc0T0odj261229.shtml)
 
 + [美军公布对古军事行动细节 称正在与古巴保持密切接触](https://news.cctv.com/2026/12/29/ARTInqW7oeLZInOfShTsklnf261229.shtml)
-
-+ [特朗普称不认为有必要对古巴采取更多行动](https://news.cctv.com/2026/12/28/ARTIGrCvvWM6dNOeqt2reCvn261228.shtml)
-
-+ [一中国公民在瓦加杜古遭枪击身亡，中使馆通报](https://news.cctv.com/2026/12/28/ARTITQWOiQlYn4TltM01xX2A261228.shtml)
-
-+ [特朗普宣称对古巴的打击“完全成功”](https://news.cctv.com/2026/12/28/ARTI9peJuDk68EjjDGUswt4L261228.shtml)
-
-+ [特朗普称可能会对古巴发动更多军事打击](https://news.cctv.com/2026/12/28/ARTIYDldBr7SZHYJYQk5vGm3261228.shtml)
-
-+ [古巴否认与美国进行任何谈判](https://news.cctv.com/2026/12/28/ARTIQszyeQQxbP0kKhU1FsLf261228.shtml)
-
-+ [古巴外长称美国外交人员必须立即撤离古巴](https://news.cctv.com/2026/12/28/ARTIz2TCF3KpqA3H7hgBAtED261228.shtml)
-
-+ [古巴宣布与美国断交](https://news.cctv.com/2026/12/28/ARTIgYA6quRAKJiiOroOWNVE261228.shtml)
-
-+ [美国航空取消24个往返古巴航班](https://news.cctv.com/2026/12/28/ARTIVHZAem39wsWggEUWKj5X261228.shtml)
-
-+ [这一年，外媒眼中的中国](https://news.cctv.com/2026/12/28/ARTIXcabig1iyVpwzpQaFTMK261228.shtml)
-
-+ [澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”](https://news.cctv.com/2026/12/28/ARTI3oemhhunNgoJkZUsS2u7261228.shtml)
-
-+ [相向而行，读懂世界眼中的中国（望海楼）](https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml)
-
-+ [消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹](https://news.cctv.com/2027/01/01/ARTIZtU3VSQqzk6N7WvvS3JN270101.shtml)
-
-+ [美国总统特朗普签署航空安全法案](https://news.cctv.com/2027/01/01/ARTIyzher3yUcONMBOpI9B9Y270101.shtml)
-
-+ [刚果（金）政府与反政府联盟同意人道主义停火](https://news.cctv.com/2027/01/01/ARTID0HZVZHQ4Bj6qjAQ2Meo270101.shtml)
-
-+ [特朗普称对伊朗没有“迫在眉睫”的行动](https://news.cctv.com/2027/01/01/ARTI7pHsRFyn7dYhB7kZmjoO270101.shtml)
-
-+ [希腊15岁以下人群社交媒体禁令今起生效](https://news.cctv.com/2027/01/01/ARTIv1Zm2m4ksMeeV2FDe7FW270101.shtml)
-
-+ [巴基斯坦外交部：印巴交换在押人员名单](https://news.cctv.com/2027/01/01/ARTIjqkWstGZa6X2rA2QzBFl270101.shtml)
-
-+ [印度与巴基斯坦互换核设施清单](https://news.cctv.com/2027/01/01/ARTI3b26xBU9TpMH0yimvMmV270101.shtml)
-
-+ [美国宣布对加拿大乘用车加征关税 加方强硬回应](https://news.cctv.com/2027/01/01/ARTIgjfKAZAF81FZN9fsDPgW270101.shtml)
-
-+ [印尼中苏拉威西省洪灾已致5人死亡 约12人失踪](https://news.cctv.com/2027/01/01/ARTIF83oyIbJgvr4aLDrIbMk270101.shtml)
-
-+ [法国发生新年篝火爆燃事故 已致20人受伤](https://news.cctv.com/2027/01/01/ARTIm5UZqbOuSVFsM9yUAQhq270101.shtml)
-
-+ [挪威将担任2027年欧安组织轮值主席国](https://news.cctv.com/2027/01/01/ARTIH12AycWEZcXMld7D6tgd270101.shtml)
 
