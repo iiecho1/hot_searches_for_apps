@@ -161,3 +161,9 @@
 
 + [美国总统特朗普签署航空安全法案](https://news.cctv.com/2027/01/01/ARTIyzher3yUcONMBOpI9B9Y270101.shtml)
 
++ [刚果（金）政府与反政府联盟同意人道主义停火](https://news.cctv.com/2027/01/01/ARTID0HZVZHQ4Bj6qjAQ2Meo270101.shtml)
+
++ [特朗普称对伊朗没有“迫在眉睫”的行动](https://news.cctv.com/2027/01/01/ARTI7pHsRFyn7dYhB7kZmjoO270101.shtml)
+
++ [希腊15岁以下人群社交媒体禁令今起生效](https://news.cctv.com/2027/01/01/ARTIv1Zm2m4ksMeeV2FDe7FW270101.shtml)
+

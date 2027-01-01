@@ -121,3 +121,17 @@
 
 + [腾讯混元 Hypa 用编程 Agent 控机器人之后：把 Claude Code/Codex 框架接上真机，先过安全包络、观测时效、动作看门狗、外部完工核验与虚实灰度五道闸门](https://blog.csdn.net/qq_29737119/article/details/173281338)
 
++ [机器学习（09）：概率论、参数估计与决策理论](https://blog.csdn.net/2401_83830408/article/details/173342273)
+
++ [Hive 文件格式对决:TextFile、ORC 与 Parquet：从存储效率、查询性能到压缩能力的全维度实战对比](https://blog.csdn.net/qq_41840843/article/details/173329359)
+
++ [LabVIEW 项目移到另一台电脑：Zip、源码发行包和存旧版本](https://blog.csdn.net/bjcyck/article/details/173281743)
+
++ [服务韧性实战：超时、重试、熔断、降级与隔离](https://blog.csdn.net/m0_62221377/article/details/173296690)
+
++ [云原生镜像构建工具Buildpacks](https://blog.csdn.net/lonelymanontheway/article/details/173289967)
+
++ [具身机器人 Sim-to-Real 视觉解耦](https://blog.csdn.net/Cat_fish_snow/article/details/173288545)
+
++ [SDK version issue 90725 报错处理，上传前检查 ipa 的 iOS SDK 版本](https://blog.csdn.net/2501_91600747/article/details/173295738)
+

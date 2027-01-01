@@ -25,3 +25,21 @@
 
 + [最高降 600 元，消息称 OPPO 明年 1 月 1 日对部分机型降价](https://m.ithome.com/html/1050452.htm)
 
++ [华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%](https://m.ithome.com/html/1050668.htm)
+
++ [原“死了么”App 团队完成近 1000 万融资，估值 2 亿元](https://m.ithome.com/html/1050620.htm)
+
++ [眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印](https://m.ithome.com/html/1050660.htm)
+
++ [苹果玩起“魔术”：iPhone 20 Pro 视觉零边框探秘，透镜效应藏起黑边](https://m.ithome.com/html/1050532.htm)
+
++ [小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡](https://m.ithome.com/html/1050658.htm)
+
++ [1TB 不一定比 512GB 更好：消息称 2027 年国产手机“对标苹果”也要上 QLC 闪存](https://m.ithome.com/html/1050354.htm)
+
++ [英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070](https://m.ithome.com/html/1050665.htm)
+
++ [投票：手机、电脑、多数家电退出 2027 年“国补”，你还考虑换新吗？](https://m.ithome.com/html/1050230.htm)
+
++ [曝中国电信一子公司全员绩效为零，通知称“今年全额绩效超支，明年也要严控”](https://m.ithome.com/html/1050525.htm)
+
