@@ -43,3 +43,19 @@
 
 + [曝中国电信一子公司全员绩效为零，通知称“今年全额绩效超支，明年也要严控”](https://m.ithome.com/html/1050525.htm)
 
++ [2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、吉利 312 万辆、奇瑞 302 万辆（实时更新）](https://m.ithome.com/html/1050695.htm)
+
++ [小米 SU7 年度限定色“薰衣草紫”0 点开售：限时免费，可选同色轮毂](https://m.ithome.com/html/1050658.htm)
+
++ [雷军率先“交卷”：2026 年，小米汽车全年交付超 43 万台](https://m.ithome.com/html/1050683.htm)
+
++ [Win11 将迎史诗级视觉统一：微软改造约 30 年 MMC 老古董界面，全力优化 WinUI 显示密度](https://m.ithome.com/html/1050684.htm)
+
++ [苹果 iPhone 18 标准版曝光：后摄药丸改独立凸起，取消双色背板](https://m.ithome.com/html/1050774.htm)
+
++ [Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官](https://m.ithome.com/html/1050669.htm)
+
++ [比亚迪电子执行董事江向荣被刑事拘留](https://m.ithome.com/html/1050724.htm)
+
++ [国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造](https://m.ithome.com/html/1050766.htm)
+

@@ -167,3 +167,15 @@
 
 + [希腊15岁以下人群社交媒体禁令今起生效](https://news.cctv.com/2027/01/01/ARTIv1Zm2m4ksMeeV2FDe7FW270101.shtml)
 
++ [巴基斯坦外交部：印巴交换在押人员名单](https://news.cctv.com/2027/01/01/ARTIjqkWstGZa6X2rA2QzBFl270101.shtml)
+
++ [印度与巴基斯坦互换核设施清单](https://news.cctv.com/2027/01/01/ARTI3b26xBU9TpMH0yimvMmV270101.shtml)
+
++ [美国宣布对加拿大乘用车加征关税 加方强硬回应](https://news.cctv.com/2027/01/01/ARTIgjfKAZAF81FZN9fsDPgW270101.shtml)
+
++ [印尼中苏拉威西省洪灾已致5人死亡 约12人失踪](https://news.cctv.com/2027/01/01/ARTIF83oyIbJgvr4aLDrIbMk270101.shtml)
+
++ [法国发生新年篝火爆燃事故 已致20人受伤](https://news.cctv.com/2027/01/01/ARTIm5UZqbOuSVFsM9yUAQhq270101.shtml)
+
++ [挪威将担任2027年欧安组织轮值主席国](https://news.cctv.com/2027/01/01/ARTIH12AycWEZcXMld7D6tgd270101.shtml)
+

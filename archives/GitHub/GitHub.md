@@ -23,3 +23,19 @@
 
 + [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)
 
++ [t8y2/motty](https://github.com/t8y2/motty)
+
++ [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+
++ [google/osv-scanner](https://github.com/google/osv-scanner)
+
++ [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
+
++ [unslothai/unsloth](https://github.com/unslothai/unsloth)
+
++ [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)
+
++ [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
+
++ [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)
+

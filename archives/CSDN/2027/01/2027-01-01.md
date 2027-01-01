@@ -135,3 +135,71 @@
 
 + [SDK version issue 90725 报错处理，上传前检查 ipa 的 iOS SDK 版本](https://blog.csdn.net/2501_91600747/article/details/173295738)
 
++ [能做检索的 AI 到处都有，能被验证的才是门槛](https://blog.csdn.net/weixin_62244995/article/details/173153108)
+
++ [Spring Boot Web：URL 映射与静态资源访问](https://blog.csdn.net/2401_86112610/article/details/172846947)
+
++ [CLI供事实、AI管编排：远程设备巡检的自动化分工实践（ToDesk CLI）](https://blog.csdn.net/u014727709/article/details/173374603)
+
++ [Spring Boot 3.5 结构化日志与任务装饰器：那些“小特性“带来的运维质变](https://blog.csdn.net/vipxieliang/article/details/173284605)
+
++ [ToDesk和UU远程哪个好？鸿蒙_Linux_AI跑任务，远控三场景深度实测](https://blog.csdn.net/2302_78391795/article/details/173337455)
+
++ [优秀的数据分析研究思路探索](https://blog.csdn.net/futurn_hero/article/details/173249184)
+
++ [想进入人工智能行业，可以考哪些专业技能认证？](https://blog.csdn.net/2508_93342305/article/details/173344593)
+
++ [1、数据库/向量数据库](https://blog.csdn.net/weixin_44986037/article/details/173301188)
+
++ [SSM框架(Spring+SpringMVC+Maven高级+SpringBoot+MyBatisPlus)](https://blog.csdn.net/qq_45152970/article/details/172744508)
+
++ [Spark 与 Hive 集成：元数据共享与兼容性问题深度解析与实战避坑指南](https://blog.csdn.net/qq_41840843/article/details/173367223)
+
++ [Java 17 升 Java 21：Spring Boot 2.7 到 3.2 的迁移断点](https://blog.csdn.net/u012181857/article/details/173054186)
+
++ [从2026看2027前端发展趋势](https://blog.csdn.net/weixin_40017641/article/details/173342951)
+
++ [微信小程序 view 组件详解：属性、布局能力与实战案例](https://blog.csdn.net/2501_94660483/article/details/173301835)
+
++ [Android实战进阶 - 自定义RulerView卷尺控件，搞定收益目标选择](https://blog.csdn.net/qq_20451879/article/details/173248546)
+
++ [大模型结构化输出全解析](https://blog.csdn.net/2503_92624912/article/details/173343169)
+
++ [在鸿蒙 PC 上用 Qt 6.12 接上碰一碰分享：一次 NAPI / ArkTS 桥接实战](https://blog.csdn.net/qq8864/article/details/173376716)
+
++ [SaaS、自研还是私有化源码交付怎么选？4 本账算清（附 Spring Boot 验收清单）](https://blog.csdn.net/Roinli/article/details/173304286)
+
++ [Linux 进程信号](https://blog.csdn.net/2401_87570983/article/details/173103691)
+
++ [2027 国产时序数据库选型：分三类对比，DolphinDB 拆解](https://blog.csdn.net/2401_85686768/article/details/173375262)
+
++ [软件系统架构评估方法及其应用](https://blog.csdn.net/ai_coder_ai/article/details/173338867)
+
++ [C# 结构体与类，核心区别与选型避坑](https://blog.csdn.net/B0Bo0601/article/details/173200547)
+
++ [Python 实战：基于 OpenAI SDK 实现 GPT、Claude、Gemini、DeepSeek 多模型统一接入与故障自动降级](https://blog.csdn.net/m0_71858447/article/details/173294157)
+
++ [钉钉机器人开发：从 Webhook 到 Stream 双向通信](https://blog.csdn.net/2403_87740391/article/details/173345364)
+
++ [GitHub 今日仓库推荐：Horizon 怎样分别整理技术新闻和工程博客](https://blog.csdn.net/qq_14965807/article/details/173341213)
+
++ [国产 Maven 私服推荐：Gitee Repo 与 Nexus 的选型对比与落地路径](https://blog.csdn.net/qq_26761289/article/details/173294538)
+
++ [Zed Markdown 一款基于 Rust GPUI 的极速编辑器](https://blog.csdn.net/bluishglc/article/details/173288841)
+
++ [甲骨文向博通借款157亿美元买下OpenAI定制芯片，2630亿美元表外租约再添新杠杆](https://blog.csdn.net/math_bearrr/article/details/173344778)
+
++ [贴一段 MySQL 建表 DDL 自动推断外键并切出陈氏 E-R 图：新版图搭子画布与多工具互通实测](https://blog.csdn.net/dianleai/article/details/173291269)
+
++ [零信任架构实战：基于海宇新能源改表电池报告构建自动化车队三电巡检网关](https://blog.csdn.net/haiyufuwu/article/details/173328514)
+
++ [阿里云k8s集群pod删除一个还原一个](https://blog.csdn.net/nbspzs/article/details/173337529)
+
++ [Realtek 音频管理器怎么开？避坑指南](https://blog.csdn.net/2205_76017107/article/details/173342801)
+
++ [GitHub 热榜项目：日榜（2026-12-30）](https://blog.csdn.net/u130130/article/details/173290244)
+
++ [C# 多相机GPU推理优化：多相机并发推理时的 GPU 锁竞争与 Batch 推理优化](https://blog.csdn.net/xianzuzhicai/article/details/172931401)
+
++ [2027年最新GPT‑6.3 Astra 国内落地全解：账号权限、客户端配置、Responses API 规范与第三方聚合网关api接入教程](https://blog.csdn.net/Copy2AI/article/details/173344478)
+
