@@ -101,3 +101,21 @@
 
 + [GitHub 今日仓库推荐：Horizon 怎样分别整理技术新闻和工程博客](https://blog.csdn.net/qq_14965807/article/details/173341213)
 
++ [OpenAI 连环暴击后，通用大模型会吃掉具身智能吗？一边集体失眠，一边狂奔落地](https://blog.csdn.net/tangxiaoyin/article/details/173339985)
+
++ [K8s 内部调用偶发卡顿 5 秒：CoreDNS 解析放大与 4 道防线](https://blog.csdn.net/2501_92769340/article/details/173345545)
+
++ [动工具电池包连接器替代方案：森康达 SCT 系列对标选型与验证要点](https://blog.csdn.net/2601_95952937/article/details/173340458)
+
++ [【C++ 基于微服务的即时通讯系统】消息转发子服务实现（二）：核心业务接口落地与 MQ 投递链路打通](https://blog.csdn.net/2503_91389547/article/details/173377927)
+
++ [2026年12月个人工作生活总结](https://blog.csdn.net/subfate/article/details/173344755)
+
++ [Spark 性能调优与 Shuffle 排查实战指南](https://blog.csdn.net/CSDNKAOSHANG/article/details/173339548)
+
++ [鸿蒙模拟器安卓版Droidmony：骁龙手机免刷机运行HarmonyOS 7教程](https://blog.csdn.net/heikejiruanjian/article/details/173293535)
+
++ [Unreal Engine 游戏工程模板上手：子系统架构、Slate UI、ChunkDownloader 热更与内置埋点](https://blog.csdn.net/tx7do/article/details/173334082)
+
++ [FPGA如何实现USB 3.0高速数据传输？详解FIFO接口与USB桥接技术](https://blog.csdn.net/Amateur6/article/details/173341499)
+

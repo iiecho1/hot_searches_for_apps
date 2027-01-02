@@ -157,3 +157,17 @@
 
 + [美军公布对古军事行动细节 称正在与古巴保持密切接触](https://news.cctv.com/2026/12/29/ARTInqW7oeLZInOfShTsklnf261229.shtml)
 
++ [伊朗多地传出爆炸声 德黑兰防空系统启动](https://news.cctv.com/2027/01/02/ARTIpQDHruxKBqWfI8fEfLZk270102.shtml)
+
++ [消息人士称特朗普下令对伊朗发动新一轮大规模空袭](https://news.cctv.com/2027/01/02/ARTIJoR9XRAWaig1x4TEi6Fz270102.shtml)
+
++ [伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击](https://news.cctv.com/2027/01/02/ARTIGNyaC2mWotr9nhofCjEX270102.shtml)
+
++ [秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害](https://news.cctv.com/2027/01/02/ARTIAlTOZEdWuf9Ut7PpRcMn270102.shtml)
+
++ [古巴军企回应美方“进攻性武器”指控：无人机生产仅用于防御](https://news.cctv.com/2027/01/02/ARTI7iTbFZJY7EMRL6YucYSW270102.shtml)
+
++ [消息人士称以色列进入“最高戒备状态” 将跟随美方行动](https://news.cctv.com/2027/01/02/ARTI0eOwbrweNTg32yPfsThL270102.shtml)
+
++ [以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责](https://news.cctv.com/2027/01/02/ARTIY4ueob3ulX7fM0co86LP270102.shtml)
+
