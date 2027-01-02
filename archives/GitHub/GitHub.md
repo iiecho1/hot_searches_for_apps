@@ -31,3 +31,13 @@
 
 + [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)
 
++ [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
+
++ [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)
+
++ [storytold/craft-anything](https://github.com/storytold/craft-anything)
+
++ [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)
+
++ [monicahq/monica](https://github.com/monicahq/monica)
+

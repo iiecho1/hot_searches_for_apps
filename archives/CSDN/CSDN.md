@@ -147,3 +147,35 @@
 
 + [WorkBuddy内核我全部用python重写 并 写了仿web版界面、真的内核提取OK,API加密直通](https://blog.csdn.net/chenhao0568/article/details/173343177)
 
++ [2027远程控制CLI横测，谁的远程终端更适合让AI在远端跑任务？](https://blog.csdn.net/2402_89003542/article/details/173345435)
+
++ [FCA83–85｜整数bin编码·有限隔离·联合判定概率全链路接线：消去Isolation外供前提与1/12失败质量闭合](https://blog.csdn.net/TunerT_TQ/article/details/173337790)
+
++ [生产上线检查清单：应用接入金仓数据库前必须确认的 30 项](https://blog.csdn.net/2302_78391795/article/details/173375728)
+
++ [鸿蒙PC上Qt 音乐播放器的多端适配：手机、平板和电脑一锅端](https://blog.csdn.net/qq8864/article/details/173408527)
+
++ [《具身智能》RUA（Robot-Use Agent）：51 个 GitHub 项目技术对比与复现指南](https://blog.csdn.net/qq_41204464/article/details/173291583)
+
++ [SSM + JSP 实现图书增删改查：把三层架构、MyBatis 参数绑定、事务与 PRG 重定向讲透](https://blog.csdn.net/qq_46987323/article/details/173345053)
+
++ [第 03 篇 · XCP 测量与标定-在 MCU 上实现 XCP Slave：协议层与传输层怎么分层、命令分派与 DAQ 打包](https://blog.csdn.net/xurileidian/article/details/170780321)
+
++ [迈向智能体机器人技术：针对机器人智能体驾驭设计的大规模研究](https://blog.csdn.net/yorkhunter/article/details/173215343)
+
++ [Spring Boot 与 PostgreSQL 时区处理](https://blog.csdn.net/CSDN_GIA/article/details/173375374)
+
++ [STM32MP215F-DK 上手教学｜异构双核架构的 A35 和 M33 怎么通信？](https://blog.csdn.net/m0_61036291/article/details/173339139)
+
++ [DM1-Flash 如何关上抽屉？从一句指令到双臂的 50 步动作](https://blog.csdn.net/lovely_yoshino/article/details/173245760)
+
++ [-家用玻璃清洁机器人9张cad＋三维图＋设计说明书](https://blog.csdn.net/kejigongjiang/article/details/172933204)
+
++ [自建App怎么接入ToDesk远控？从绑定、回调到全屏连接的实测步骤](https://blog.csdn.net/2301_81152266/article/details/173379200)
+
++ [钢铁厂高炉区域 AR 点检系统落地架构与实施路径](https://blog.csdn.net/2601_96622792/article/details/173344507)
+
++ [千问办公（QwenWork）企业级部署与权限治理实操：钉钉组织打通、RAG 知识库隔离与 VPC 安全边界](https://blog.csdn.net/m0_71858447/article/details/173294824)
+
++ [RoCE无损网络之PFC_ECN_DCQCN](https://blog.csdn.net/cloud_engineer/article/details/173376151)
+

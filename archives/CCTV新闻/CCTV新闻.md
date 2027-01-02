@@ -193,3 +193,9 @@
 
 + [伊朗对美以发动代号为“明确胜利”的首轮反击](https://news.cctv.com/2027/01/02/ARTIxjGaMC5pCyIvRuGS8Aon270102.shtml)
 
++ [伊朗革命卫队总司令回应最高领袖遇害说法](https://news.cctv.com/2027/01/02/ARTI7TV3sg0sV5baXbfTr6LG270102.shtml)
+
++ [外交部领事司提醒中国公民暂勿前往伊朗](https://news.cctv.com/2027/01/02/ARTIAugOybUIP7HVWi1AWIai270102.shtml)
+
++ [中国驻阿曼大使馆提醒在阿曼中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIPBNXxLqCmGMm9jNRNGAW270102.shtml)
+
