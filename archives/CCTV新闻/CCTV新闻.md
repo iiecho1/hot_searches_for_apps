@@ -171,3 +171,25 @@
 
 + [以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责](https://news.cctv.com/2027/01/02/ARTIY4ueob3ulX7fM0co86LP270102.shtml)
 
++ [中国驻科威特使馆提醒在科中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIeVPcImmwyp5Xe3rLjhyW270102.shtml)
+
++ [伊朗议长称将对敌人及其盟友实施“毁灭性打击”](https://news.cctv.com/2027/01/02/ARTI2et9N4vTRbxvxMsF3qsq270102.shtml)
+
++ [中国驻巴林大使馆提醒在巴林中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIQPQ1vGRGqTlE4vcNiLb9270102.shtml)
+
++ [战事还有可能进一步扩大 中国驻沙特大使馆发布安全提醒](https://news.cctv.com/2027/01/02/ARTIKSXoM8nNWzFDjHr6v3DP270102.shtml)
+
++ [中国驻伊拉克大使馆提醒在伊拉克中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIf5LlneLJ8jKqtX0ITu8n270102.shtml)
+
++ [中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范](https://news.cctv.com/2027/01/02/ARTIMGp0YlKttc2W7oRzkBdB270102.shtml)
+
++ [中国驻卡塔尔大使馆提醒在卡中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTI0AxFuTFj25LIDvfdr9qu270102.shtml)
+
++ [我驻伊朗使馆特别提醒在伊中国公民切实加强安全防范](https://news.cctv.com/2027/01/02/ARTIJKpOvALuhvTtpyvublto270102.shtml)
+
++ [中国共产党在奋斗中保持前行的活力（国际论坛）](https://news.cctv.com/2027/01/02/ARTID7XCZqrQKIHK75WsBg5G270102.shtml)
+
++ [中国驻以色列使馆紧急提醒在以色列中国公民切实加强安全防范](https://news.cctv.com/2027/01/02/ARTIAVLKtlQaX90BJVYAB41z270102.shtml)
+
++ [伊朗对美以发动代号为“明确胜利”的首轮反击](https://news.cctv.com/2027/01/02/ARTIxjGaMC5pCyIvRuGS8Aon270102.shtml)
+

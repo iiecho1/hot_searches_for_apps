@@ -49,3 +49,21 @@
 
 + [曝中国电信一子公司全员绩效为零，通知称“今年全额绩效超支，明年也要严控”](https://m.ithome.com/html/1050525.htm)
 
++ [消息称华为上汽合作调整，鸿蒙智行旗下尚界主导权归后者](https://m.ithome.com/html/1050821.htm)
+
++ [全国统一军人家属证今日启用：电子证件形式制发，线上即可申领](https://m.ithome.com/html/1050836.htm)
+
++ [演员徐娇吐槽“电影票买错场次不给改签，哪怕是后天的票”，网友直呼“霸王条款”引发共鸣](https://m.ithome.com/html/1050815.htm)
+
++ [2026 年汽车销量 / 交付榜出炉：比亚迪 460 万辆再夺冠，零跑狂飙增长 68% 新势力一哥](https://m.ithome.com/html/1050835.htm)
+
++ [17 岁高龄苹果 iPhone 3G 被改造成服务器，成功撑起一个完整网站](https://m.ithome.com/html/1050794.htm)
+
++ [第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini &#x2B; 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra](https://m.ithome.com/html/1050841.htm)
+
++ [全球冠军：比亚迪汽车 2026 年销售超 460 万辆创历史新高，海外年销量首次突破 180 万辆同比增长 76.5%](https://m.ithome.com/html/1050791.htm)
+
++ [DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线](https://m.ithome.com/html/1050845.htm)
+
++ [禁止中国相关机动车进入美国市场，中国机电商会坚决反对美《2026 年网联汽车安全法案》签署成法](https://m.ithome.com/html/1050792.htm)
+

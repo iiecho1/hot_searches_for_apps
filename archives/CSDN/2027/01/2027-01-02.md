@@ -119,3 +119,31 @@
 
 + [FPGA如何实现USB 3.0高速数据传输？详解FIFO接口与USB桥接技术](https://blog.csdn.net/Amateur6/article/details/173341499)
 
++ [eBPF 云原生实战：可观测性、网络与安全的统一数据面](https://blog.csdn.net/vipxieliang/article/details/173338878)
+
++ [选 Spring AI 还是AgentScope ？或许搭配使用才是最优解](https://blog.csdn.net/zhouzhongyan/article/details/173155617)
+
++ [KingbaseES 定时任务没跑？DBMS_JOB 配置、BROKEN 与状态排查](https://blog.csdn.net/augen1355/article/details/173298352)
+
++ [AI 写的代码测试全通过，为什么上线后还会出错？用独立测试集复现 5 类问题](https://blog.csdn.net/2403_86779341/article/details/173379111)
+
++ [在鸿蒙 PC 上写一个手机形态的 Qt 音乐播放器：QML + C++ + ArkTS 的一次完整实践](https://blog.csdn.net/qq8864/article/details/173406396)
+
++ [本地大模型原理与源码-BM25 推导：从 TF-IDF 到 Lucene 的 idf 与长度归一化](https://blog.csdn.net/xiaofeng10330111/article/details/173106363)
+
++ [C#实现凹坑划痕提取：用形态学操作实现产线零件缺陷检测](https://blog.csdn.net/xianzuzhicai/article/details/172931780)
+
++ [InfluxDB 迁移 DolphinDB 实战：查询、看板、告警与应用代码改写指南](https://blog.csdn.net/user340/article/details/173342947)
+
++ [ 这本《Spark SQL 大数据分析快速上手》把环境、语法、调优和 3 个项目一次讲透](https://blog.csdn.net/brucexia/article/details/173331609)
+
++ [花雕动手做｜智能家居中控面板 10 种创意形态：环境感知、柔性结构到多模态交互](https://blog.csdn.net/weixin_41659040/article/details/173232832)
+
++ [【C++ 基于微服务的即时通讯系统】消息转发子服务编译与联调测试：从编译脚本到 RabbitMQ 验证](https://blog.csdn.net/2503_91389547/article/details/173377999)
+
++ [OpenHarmony 7.0 源码走读 91｜LiteOS-A：鸿蒙小内核与用户态怎么协作](https://blog.csdn.net/jansin_love/article/details/173368254)
+
++ [2027年开源计划 birdTalk Server2.0 + PC端 [FLAG]](https://blog.csdn.net/robinfoxnan/article/details/173240923)
+
++ [WorkBuddy内核我全部用python重写 并 写了仿web版界面、真的内核提取OK,API加密直通](https://blog.csdn.net/chenhao0568/article/details/173343177)
+
