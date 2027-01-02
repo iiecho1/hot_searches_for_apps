@@ -1,5 +1,49 @@
 ## CCTV新闻 
-### 2027-01-02
+### 2027-01-03
+
++ [特朗普称将继续对伊朗进行军事行动](https://news.cctv.com/2027/01/02/ARTIdushn3pSTod9kLSRqrzt270102.shtml)
+
++ [伊朗革命卫队总司令回应最高领袖遇害说法](https://news.cctv.com/2027/01/02/ARTI7TV3sg0sV5baXbfTr6LG270102.shtml)
+
++ [外交部领事司提醒中国公民暂勿前往伊朗](https://news.cctv.com/2027/01/02/ARTIAugOybUIP7HVWi1AWIai270102.shtml)
+
++ [中国驻阿曼大使馆提醒在阿曼中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIPBNXxLqCmGMm9jNRNGAW270102.shtml)
+
++ [中国驻科威特使馆提醒在科中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIeVPcImmwyp5Xe3rLjhyW270102.shtml)
+
++ [伊朗议长称将对敌人及其盟友实施“毁灭性打击”](https://news.cctv.com/2027/01/02/ARTI2et9N4vTRbxvxMsF3qsq270102.shtml)
+
++ [中国驻巴林大使馆提醒在巴林中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIQPQ1vGRGqTlE4vcNiLb9270102.shtml)
+
++ [战事还有可能进一步扩大 中国驻沙特大使馆发布安全提醒](https://news.cctv.com/2027/01/02/ARTIKSXoM8nNWzFDjHr6v3DP270102.shtml)
+
++ [中国驻伊拉克大使馆提醒在伊拉克中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIf5LlneLJ8jKqtX0ITu8n270102.shtml)
+
++ [中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范](https://news.cctv.com/2027/01/02/ARTIMGp0YlKttc2W7oRzkBdB270102.shtml)
+
++ [中国驻卡塔尔大使馆提醒在卡中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTI0AxFuTFj25LIDvfdr9qu270102.shtml)
+
++ [我驻伊朗使馆特别提醒在伊中国公民切实加强安全防范](https://news.cctv.com/2027/01/02/ARTIJKpOvALuhvTtpyvublto270102.shtml)
+
++ [中国共产党在奋斗中保持前行的活力（国际论坛）](https://news.cctv.com/2027/01/02/ARTID7XCZqrQKIHK75WsBg5G270102.shtml)
+
++ [中国驻以色列使馆紧急提醒在以色列中国公民切实加强安全防范](https://news.cctv.com/2027/01/02/ARTIAVLKtlQaX90BJVYAB41z270102.shtml)
+
++ [伊朗对美以发动代号为“明确胜利”的首轮反击](https://news.cctv.com/2027/01/02/ARTIxjGaMC5pCyIvRuGS8Aon270102.shtml)
+
++ [伊朗多地传出爆炸声 德黑兰防空系统启动](https://news.cctv.com/2027/01/02/ARTIpQDHruxKBqWfI8fEfLZk270102.shtml)
+
++ [消息人士称特朗普下令对伊朗发动新一轮大规模空袭](https://news.cctv.com/2027/01/02/ARTIJoR9XRAWaig1x4TEi6Fz270102.shtml)
+
++ [伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击](https://news.cctv.com/2027/01/02/ARTIGNyaC2mWotr9nhofCjEX270102.shtml)
+
++ [秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害](https://news.cctv.com/2027/01/02/ARTIAlTOZEdWuf9Ut7PpRcMn270102.shtml)
+
++ [古巴军企回应美方“进攻性武器”指控：无人机生产仅用于防御](https://news.cctv.com/2027/01/02/ARTI7iTbFZJY7EMRL6YucYSW270102.shtml)
+
++ [消息人士称以色列进入“最高戒备状态” 将跟随美方行动](https://news.cctv.com/2027/01/02/ARTI0eOwbrweNTg32yPfsThL270102.shtml)
+
++ [以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责](https://news.cctv.com/2027/01/02/ARTIY4ueob3ulX7fM0co86LP270102.shtml)
 
 + [巴基斯坦外交部：印巴交换在押人员名单](https://news.cctv.com/2027/01/01/ARTIjqkWstGZa6X2rA2QzBFl270101.shtml)
 
@@ -112,90 +156,4 @@
 + [西班牙国王提名费霍为首相候选人](https://news.cctv.com/2026/12/30/ARTI8sCJLODyYBI7yJAazbyx261229.shtml)
 
 + [古特雷斯谴责美国对古巴实施军事打击](https://news.cctv.com/2026/12/29/ARTItQzUiMRh22PNjWGa96NR261229.shtml)
-
-+ [胸怀天下，为完善全球治理汇智聚力（和音）](https://news.cctv.com/2026/12/29/ARTI5PwDHwCq23QmGtvxskt6261229.shtml)
-
-+ [全球瞭望丨俄媒：中国创新发展经验值得借鉴](https://news.cctv.com/2026/12/29/ARTImQyeMcekMwe95LPrynvk261229.shtml)
-
-+ [超级工厂助力中国绿色能源装备丰富全球供给](https://news.cctv.com/2026/12/29/ARTI5mNy52t2gSx4BOki5Btw261229.shtml)
-
-+ [认知工作室 | 中国端稳能源饭碗，给世界的是贡献，不是威胁](https://news.cctv.com/2026/12/29/ARTIgHJMAjZEseqJNV88UpIw261229.shtml)
-
-+ [英监管机构警告勿向AI智能体透露银行账户信息](https://news.cctv.com/2026/12/29/ARTIxQeFSIjhDFuzwETDOTmJ261229.shtml)
-
-+ [加沙卫生部门：以色列军事行动已造成7.5万人死亡](https://news.cctv.com/2026/12/29/ARTIsJ21vz90AMmqYOMnOBr2261229.shtml)
-
-+ [尼日利亚中部交通事故致41死71伤](https://news.cctv.com/2026/12/29/ARTI8STTJIT4DRyOgfvpZbM5261229.shtml)
-
-+ [中领馆紧急提醒在西澳中国公民注意涉水安全](https://news.cctv.com/2026/12/29/ARTI9ERFcPxPcZakvcSbWFx9261229.shtml)
-
-+ [1名中国公民在澳大利亚下海游泳时遭遇离岸流溺亡 中领馆发布安全提醒](https://news.cctv.com/2026/12/29/ARTIEZf2Iv9ErwbCvkn6UFqR261229.shtml)
-
-+ [白宫称特朗普将会见多个拉美国家领导人](https://news.cctv.com/2026/12/29/ARTI5sv7vhLEvfHyUzQtfXhJ261229.shtml)
-
-+ [巴西、加拿大、墨西哥就古巴局势发表联合声明](https://news.cctv.com/2026/12/29/ARTIRjix4pT0d1K5lGF40yNx261229.shtml)
-
-+ [卫星图像显示美军空袭致古巴至少8栋建筑损毁](https://news.cctv.com/2026/12/29/ARTIcxuRZkmdFVM83CZr0ZiY261229.shtml)
-
-+ [中领馆提醒墨西哥下加利福尼亚州中国公民注意防范持续强降雨及次生灾害](https://news.cctv.com/2026/12/29/ARTIB4NaYLXprsWP6hVabJbN261229.shtml)
-
-+ [墨西哥一中资企业工厂发生严重火灾 中领馆再次提醒中国公民和机构注意防火](https://news.cctv.com/2026/12/29/ARTIHuqx8ZUseyNf2mQxi9Sh261229.shtml)
-
-+ [加拿大、巴西、墨西哥三国外长发表联合声明 呼吁美古保持克制](https://news.cctv.com/2026/12/29/ARTIqJbTYsPfcAjx9C2EAyuS261229.shtml)
-
-+ [应中俄要求 联合国安理会将召开涉古巴问题紧急会议](https://news.cctv.com/2026/12/29/ARTIQbaM5IiS5xom6iCCc3Fn261229.shtml)
-
-+ [以军宣布设立“机器人”军种](https://news.cctv.com/2026/12/29/ARTIUMepN7b7hBWO6iQoWacp261229.shtml)
-
-+ [也门胡塞武装称打死政府军“巨人旅”一高级指挥官](https://news.cctv.com/2026/12/29/ARTI0WeuQ2SrFGazSn4wRnEZ261229.shtml)
-
-+ [德国2026年获批出口武器装备总额创新高](https://news.cctv.com/2026/12/29/ARTIvnyk1lr6ggui5qmjzv2i261229.shtml)
-
-+ [日本自民党“进贡”丑闻发酵 涉事议员被要求辞职](https://news.cctv.com/2026/12/29/ARTIlbBDJvfJ6qvQATcf0qdI261229.shtml)
-
-+ [联合国秘书长谴责美国对古巴发动军事打击](https://news.cctv.com/2026/12/29/ARTIzMRoRUxOlt8khc0T0odj261229.shtml)
-
-+ [美军公布对古军事行动细节 称正在与古巴保持密切接触](https://news.cctv.com/2026/12/29/ARTInqW7oeLZInOfShTsklnf261229.shtml)
-
-+ [伊朗多地传出爆炸声 德黑兰防空系统启动](https://news.cctv.com/2027/01/02/ARTIpQDHruxKBqWfI8fEfLZk270102.shtml)
-
-+ [消息人士称特朗普下令对伊朗发动新一轮大规模空袭](https://news.cctv.com/2027/01/02/ARTIJoR9XRAWaig1x4TEi6Fz270102.shtml)
-
-+ [伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击](https://news.cctv.com/2027/01/02/ARTIGNyaC2mWotr9nhofCjEX270102.shtml)
-
-+ [秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害](https://news.cctv.com/2027/01/02/ARTIAlTOZEdWuf9Ut7PpRcMn270102.shtml)
-
-+ [古巴军企回应美方“进攻性武器”指控：无人机生产仅用于防御](https://news.cctv.com/2027/01/02/ARTI7iTbFZJY7EMRL6YucYSW270102.shtml)
-
-+ [消息人士称以色列进入“最高戒备状态” 将跟随美方行动](https://news.cctv.com/2027/01/02/ARTI0eOwbrweNTg32yPfsThL270102.shtml)
-
-+ [以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责](https://news.cctv.com/2027/01/02/ARTIY4ueob3ulX7fM0co86LP270102.shtml)
-
-+ [中国驻科威特使馆提醒在科中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIeVPcImmwyp5Xe3rLjhyW270102.shtml)
-
-+ [伊朗议长称将对敌人及其盟友实施“毁灭性打击”](https://news.cctv.com/2027/01/02/ARTI2et9N4vTRbxvxMsF3qsq270102.shtml)
-
-+ [中国驻巴林大使馆提醒在巴林中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIQPQ1vGRGqTlE4vcNiLb9270102.shtml)
-
-+ [战事还有可能进一步扩大 中国驻沙特大使馆发布安全提醒](https://news.cctv.com/2027/01/02/ARTIKSXoM8nNWzFDjHr6v3DP270102.shtml)
-
-+ [中国驻伊拉克大使馆提醒在伊拉克中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIf5LlneLJ8jKqtX0ITu8n270102.shtml)
-
-+ [中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范](https://news.cctv.com/2027/01/02/ARTIMGp0YlKttc2W7oRzkBdB270102.shtml)
-
-+ [中国驻卡塔尔大使馆提醒在卡中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTI0AxFuTFj25LIDvfdr9qu270102.shtml)
-
-+ [我驻伊朗使馆特别提醒在伊中国公民切实加强安全防范](https://news.cctv.com/2027/01/02/ARTIJKpOvALuhvTtpyvublto270102.shtml)
-
-+ [中国共产党在奋斗中保持前行的活力（国际论坛）](https://news.cctv.com/2027/01/02/ARTID7XCZqrQKIHK75WsBg5G270102.shtml)
-
-+ [中国驻以色列使馆紧急提醒在以色列中国公民切实加强安全防范](https://news.cctv.com/2027/01/02/ARTIAVLKtlQaX90BJVYAB41z270102.shtml)
-
-+ [伊朗对美以发动代号为“明确胜利”的首轮反击](https://news.cctv.com/2027/01/02/ARTIxjGaMC5pCyIvRuGS8Aon270102.shtml)
-
-+ [伊朗革命卫队总司令回应最高领袖遇害说法](https://news.cctv.com/2027/01/02/ARTI7TV3sg0sV5baXbfTr6LG270102.shtml)
-
-+ [外交部领事司提醒中国公民暂勿前往伊朗](https://news.cctv.com/2027/01/02/ARTIAugOybUIP7HVWi1AWIai270102.shtml)
-
-+ [中国驻阿曼大使馆提醒在阿曼中国公民加强安全防范](https://news.cctv.com/2027/01/02/ARTIPBNXxLqCmGMm9jNRNGAW270102.shtml)
 
